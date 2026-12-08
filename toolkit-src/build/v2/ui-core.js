@@ -509,7 +509,12 @@ function renderNav() {
     var e = E('span', 'em', em); add(b, e);
     add(b, E('span', null, name));
     add(b, E('span', 'n', n));
-    b.addEventListener('click', function () { S.cat = id; S.cmp = []; S.intent = null; renderAll(); });
+    b.addEventListener('click', function () {
+      S.cat = id; S.cmp = []; S.intent = null; renderAll();
+      // 从作战手册/专业包等全屏视图点分类时，切回工具清单视图
+      var rt = (typeof window !== 'undefined' && window.__tk && window.__tk.getRoute) ? window.__tk.getRoute() : null;
+      if (typeof navTo === 'function' && rt && rt.view !== 'tools') navTo('#/tools');
+    });
     add(box, b);
   }
   mk('all', '◎', '全部工具', cnt.all);
@@ -695,7 +700,12 @@ function cardOf(it) {
   add(top, fav);
   add(art, top);
 
-  var h = E('h3'); markInto(h, it.name, q); add(art, h);
+  var titleRow = E('div', 'title-row');
+  var ico = E('span', 'tool-icon', it.icon || CATEM[it.category] || '🔧');
+  ico.setAttribute('aria-hidden', 'true');
+  add(titleRow, ico);
+  var h = E('h3'); markInto(h, it.name, q); add(titleRow, h);
+  add(art, titleRow);
   var pos = E('p', 'pos'); markInto(pos, it.positioning, q); add(art, pos);
   var use = E('p', 'use'); markInto(use, it.studentUse || it.takeawayShort || '', q); add(art, use);
 

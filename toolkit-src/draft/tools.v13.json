@@ -80,7 +80,8 @@
    "id": "chatgpt",
    "name": "ChatGPT",
    "siteStatus": "ok",
-   "site": "https://chat.openai.com"
+   "site": "https://chat.openai.com",
+   "icon": "🤖"
   },
   {
    "alias": "Anthropic Claude",
@@ -136,7 +137,8 @@
    "id": "claude",
    "name": "Claude",
    "siteStatus": "ok",
-   "site": "https://claude.ai"
+   "site": "https://claude.ai",
+   "icon": "🎭"
   },
   {
    "alias": "月之暗面 Kimi",
@@ -191,7 +193,8 @@
    "name": "Kimi",
    "siteStatus": "ok",
    "site": "https://www.kimi.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🌟"
   },
   {
    "alias": "字节豆包",
@@ -248,7 +251,8 @@
    "name": "豆包",
    "siteStatus": "ok",
    "site": "https://www.doubao.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🫘"
   },
   {
    "alias": "阿里通义",
@@ -303,7 +307,8 @@
    "name": "通义千问",
    "siteStatus": "ok",
    "site": "https://www.tongyi.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🧠"
   },
   {
    "alias": "腾讯元宝",
@@ -360,7 +365,8 @@
    "name": "腾讯元宝",
    "siteStatus": "ok",
    "site": "https://yuanbao.tencent.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "💰"
   },
   {
    "alias": "腾讯 ima 知识库",
@@ -418,7 +424,8 @@
    "name": "ima",
    "siteStatus": "ok",
    "site": "https://ima.qq.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📚"
   },
   {
    "id": "deepseek",
@@ -471,7 +478,8 @@
    "pitfall": "直接背它的结论，出处经不起追问",
    "siteStatus": "ok",
    "site": "https://www.deepseek.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🔷"
   },
   {
    "alias": "Google Gemini",
@@ -525,7 +533,8 @@
    "id": "gemini",
    "name": "Gemini",
    "siteStatus": "ok",
-   "site": "https://gemini.google.com"
+   "site": "https://gemini.google.com",
+   "icon": "♊"
   },
   {
    "alias": "Perplexity AI",
@@ -579,7 +588,8 @@
    "id": "perplexity",
    "name": "Perplexity",
    "siteStatus": "ok",
-   "site": "https://www.perplexity.ai"
+   "site": "https://www.perplexity.ai",
+   "icon": "🔍"
   },
   {
    "alias": "Google NotebookLM",
@@ -633,7 +643,8 @@
    "id": "notebooklm",
    "name": "NotebookLM",
    "siteStatus": "ok",
-   "site": "https://notebooklm.google.com"
+   "site": "https://notebooklm.google.com",
+   "icon": "📓"
   },
   {
    "id": "feishu-minutes",
@@ -690,7 +701,8 @@
    "pitfall": "转写错字当原文用，答辩引错数据",
    "siteStatus": "ok",
    "site": "https://www.feishu.cn/product/minutes",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🎙️"
   },
   {
    "id": "icourse163",
@@ -743,7 +755,8 @@
    "pitfall": "收藏十几门课，一门都没看完",
    "siteStatus": "ok",
    "site": "https://www.icourse163.org",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🎓"
   },
   {
    "id": "anki",
@@ -798,7 +811,8 @@
    ],
    "pitfall": "一天做三百张卡，第二天就放弃",
    "siteStatus": "ok",
-   "site": "https://apps.ankiweb.net"
+   "site": "https://apps.ankiweb.net",
+   "icon": "🃏"
   },
   {
    "id": "maimemo",
@@ -851,7 +865,8 @@
    "pitfall": "只背新词，复习队列积压成山",
    "siteStatus": "ok",
    "site": "https://www.maimemo.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📖"
   },
   {
    "id": "mubu",
@@ -908,7 +923,8 @@
    "pitfall": "只在期末打开一次，笔记要每节课记",
    "siteStatus": "ok",
    "site": "https://mubu.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🌳"
   },
   {
    "id": "eudic",
@@ -964,7 +980,8 @@
    "pitfall": "只存不背，生词本越攒越不敢看",
    "siteStatus": "ok",
    "site": "https://www.eudic.net",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📕"
   },
   {
    "alias": "哔哩哔哩",
@@ -1019,7 +1036,8 @@
    "name": "B 站（学习区）",
    "siteStatus": "ok",
    "site": "https://www.bilibili.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📺"
   },
   {
    "alias": "XuetangX",
@@ -1074,7 +1092,8 @@
    "name": "学堂在线",
    "siteStatus": "ok",
    "site": "https://www.xuetangx.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🏫"
   },
   {
    "alias": "网易公开课",
@@ -1129,7 +1148,8 @@
    "name": "网易公开课",
    "siteStatus": "ok",
    "site": "https://open.163.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🎥"
   },
   {
    "alias": "Quizlet",
@@ -1182,7 +1202,8 @@
    "id": "quizlet",
    "name": "Quizlet",
    "siteStatus": "ok",
-   "site": "https://quizlet.com"
+   "site": "https://quizlet.com",
+   "icon": "🗂️"
   },
   {
    "id": "tingwu",
@@ -1237,7 +1258,8 @@
    "pitfall": "带口音时转写错，关键结论必须听原声",
    "siteStatus": "ok",
    "site": "https://tingwu.aliyun.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "👂"
   },
   {
    "id": "chaoxing",
@@ -1290,7 +1312,8 @@
    "pitfall": "只当签到工具，通知过期才看到",
    "siteStatus": "ok",
    "site": "https://www.chaoxing.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📲"
   },
   {
    "id": "yuketang",
@@ -1345,7 +1368,8 @@
    "pitfall": "只挂着不参与，平时分悄悄没了",
    "siteStatus": "ok",
    "site": "https://www.yuketang.cn",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📡"
   },
   {
    "alias": "Coursera",
@@ -1399,7 +1423,8 @@
    "id": "coursera",
    "name": "Coursera",
    "siteStatus": "ok",
-   "site": "https://www.coursera.org"
+   "site": "https://www.coursera.org",
+   "icon": "🌐"
   },
   {
    "id": "onenote",
@@ -1455,7 +1480,8 @@
    "pitfall": "分区建太多，最后哪个都不打开",
    "siteStatus": "ok",
    "site": "https://onenote.cloud.microsoft",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📓"
   },
   {
    "id": "yuque",
@@ -1513,7 +1539,8 @@
    "pitfall": "只收藏不整理，知识库变第二回收站",
    "siteStatus": "ok",
    "site": "https://www.yuque.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🦅"
   },
   {
    "id": "notion",
@@ -1571,7 +1598,8 @@
    ],
    "pitfall": "先搭模板搭三天，内容一行没写",
    "siteStatus": "ok",
-   "site": "https://www.notion.so"
+   "site": "https://www.notion.so",
+   "icon": "📝"
   },
   {
    "id": "flomo",
@@ -1626,7 +1654,8 @@
    "pitfall": "记完从不回看，等于没记",
    "siteStatus": "ok",
    "site": "https://flomoapp.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "💭"
   },
   {
    "id": "xmind",
@@ -1684,7 +1713,8 @@
    "pitfall": "图画得很漂亮，合上书说不出内容",
    "siteStatus": "ok",
    "site": "https://xmind.cn",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🧠"
   },
   {
    "alias": "Logseq",
@@ -1740,7 +1770,8 @@
    "id": "logseq",
    "name": "Logseq",
    "siteStatus": "ok",
-   "site": "https://logseq.com"
+   "site": "https://logseq.com",
+   "icon": "🔗"
   },
   {
    "alias": "Excalidraw",
@@ -1792,7 +1823,8 @@
    "id": "excalidraw",
    "name": "Excalidraw",
    "siteStatus": "ok",
-   "site": "https://excalidraw.com"
+   "site": "https://excalidraw.com",
+   "icon": "✏️"
   },
   {
    "alias": "Koodo Reader",
@@ -1850,7 +1882,8 @@
    "name": "Koodo Reader",
    "siteStatus": "ok",
    "site": "https://koodoreader.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📖"
   },
   {
    "id": "obsidian",
@@ -1908,7 +1941,8 @@
    ],
    "pitfall": "插件装十几个，笔记反而写不下去",
    "siteStatus": "ok",
-   "site": "https://obsidian.md"
+   "site": "https://obsidian.md",
+   "icon": "🔮"
   },
   {
    "id": "goodnotes",
@@ -1961,7 +1995,8 @@
    ],
    "pitfall": "只写不检索，期末翻页翻到崩溃",
    "siteStatus": "ok",
-   "site": "https://www.goodnotes.com"
+   "site": "https://www.goodnotes.com",
+   "icon": "✒️"
   },
   {
    "id": "marginnote",
@@ -2016,7 +2051,8 @@
    "pitfall": "脑图分支过细，读完没形成框架",
    "siteStatus": "ok",
    "site": "https://www.marginnote.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📑"
   },
   {
    "alias": "Calibre",
@@ -2067,7 +2103,8 @@
    "id": "calibre",
    "name": "Calibre",
    "siteStatus": "ok",
-   "site": "https://calibre-ebook.com"
+   "site": "https://calibre-ebook.com",
+   "icon": "📚"
   },
   {
    "id": "zotero",
@@ -2125,7 +2162,8 @@
    "pitfall": "抓完不读，条目堆到毕业也没打开",
    "siteStatus": "ok",
    "site": "https://www.zotero.org",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📎"
   },
   {
    "id": "cnki",
@@ -2180,7 +2218,8 @@
    "pitfall": "用一整句长句搜，检索式比关键词重要",
    "siteStatus": "ok",
    "site": "https://www.cnki.net",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📄"
   },
   {
    "id": "carsi",
@@ -2232,7 +2271,8 @@
    "pitfall": "直接搜数据库官网，没登录就没权限",
    "siteStatus": "ok",
    "site": "https://www.carsi.edu.cn",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🔐"
   },
   {
    "id": "metaso",
@@ -2285,7 +2325,8 @@
    "pitfall": "直接抄它的答案，引用里常有错配",
    "siteStatus": "ok",
    "site": "https://metaso.cn",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🔎"
   },
   {
    "id": "zhiyun",
@@ -2338,7 +2379,8 @@
    "pitfall": "一路机翻读下去，读完不知道说了什么",
    "siteStatus": "ok",
    "site": "https://www.zhiyunwenxian.cn",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📖"
   },
   {
    "id": "semanticscholar",
@@ -2392,7 +2434,8 @@
    ],
    "pitfall": "只存链接不读，收藏夹变垃圾场",
    "siteStatus": "ok",
-   "site": "https://www.semanticscholar.org"
+   "site": "https://www.semanticscholar.org",
+   "icon": "🎓"
   },
   {
    "id": "immersive-translate",
@@ -2446,7 +2489,8 @@
    ],
    "pitfall": "机翻术语照抄，论文里用错专业词",
    "siteStatus": "ok",
-   "site": "https://immersivetranslate.com"
+   "site": "https://immersivetranslate.com",
+   "icon": "🌏"
   },
   {
    "id": "arxiv",
@@ -2496,7 +2540,8 @@
    ],
    "pitfall": "把预印本当已发表结论引用",
    "siteStatus": "ok",
-   "site": "https://arxiv.org"
+   "site": "https://arxiv.org",
+   "icon": "📃"
   },
   {
    "id": "pubmed",
@@ -2549,7 +2594,8 @@
    ],
    "pitfall": "只看摘要就下结论，方法学没读",
    "siteStatus": "ok",
-   "site": "https://pubmed.ncbi.nlm.nih.gov"
+   "site": "https://pubmed.ncbi.nlm.nih.gov",
+   "icon": "🏥"
   },
   {
    "id": "google-scholar",
@@ -2602,7 +2648,8 @@
    ],
    "pitfall": "打不开就硬等，先换 Semantic Scholar",
    "siteStatus": "ok",
-   "site": "https://scholar.google.com"
+   "site": "https://scholar.google.com",
+   "icon": "🎓"
   },
   {
    "id": "ncpssd",
@@ -2654,7 +2701,8 @@
    "pitfall": "拿它当知网用，新文献覆盖不全",
    "siteStatus": "ok",
    "site": "https://www.ncpssd.org",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📜"
   },
   {
    "id": "endnote",
@@ -2707,7 +2755,8 @@
    ],
    "pitfall": "毕业换学校就没授权，先导出备份",
    "siteStatus": "ok",
-   "site": "https://endnote.com"
+   "site": "https://endnote.com",
+   "icon": "📌"
   },
   {
    "id": "spss",
@@ -2757,7 +2806,8 @@
    ],
    "pitfall": "方法选错，p 值再小也说明不了问题",
    "siteStatus": "ok",
-   "site": "https://www.ibm.com/products/spss-statistics"
+   "site": "https://www.ibm.com/products/spss-statistics",
+   "icon": "📊"
   },
   {
    "id": "connected-papers",
@@ -2809,7 +2859,8 @@
    ],
    "pitfall": "只按图选高被引，忽略方向是否相关",
    "siteStatus": "ok",
-   "site": "https://connectedpapers.com"
+   "site": "https://connectedpapers.com",
+   "icon": "🕸️"
   },
   {
    "id": "tencent-docs",
@@ -2869,7 +2920,8 @@
    "pitfall": "多人同时改一页，最后格式全乱",
    "siteStatus": "ok",
    "site": "https://docs.qq.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📄"
   },
   {
    "id": "kdocs",
@@ -2929,7 +2981,8 @@
    "pitfall": "在线改完直接交，页边距容易跑",
    "siteStatus": "ok",
    "site": "https://www.kdocs.cn",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📑"
   },
   {
    "id": "feishu-docs",
@@ -2989,7 +3042,8 @@
    "pitfall": "团队没约定入口，文档散在群里",
    "siteStatus": "ok",
    "site": "https://www.feishu.cn",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🕊️"
   },
   {
    "id": "m365-web",
@@ -3047,7 +3101,8 @@
    "pitfall": "用个人邮箱注册，教育版权益拿不到",
    "siteStatus": "ok",
    "site": "https://m365.cloud.microsoft",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🪟"
   },
   {
    "id": "tencent-meeting",
@@ -3104,7 +3159,8 @@
    "pitfall": "会开完没结论，下次再开一遍",
    "siteStatus": "ok",
    "site": "https://meeting.tencent.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📹"
   },
   {
    "id": "github-desktop",
@@ -3154,7 +3210,8 @@
    ],
    "pitfall": "只在本地改不推送，换电脑就没了",
    "siteStatus": "ok",
-   "site": "https://desktop.github.com"
+   "site": "https://desktop.github.com",
+   "icon": "🐙"
   },
   {
    "id": "wjx",
@@ -3209,7 +3266,8 @@
    "pitfall": "题目带引导性，答辩时被质疑",
    "siteStatus": "ok",
    "site": "https://www.wjx.cn",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📋"
   },
   {
    "id": "zoom",
@@ -3263,7 +3321,8 @@
    ],
    "pitfall": "会议号公开在群里，被陌生人闯入",
    "siteStatus": "ok",
-   "site": "https://zoom.us"
+   "site": "https://zoom.us",
+   "icon": "🎥"
   },
   {
    "id": "feishu-bitable",
@@ -3321,7 +3380,8 @@
    "pitfall": "表建好没人更新，最后还不如口头",
    "siteStatus": "ok",
    "site": "https://base.feishu.cn",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📊"
   },
   {
    "id": "dingtalk-docs",
@@ -3379,7 +3439,8 @@
    "pitfall": "组织没统一，两个平台同时用更乱",
    "siteStatus": "ok",
    "site": "https://www.dingtalk.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📘"
   },
   {
    "id": "overleaf",
@@ -3429,7 +3490,8 @@
    ],
    "pitfall": "一开始就调格式，正文写不下去",
    "siteStatus": "ok",
-   "site": "https://www.overleaf.com"
+   "site": "https://www.overleaf.com",
+   "icon": "📐"
   },
   {
    "id": "miro",
@@ -3483,7 +3545,8 @@
    ],
    "pitfall": "白板摊太大，会后没人整理",
    "siteStatus": "ok",
-   "site": "https://miro.com"
+   "site": "https://miro.com",
+   "icon": "🎨"
   },
   {
    "id": "ticktick",
@@ -3541,7 +3604,8 @@
    ],
    "pitfall": "清单只进不出，最后不敢打开",
    "siteStatus": "ok",
-   "site": "https://ticktick.com"
+   "site": "https://ticktick.com",
+   "icon": "✅"
   },
   {
    "id": "system-calendar",
@@ -3595,7 +3659,8 @@
     "组会发日历邀请"
    ],
    "pitfall": "只记在脑子里，冲突了才发现",
-   "siteStatus": "aggregate"
+   "siteStatus": "aggregate",
+   "icon": "📅"
   },
   {
    "id": "tomato-todo",
@@ -3648,7 +3713,8 @@
    ],
    "pitfall": "番茄数当成绩，实际在刷手机",
    "siteStatus": "ok",
-   "site": "https://www.tomatotodo.com"
+   "site": "https://www.tomatotodo.com",
+   "icon": "🍅"
   },
   {
    "id": "ms-todo",
@@ -3706,7 +3772,8 @@
    "pitfall": "清单越拉越长，三件变三十件",
    "siteStatus": "ok",
    "site": "https://todo.microsoft.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "✔️"
   },
   {
    "id": "feishu-calendar",
@@ -3762,7 +3829,8 @@
    "pitfall": "只在群里约时间，靠记忆对不上",
    "siteStatus": "ok",
    "site": "https://www.feishu.cn/product/calendar",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🗓️"
   },
   {
    "id": "timeblock",
@@ -3812,7 +3880,8 @@
     "砍掉最耗时的黑洞"
    ],
    "pitfall": "记录太细，坚持三天就放弃",
-   "siteStatus": "aggregate"
+   "siteStatus": "aggregate",
+   "icon": "⏱️"
   },
   {
    "id": "paper-planner",
@@ -3863,7 +3932,8 @@
     "周末写一句复盘"
    ],
    "pitfall": "计划写满一页，完成不到三成",
-   "siteStatus": "aggregate"
+   "siteStatus": "aggregate",
+   "icon": "📔"
   },
   {
    "id": "7zip",
@@ -3917,7 +3987,8 @@
    ],
    "pitfall": "装了盗版压缩软件，带一堆捆绑",
    "siteStatus": "ok",
-   "site": "https://www.7-zip.org"
+   "site": "https://www.7-zip.org",
+   "icon": "🗜️"
   },
   {
    "id": "nutstore",
@@ -3976,7 +4047,8 @@
    "pitfall": "拿它存电影，同步盘很快满",
    "siteStatus": "ok",
    "site": "https://www.jianguoyun.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🥜"
   },
   {
    "id": "everything",
@@ -4027,7 +4099,8 @@
    ],
    "pitfall": "文件名随意起，搜到了也不知道是啥",
    "siteStatus": "ok",
-   "site": "https://www.voidtools.com"
+   "site": "https://www.voidtools.com",
+   "icon": "🔎"
   },
   {
    "id": "snipaste",
@@ -4079,7 +4152,8 @@
    ],
    "pitfall": "截图散在桌面，找图比找原文慢",
    "siteStatus": "ok",
-   "site": "https://www.snipaste.com"
+   "site": "https://www.snipaste.com",
+   "icon": "✂️"
   },
   {
    "id": "wps-pdf",
@@ -4136,7 +4210,8 @@
    "pitfall": "在线转换传未发表论文，风险自担",
    "siteStatus": "ok",
    "site": "https://pdf.wps.cn",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📕"
   },
   {
    "id": "quark-scanner",
@@ -4190,7 +4265,8 @@
    "pitfall": "拍歪了不重拍，OCR 全成乱码",
    "siteStatus": "ok",
    "site": "https://scan.quark.cn",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📷"
   },
   {
    "id": "aliyunpan",
@@ -4246,7 +4322,8 @@
    "pitfall": "唯一副本放网盘，账号异常就没了",
    "siteStatus": "ok",
    "site": "https://www.alipan.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "☁️"
   },
   {
    "id": "bandizip",
@@ -4299,7 +4376,8 @@
    ],
    "pitfall": "免费版弹赞助推荐，安装时看清勾选",
    "siteStatus": "ok",
-   "site": "https://www.bandisoft.com/bandizip"
+   "site": "https://www.bandisoft.com/bandizip",
+   "icon": "🗜️"
   },
   {
    "id": "pixpin",
@@ -4351,7 +4429,8 @@
    "pitfall": "取字把公式认错，直接贴进作业",
    "siteStatus": "ok",
    "site": "https://pixpin.cn",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📸"
   },
   {
    "id": "localsend",
@@ -4405,7 +4484,8 @@
    ],
    "pitfall": "教室网络隔离，两端互相搜不到",
    "siteStatus": "ok",
-   "site": "https://localsend.org"
+   "site": "https://localsend.org",
+   "icon": "📡"
   },
   {
    "id": "powertoys",
@@ -4456,7 +4536,8 @@
    "pitfall": "快捷键与输入法冲突，先改再练",
    "siteStatus": "ok",
    "site": "https://learn.microsoft.com/zh-cn/windows/powertoys",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🛠️"
   },
   {
    "id": "pdfgear",
@@ -4512,7 +4593,8 @@
    ],
    "pitfall": "OCR 把公式与页码认错，直接打印",
    "siteStatus": "ok",
-   "site": "https://www.pdfgear.com"
+   "site": "https://www.pdfgear.com",
+   "icon": "📕"
   },
   {
    "id": "pdf24",
@@ -4566,7 +4648,8 @@
    ],
    "pitfall": "压缩太狠，图里的字全糊了",
    "siteStatus": "ok",
-   "site": "https://tools.pdf24.org"
+   "site": "https://tools.pdf24.org",
+   "icon": "📄"
   },
   {
    "id": "screentogif",
@@ -4618,7 +4701,8 @@
    ],
    "pitfall": "GIF 体积过大，邮件附件发不出去",
    "siteStatus": "ok",
-   "site": "https://www.screentogif.net"
+   "site": "https://www.screentogif.net",
+   "icon": "🎞️"
   },
   {
    "id": "powerpoint",
@@ -4678,7 +4762,8 @@
    "pitfall": "一页塞满字，台下没人看",
    "siteStatus": "ok",
    "site": "https://www.microsoft.com/zh-cn/microsoft-365/powerpoint",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📊"
   },
   {
    "id": "wps-presentation",
@@ -4737,7 +4822,8 @@
    "pitfall": "模板特效太多，投影仪上卡顿",
    "siteStatus": "ok",
    "site": "https://www.wps.cn",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📽️"
   },
   {
    "id": "canva",
@@ -4792,7 +4878,8 @@
    ],
    "pitfall": "素材好看但与内容无关，答辩被问住",
    "siteStatus": "ok",
-   "site": "https://www.canva.com"
+   "site": "https://www.canva.com",
+   "icon": "🎨"
   },
   {
    "id": "islide",
@@ -4845,7 +4932,8 @@
    "pitfall": "图示堆太多，逻辑线反而断了",
    "siteStatus": "ok",
    "site": "https://www.islide.cc",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🖼️"
   },
   {
    "id": "obs-jianying",
@@ -4898,7 +4986,8 @@
     "掐时间再录一遍"
    ],
    "pitfall": "追求一次录到完美，时间全花在重录",
-   "siteStatus": "aggregate"
+   "siteStatus": "aggregate",
+   "icon": "🎬"
   },
   {
    "id": "gamma",
@@ -4950,7 +5039,8 @@
    ],
    "pitfall": "AI 排版的中文断行难看，直接交",
    "siteStatus": "ok",
-   "site": "https://gamma.app"
+   "site": "https://gamma.app",
+   "icon": "✨"
   },
   {
    "id": "ppt-template-sites",
@@ -5001,7 +5091,8 @@
     "③替换成自己的图表"
    ],
    "pitfall": "模板里的占位文字没删干净",
-   "siteStatus": "aggregate"
+   "siteStatus": "aggregate",
+   "icon": "📑"
   },
   {
    "id": "xfyun-zhiwen",
@@ -5054,7 +5145,8 @@
    "pitfall": "直接拿去讲，AI 编的数据被问穿",
    "siteStatus": "ok",
    "site": "https://zhiwen.xfyun.cn",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🗣️"
   },
   {
    "id": "mindshow",
@@ -5107,7 +5199,8 @@
    "pitfall": "生成页像流水线，重点全被抹平",
    "siteStatus": "ok",
    "site": "https://www.mindshow.fun",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🧠"
   },
   {
    "id": "figma",
@@ -5158,7 +5251,8 @@
    ],
    "pitfall": "草稿全堆在一个文件里，定稿就复制一份归档",
    "siteStatus": "ok",
-   "site": "https://www.figma.com"
+   "site": "https://www.figma.com",
+   "icon": "🎨"
   },
   {
    "id": "keynote",
@@ -5214,7 +5308,8 @@
    "pitfall": "导出 pptx 丢动效，现场放映翻车",
    "siteStatus": "ok",
    "site": "https://www.apple.com/keynote",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🍎"
   },
   {
    "id": "campus-system",
@@ -5267,7 +5362,8 @@
     "成绩单及时下载"
    ],
    "pitfall": "只看班级群，官方通知才是准的",
-   "siteStatus": "aggregate"
+   "siteStatus": "aggregate",
+   "icon": "🏫"
   },
   {
    "id": "wakeup",
@@ -5320,7 +5416,8 @@
    "pitfall": "导入失败就手输，别信第三方课表",
    "siteStatus": "ok",
    "site": "https://www.wakeup.fun",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "⏰"
   },
   {
    "id": "xianyu",
@@ -5375,7 +5472,8 @@
    "pitfall": "先付定金或扫码，钱基本追不回",
    "siteStatus": "ok",
    "site": "https://www.goofish.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🐟"
   },
   {
    "id": "shayu-jizhang",
@@ -5428,7 +5526,8 @@
    "pitfall": "记了不看，月底还是不知道钱去哪",
    "siteStatus": "ok",
    "site": "https://www.shayujizhang.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "💰"
   },
   {
    "id": "cainiao",
@@ -5482,7 +5581,8 @@
    "pitfall": "包裹放驿站超时被退回，白等一周",
    "siteStatus": "ok",
    "site": "https://www.cainiao.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📦"
   },
   {
    "id": "alipay-campus",
@@ -5533,7 +5633,8 @@
     "账单每月对一次"
    ],
    "pitfall": "校园卡借人刷，丢了要自己赔",
-   "siteStatus": "aggregate"
+   "siteStatus": "aggregate",
+   "icon": "💳"
   },
   {
    "id": "weread",
@@ -5586,7 +5687,8 @@
    "pitfall": "收藏一堆书，一本都没读完",
    "siteStatus": "ok",
    "site": "https://weread.qq.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📖"
   },
   {
    "id": "duozhuayu",
@@ -5639,7 +5741,8 @@
    "pitfall": "开学前才买，热门教材已缺货",
    "siteStatus": "ok",
    "site": "https://www.duozhuayu.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🐟"
   },
   {
    "id": "campus-recruit",
@@ -5690,7 +5793,8 @@
     "③面试后当天记复盘"
    ],
    "pitfall": "海投同一份简历，面试一问就露",
-   "siteStatus": "aggregate"
+   "siteStatus": "aggregate",
+   "icon": "💼"
   },
   {
    "id": "campus-infra",
@@ -5740,7 +5844,8 @@
     "③正式装订再彩印"
    ],
    "pitfall": "定稿前彩印一厚本，改一版全废",
-   "siteStatus": "aggregate"
+   "siteStatus": "aggregate",
+   "icon": "🖨️"
   },
   {
    "id": "keep",
@@ -5794,7 +5899,8 @@
    "pitfall": "第一天练到酸痛，第二周就停了",
    "siteStatus": "ok",
    "site": "https://www.gotokeep.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🏃"
   },
   {
    "id": "fenbi",
@@ -5846,7 +5952,8 @@
    "pitfall": "只刷题不总结，正确率原地踏步",
    "siteStatus": "ok",
    "site": "https://www.fenbi.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "✏️"
   },
   {
    "id": "lepao",
@@ -5897,7 +6004,8 @@
    "pitfall": "代跑被查，体育成绩直接作废",
    "siteStatus": "ok",
    "site": "https://www.lepau.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🏃"
   },
   {
    "id": "vs-code",
@@ -5949,7 +6057,8 @@
    ],
    "pitfall": "把整个硬盘拖进工作区，搜索慢还容易改错文件",
    "siteStatus": "ok",
-   "site": "https://code.visualstudio.com"
+   "site": "https://code.visualstudio.com",
+   "icon": "💻"
   },
   {
    "id": "onedrive",
@@ -6006,7 +6115,8 @@
    ],
    "pitfall": "把唯一副本放学校账号，毕业收回就没了",
    "siteStatus": "ok",
-   "site": "https://onedrive.live.com"
+   "site": "https://onedrive.live.com",
+   "icon": "☁️"
   },
   {
    "id": "vp",
@@ -6057,7 +6167,8 @@
    "pitfall": "在搜索引擎买「包过」查重，报告学校不认还泄露论文",
    "siteStatus": "ok",
    "site": "https://www.cqvip.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📚"
   },
   {
    "id": "kongfz",
@@ -6109,7 +6220,8 @@
    "pitfall": "急用书在这里买，等一周还没发货",
    "siteStatus": "ok",
    "site": "https://www.kongfz.com",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📚"
   },
   {
    "id": "qr-code",
@@ -6161,7 +6273,8 @@
    "pitfall": "印了动态码又没续费，活动当天扫不开",
    "site": "https://cli.im",
    "siteStatus": "ok",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🔳"
   },
   {
    "id": "cutout",
@@ -6212,7 +6325,8 @@
    "pitfall": "抠完没放大看边缘，印出来一圈白边",
    "site": "https://www.picwish.cn",
    "siteStatus": "ok",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "✂️"
   },
   {
    "id": "compress",
@@ -6263,7 +6377,8 @@
    "pitfall": "只看体积不看脸，压完五官糊成一团",
    "site": "https://www.picdiet.com",
    "siteStatus": "ok",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🗜️"
   },
   {
    "id": "formula-plot",
@@ -6316,7 +6431,8 @@
    "pitfall": "范围没设对，画出来只有半条曲线",
    "site": "https://www.geogebra.org",
    "siteStatus": "ok",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📐"
   },
   {
    "id": "calculator",
@@ -6368,7 +6484,8 @@
    "pitfall": "指数与单位写反，结果差一个数量级",
    "site": "https://speedcrunch.org",
    "siteStatus": "ok",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🧮"
   },
   {
    "id": "gpa",
@@ -6419,7 +6536,8 @@
    "pitfall": "直接用默认 4.0 制，和本校算法差一截",
    "site": "https://gpacalculator.net",
    "siteStatus": "ok",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "📊"
   },
   {
    "id": "id-photo",
@@ -6471,7 +6589,8 @@
    "pitfall": "自拍光线不匀，换底后脸是灰的",
    "site": "https://www.picwish.cn",
    "siteStatus": "ok",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🪪"
   },
   {
    "id": "id-loss",
@@ -6523,7 +6642,8 @@
    "pitfall": "只线上挂失不补办，考试当天没证进场",
    "site": "https://ywtb.mps.gov.cn",
    "siteStatus": "ok",
-   "checkedAt": "2026-12-06"
+   "checkedAt": "2026-12-06",
+   "icon": "🆔"
   },
   {
    "alias": "KingDraw 化学结构式",
@@ -6577,7 +6697,8 @@
    "site": "https://www.kingdraw.com",
    "siteStatus": "ok",
    "siteNote": "2026-12-07 实测官网 HTTP 200",
-   "checkedAt": "2026-12-07"
+   "checkedAt": "2026-12-07",
+   "icon": "⚗️"
   },
   {
    "alias": "HandBrake 视频转码",
@@ -6628,7 +6749,8 @@
    "id": "handbrake",
    "name": "HandBrake",
    "siteStatus": "ok",
-   "site": "https://handbrake.fr"
+   "site": "https://handbrake.fr",
+   "icon": "🎬"
   },
   {
    "alias": "VirtualBox 虚拟机",
@@ -6679,7 +6801,8 @@
    "id": "virtualbox",
    "name": "VirtualBox",
    "siteStatus": "ok",
-   "site": "https://www.virtualbox.org"
+   "site": "https://www.virtualbox.org",
+   "icon": "💻"
   },
   {
    "id": "boardmix",
@@ -6737,7 +6860,8 @@
    "pitfall": "白板堆了十几页便签，没人整理成结论",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://boardmix.cn"
+   "site": "https://boardmix.cn",
+   "icon": "👥"
   },
   {
    "id": "processon",
@@ -6793,7 +6917,8 @@
    "pitfall": "免费文件数用满后只能删旧图，原件先导出留底",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://www.processon.com"
+   "site": "https://www.processon.com",
+   "icon": "🔀"
   },
   {
    "id": "gitee",
@@ -6846,7 +6971,8 @@
    "pitfall": "把安装包和数据集直接提交，仓库很快超容",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://gitee.com"
+   "site": "https://gitee.com",
+   "icon": "🐒"
   },
   {
    "id": "qunjielong",
@@ -6899,7 +7025,8 @@
    "pitfall": "接龙里直接收班费，没有凭证也难对账",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://www.jielong.com"
+   "site": "https://www.jielong.com",
+   "icon": "🙋"
   },
   {
    "id": "flowus",
@@ -6957,7 +7084,8 @@
    "pitfall": "从 Notion 迁进来的嵌入块常丢失，迁完逐页点一遍",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://flowus.cn"
+   "site": "https://flowus.cn",
+   "icon": "🌊"
   },
   {
    "id": "teambition",
@@ -7015,7 +7143,8 @@
    "pitfall": "开了项目没人更新，看板三天就成摆设",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://www.teambition.com"
+   "site": "https://www.teambition.com",
+   "icon": "📌"
   },
   {
    "id": "forest",
@@ -7070,7 +7199,8 @@
    ],
    "pitfall": "锁机期间接不到电话，等通知时别开",
    "siteStatus": "ok",
-   "site": "https://www.forestapp.cc"
+   "site": "https://www.forestapp.cc",
+   "icon": "🌲"
   },
   {
    "id": "chaoxi",
@@ -7124,7 +7254,8 @@
    "pitfall": "声音开太大盖过闹钟，午睡会睡过头",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://tide.fm"
+   "site": "https://tide.fm",
+   "icon": "🌊"
   },
   {
    "id": "baidupan",
@@ -7182,7 +7313,8 @@
    "pitfall": "非会员下载被限速，赶 DDL 前一晚提前下",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://pan.baidu.com"
+   "site": "https://pan.baidu.com",
+   "icon": "☁️"
   },
   {
    "id": "syncthing",
@@ -7238,7 +7370,8 @@
    ],
    "pitfall": "两边同时改同一文件，会多出一份冲突副本",
    "siteStatus": "ok",
-   "site": "https://syncthing.net"
+   "site": "https://syncthing.net",
+   "icon": "🔄"
   },
   {
    "id": "baimiao",
@@ -7294,7 +7427,8 @@
    "pitfall": "拍歪了直接识别，错字比手抄还多",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://baimiao.uzero.cn"
+   "site": "https://baimiao.uzero.cn",
+   "icon": "🏷️"
   },
   {
    "id": "sharex",
@@ -7347,7 +7481,8 @@
    ],
    "pitfall": "自动上传默认开着，截图可能被传到公共图床",
    "siteStatus": "ok",
-   "site": "https://getsharex.com"
+   "site": "https://getsharex.com",
+   "icon": "📷"
   },
   {
    "id": "wiztree",
@@ -7399,7 +7534,8 @@
    ],
    "pitfall": "把不认识的大文件全删了，卸载残留和系统还原点也在里面",
    "siteStatus": "ok",
-   "site": "https://wiztree.com"
+   "site": "https://wiztree.com",
+   "icon": "🌳"
   },
   {
    "id": "gaoding",
@@ -7455,7 +7591,8 @@
    "pitfall": "免费模板导出带水印，答辩前才发现就来不及",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://www.gaoding.com"
+   "site": "https://www.gaoding.com",
+   "icon": "🎨"
   },
   {
    "id": "edrawmax",
@@ -7512,7 +7649,8 @@
    "pitfall": "免费版导出带水印，答辩图要提前用授权版重导",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://www.edrawsoft.cn"
+   "site": "https://www.edrawsoft.cn",
+   "icon": "📐"
   },
   {
    "id": "datawrapper",
@@ -7564,7 +7702,8 @@
    ],
    "pitfall": "中文标签挤在一起，导出前逐张看清楚",
    "siteStatus": "ok",
-   "site": "https://www.datawrapper.de"
+   "site": "https://www.datawrapper.de",
+   "icon": "📊"
   },
   {
    "id": "evcapture",
@@ -7619,7 +7758,8 @@
    "pitfall": "只录屏没录麦克风，回放发现全程没声音",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://www.ieway.cn/evcapture.html"
+   "site": "https://www.ieway.cn/evcapture.html",
+   "icon": "🎥"
   },
   {
    "id": "chaoxingkcb",
@@ -7673,7 +7813,8 @@
    "pitfall": "教务改课表后它不同步，期末按旧课表跑去空教室",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://www.super.cn"
+   "site": "https://www.super.cn",
+   "icon": "📅"
   },
   {
    "id": "rail12306",
@@ -7729,7 +7870,8 @@
    "pitfall": "资质没核验就下单，进站补票按全价",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://www.12306.cn"
+   "site": "https://www.12306.cn",
+   "icon": "🚄"
   },
   {
    "id": "fanzha",
@@ -7779,7 +7921,8 @@
    ],
    "pitfall": "只装软件不授权限，预警等于没开",
    "siteStatus": "ok",
-   "site": "https://www.fanzha.com"
+   "site": "https://www.fanzha.com",
+   "icon": "🛡️"
   },
   {
    "id": "quark",
@@ -7836,7 +7979,8 @@
    "pitfall": "AI 总结看着顺，其实漏掉原文的限定条件，引用前回原文核",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://www.quark.cn"
+   "site": "https://www.quark.cn",
+   "icon": "🐟"
   },
   {
    "id": "zhipu",
@@ -7892,7 +8036,8 @@
    "pitfall": "它会把引用页码写成看起来对的样子，回去核对原文",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://chatglm.cn"
+   "site": "https://chatglm.cn",
+   "icon": "💡"
   },
   {
    "id": "cursor",
@@ -7947,7 +8092,8 @@
    ],
    "pitfall": "整段接受建议后，原本能跑的代码被改坏且不报错",
    "siteStatus": "ok",
-   "site": "https://cursor.com"
+   "site": "https://cursor.com",
+   "icon": "⌨️"
   },
   {
    "id": "xinghuo",
@@ -8004,7 +8150,8 @@
    "pitfall": "语音转写把专业词听成同音词，术语必须逐条核对",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://xinghuo.xfyun.cn"
+   "site": "https://xinghuo.xfyun.cn",
+   "icon": "🔥"
   },
   {
    "id": "zhihuishu",
@@ -8060,7 +8207,8 @@
    "pitfall": "后台挂着不置前台，进度不计还容易被判异常",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://www.zhihuishu.com"
+   "site": "https://www.zhihuishu.com",
+   "icon": "🌱"
   },
   {
    "id": "desmos",
@@ -8116,7 +8264,8 @@
    "pitfall": "拿它当计算器求解析解，它只给数值近似",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://www.desmos.com"
+   "site": "https://www.desmos.com",
+   "icon": "📈"
   },
   {
    "id": "wolframalpha",
@@ -8171,7 +8320,8 @@
    ],
    "pitfall": "它给的形式和你手算的不同，误判自己算错",
    "siteStatus": "ok",
-   "site": "https://www.wolframalpha.com"
+   "site": "https://www.wolframalpha.com",
+   "icon": "∑"
   },
   {
    "id": "khanacademy",
@@ -8226,7 +8376,8 @@
    ],
    "pitfall": "按它的顺序整门学，考试范围外内容占掉大半时间",
    "siteStatus": "ok",
-   "site": "https://www.khanacademy.org"
+   "site": "https://www.khanacademy.org",
+   "icon": "🏛️"
   },
   {
    "id": "duolingo",
@@ -8281,7 +8432,8 @@
    ],
    "pitfall": "只刷它不做真题，考场上阅读速度明显不够",
    "siteStatus": "ok",
-   "site": "https://www.duolingo.com"
+   "site": "https://www.duolingo.com",
+   "icon": "🦉"
   },
   {
    "id": "tingclass",
@@ -8335,7 +8487,8 @@
    ],
    "pitfall": "只泛听不复读，句子结构一直没进脑子",
    "siteStatus": "ok",
-   "site": "https://tingroom.com"
+   "site": "https://tingroom.com",
+   "icon": "🎧"
   },
   {
    "id": "leetcode",
@@ -8391,7 +8544,8 @@
    "pitfall": "只看题解不动手，面试现场写不出来",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://leetcode.cn"
+   "site": "https://leetcode.cn",
+   "icon": "💻"
   },
   {
    "id": "nowcoder",
@@ -8447,7 +8601,8 @@
    "pitfall": "背面经答案，追问一层就露馅",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://www.nowcoder.com"
+   "site": "https://www.nowcoder.com",
+   "icon": "🐮"
   },
   {
    "id": "phet",
@@ -8504,7 +8659,8 @@
    ],
    "pitfall": "把仿真结果当实验数据写进报告，答辩会被问穿",
    "siteStatus": "ok",
-   "site": "https://phet.colorado.edu"
+   "site": "https://phet.colorado.edu",
+   "icon": "⚛️"
   },
   {
    "id": "circuitjs",
@@ -8560,7 +8716,8 @@
    ],
    "pitfall": "仿真能跑不等于实物能跑，元件容差与接线没算进去",
    "siteStatus": "ok",
-   "site": "https://www.falstad.com/circuit"
+   "site": "https://www.falstad.com/circuit",
+   "icon": "🔌"
   },
   {
    "id": "jasp",
@@ -8615,7 +8772,8 @@
    ],
    "pitfall": "用旧教程的菜单找新版本功能，其实位置换了",
    "siteStatus": "ok",
-   "site": "https://jasp-stats.org"
+   "site": "https://jasp-stats.org",
+   "icon": "📉"
   },
   {
    "id": "anaconda",
@@ -8670,7 +8828,8 @@
    ],
    "pitfall": "装完不改镜像源，pip 装包等到下课",
    "siteStatus": "ok",
-   "site": "https://www.anaconda.com"
+   "site": "https://www.anaconda.com",
+   "icon": "🐍"
   },
   {
    "id": "siyuan",
@@ -8727,7 +8886,8 @@
    ],
    "pitfall": "同步没配好，换电脑发现笔记只在旧机器上",
    "siteStatus": "ok",
-   "site": "https://b3log.org/siyuan"
+   "site": "https://b3log.org/siyuan",
+   "icon": "🪨"
   },
   {
    "id": "typora",
@@ -8782,7 +8942,8 @@
    ],
    "pitfall": "试用期过了没买，导出直接带水印",
    "siteStatus": "ok",
-   "site": "https://typora.io"
+   "site": "https://typora.io",
+   "icon": "✍️"
   },
   {
    "id": "remnote",
@@ -8839,7 +9000,8 @@
    ],
    "pitfall": "卡片生成太多，复习队列堆到看不完",
    "siteStatus": "ok",
-   "site": "https://www.remnote.com"
+   "site": "https://www.remnote.com",
+   "icon": "🧩"
   },
   {
    "id": "cajviewer",
@@ -8894,7 +9056,8 @@
    "pitfall": "在 Mac 上装旧版打不开新格式，去官网下对应版本",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://cajviewer.cnki.net"
+   "site": "https://cajviewer.cnki.net",
+   "icon": "📄"
   },
   {
    "id": "noteexpress",
@@ -8948,7 +9111,8 @@
    "pitfall": "换电脑没同步库，参考文献要重抓一遍",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://www.inoteexpress.com"
+   "site": "https://www.inoteexpress.com",
+   "icon": "📒"
   },
   {
    "id": "elicit",
@@ -9001,7 +9165,8 @@
    ],
    "pitfall": "抽取结果有错行，关键数据回原文核",
    "siteStatus": "ok",
-   "site": "https://elicit.com"
+   "site": "https://elicit.com",
+   "icon": "🔬"
   },
   {
    "id": "consensus",
@@ -9054,7 +9219,8 @@
    ],
    "pitfall": "把它的是非结论当定论写进综述，忽略样本与领域差异",
    "siteStatus": "ok",
-   "site": "https://consensus.app"
+   "site": "https://consensus.app",
+   "icon": "🤝"
   },
   {
    "id": "rstudio",
@@ -9109,7 +9275,8 @@
    ],
    "pitfall": "包版本升级后旧脚本报错，锁定版本再跑",
    "siteStatus": "ok",
-   "site": "https://posit.co/products/open-source/rstudio"
+   "site": "https://posit.co/products/open-source/rstudio",
+   "icon": "📈"
   },
   {
    "id": "imagej",
@@ -9164,7 +9331,8 @@
    ],
    "pitfall": "没先定标尺就测量，数据全废",
    "siteStatus": "ok",
-   "site": "https://imagej.net"
+   "site": "https://imagej.net",
+   "icon": "🔬"
   },
   {
    "id": "unipus",
@@ -9220,7 +9388,8 @@
    "pitfall": "截止前才录，服务器一卡就交不上",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://www.unipus.cn"
+   "site": "https://www.unipus.cn",
+   "icon": "🎓"
   },
   {
    "id": "ucdrs",
@@ -9274,7 +9443,8 @@
    "pitfall": "一次申请太多，被限额后当天就申请不了",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://www.ucdrs.superlib.net"
+   "site": "https://www.ucdrs.superlib.net",
+   "icon": "📚"
   },
   {
    "id": "grammarly",
@@ -9331,7 +9501,8 @@
    ],
    "pitfall": "把学术被动语态全改成主动，反而不像论文",
    "siteStatus": "ok",
-   "site": "https://www.grammarly.com"
+   "site": "https://www.grammarly.com",
+   "icon": "✍️"
   },
   {
    "id": "symbolab",
@@ -9386,7 +9557,8 @@
    ],
    "pitfall": "照着步骤抄一遍，考试换个形式还是不会",
    "siteStatus": "ok",
-   "site": "https://www.symbolab.com"
+   "site": "https://www.symbolab.com",
+   "icon": "➗"
   }
  ],
  "links": {

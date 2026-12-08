@@ -41,6 +41,7 @@ function openDrawer(id, keepFocus) {
   var lv = document.getElementById('dlvl');
   if (lv) { lv.className = 'lvl ' + (LV_CLS[it.level] || 'circle'); lv.textContent = LV_SYM[it.level] + ' ' + LV_NOTE[it.level]; }
   var ti = document.getElementById('dtitle'); if (ti) ti.textContent = it.name;
+  var di = document.getElementById('dicon'); if (di) di.textContent = it.icon || CATEM[it.category] || '🔧';
   var sb = document.getElementById('dsub');
   if (sb) {
     sb.textContent = (it.alias ? it.alias + ' · ' : '') + (CATNAME[it.category] || '') + ' · ' + (it.positioning || '');

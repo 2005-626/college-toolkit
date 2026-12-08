@@ -915,7 +915,16 @@ window.__tk.openStds && window.__tk.openStds();
 ck('打开口径面板同步 body.modal-open', doc.body.className.indexOf('modal-open') >= 0, doc.body.className);
 doc.getElementById('scrim').dispatch('click');
 ck('关闭口径面板后 body 复位', doc.body.className.indexOf('modal-open') < 0, doc.body.className);
-ck('URL 同步写入（可分享/回放）', typeof hist.last === 'string' && /^\/toolkit\.html(\?|$)/.test(hist.last), hist.last);
+// 从作战手册点分类回到工具清单
+window.__tk.navTo && window.__tk.navTo('#/handbook');
+ck('进入作战手册视图', window.__tk.getRoute().view === 'handbook' && doc.getElementById('view-handbook').attrs.hidden === undefined, window.__tk.getRoute().view);
+const allNav = walkAll(doc.getElementById('navlist'), e => e.attrs && e.attrs['data-cat'] === 'all')[0];
+allNav && allNav.dispatch('click');
+ck('从作战手册点「全部工具」切回清单视图', window.__tk.getRoute().view === 'tools' && doc.getElementById('main').attrs.hidden === undefined, window.__tk.getRoute().view);
+// 工具图标渲染
+ck('卡片渲染工具图标（172 件全有 icon）', ITEMS.every(it => !!it.icon) && walkAll(byId['grid'], e => e.className === 'tool-icon').length >= 1, ITEMS.filter(it => !it.icon).length);
+ck('抽屉渲染工具图标', doc.getElementById('dicon') && doc.getElementById('dicon').textContent.length > 0, doc.getElementById('dicon') && doc.getElementById('dicon').textContent);
+ck('URL 同步写入（可分享/回放）', typeof hist.last === 'string' && /^\/toolkit\.html(\?|#|$)/.test(hist.last), hist.last);
 ck('深色主题走 CSS 变量（含 data-theme=dark 规则）', html.indexOf(':root[data-theme="dark"]') >= 0);
 // 移动 tab
 doc.getElementById('tabpick').dispatch('click');

@@ -41,7 +41,17 @@ function openDrawer(id, keepFocus) {
   var lv = document.getElementById('dlvl');
   if (lv) { lv.className = 'lvl ' + (LV_CLS[it.level] || 'circle'); lv.textContent = LV_SYM[it.level] + ' ' + LV_NOTE[it.level]; }
   var ti = document.getElementById('dtitle'); if (ti) ti.textContent = it.name;
-  var di = document.getElementById('dicon'); if (di) di.textContent = it.icon || CATEM[it.category] || '🔧';
+  var di = document.getElementById('dicon');
+  if (di) {
+    clear(di);
+    if (it.logo) {
+      var img = document.createElement('img'); img.src = it.logo; img.alt = '';
+      di.appendChild(img); di.classList.add('has-logo');
+    } else {
+      di.textContent = it.icon || CATEM[it.category] || '🔧';
+      di.classList.remove('has-logo');
+    }
+  }
   var sb = document.getElementById('dsub');
   if (sb) {
     sb.textContent = (it.alias ? it.alias + ' · ' : '') + (CATNAME[it.category] || '') + ' · ' + (it.positioning || '');

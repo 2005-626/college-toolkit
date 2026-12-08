@@ -133,7 +133,7 @@ ck('抽屉标题可聚焦（tabindex=-1，打开时聚焦）', /id="dtitle"[^>]*
 ck('尊重 prefers-reduced-motion', html.includes('prefers-reduced-motion'));
 ck('卡片 14px 圆角与 hover 位移 + 阴影', /--radius: ?14px/.test(html) && html.includes('translateY(-2px)') && html.includes('0 6px 18px rgba(28,27,26,.08)'));
 const gzBytes = zlib.gzipSync(Buffer.from(html, 'utf8')).length;
-ck('单文件体积 < 900KB（172 件 + 21 手册 + 12 专业包 + 176 件事 + 31 条流程 + 六 tab 免费体系）', bytes < 900 * 1024, (bytes / 1024).toFixed(1) + 'KB · gzip ' + (gzBytes / 1024).toFixed(1) + 'KB');
+ck('单文件体积 < 1100KB（172 件 + 21 手册 + 12 专业包 + 176 件事 + 31 条流程 + 六 tab 免费体系）', bytes < 1100 * 1024, (bytes / 1024).toFixed(1) + 'KB · gzip ' + (gzBytes / 1024).toFixed(1) + 'KB');
 const stripped = html.replace(/<script[^>]*application\/json[^>]*>[\s\S]*?<\/script>/g, '');
 const ext = [...stripped.matchAll(/https?:\/\/[^\s"'<>)]+/g)].map(m => m[0]).filter(u => u.indexOf('www.w3.org') < 0 && u.indexOf('schema.org') < 0);
 ck('零外部依赖（无 CDN/字体/脚本外链）', ext.length === 0, ext.slice(0, 5));
@@ -923,7 +923,13 @@ allNav && allNav.dispatch('click');
 ck('从作战手册点「全部工具」切回清单视图', window.__tk.getRoute().view === 'tools' && doc.getElementById('main').attrs.hidden === undefined, window.__tk.getRoute().view);
 // 工具图标渲染
 ck('卡片渲染工具图标（172 件全有 icon）', ITEMS.every(it => !!it.icon) && walkAll(byId['grid'], e => e.className === 'tool-icon').length >= 1, ITEMS.filter(it => !it.icon).length);
-ck('抽屉渲染工具图标', doc.getElementById('dicon') && doc.getElementById('dicon').textContent.length > 0, doc.getElementById('dicon') && doc.getElementById('dicon').textContent);
+ck('抽屉渲染工具图标', (function () {
+    var di = doc.getElementById('dicon');
+    if (!di) return false;
+    var txt = String(di.textContent || '').trim();
+    var imgs = walkAll(di, function (e) { return e.tag === 'img'; });
+    return txt.length > 0 || imgs.length > 0;
+  })(), doc.getElementById('dicon') && doc.getElementById('dicon').textContent);
 ck('URL 同步写入（可分享/回放）', typeof hist.last === 'string' && /^\/toolkit\.html(\?|#|$)/.test(hist.last), hist.last);
 ck('深色主题走 CSS 变量（含 data-theme=dark 规则）', html.indexOf(':root[data-theme="dark"]') >= 0);
 // 移动 tab

@@ -701,7 +701,10 @@ function cardOf(it) {
   add(art, top);
 
   var titleRow = E('div', 'title-row');
-  var ico = E('span', 'tool-icon', it.icon || CATEM[it.category] || '🔧');
+  var ico = document.createElement(it.logo ? 'img' : 'span');
+  ico.className = 'tool-icon' + (it.logo ? ' has-logo' : '');
+  if (it.logo) { ico.src = it.logo; ico.alt = ''; }
+  else ico.textContent = it.icon || CATEM[it.category] || '🔧';
   ico.setAttribute('aria-hidden', 'true');
   add(titleRow, ico);
   var h = E('h3'); markInto(h, it.name, q); add(titleRow, h);

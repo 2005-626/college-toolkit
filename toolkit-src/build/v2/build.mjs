@@ -176,7 +176,7 @@ function stab(v) {
   if (v && typeof v === 'object') return '{' + Object.keys(v).sort().map(k => k + ':' + stab(v[k])).join(',') + '}';
   return JSON.stringify(v);
 }
-const WL = new Set(['site', 'siteStatus', 'siteNote', 'checkedAt', 'icon']);
+const WL = new Set(['site', 'siteStatus', 'siteNote', 'checkedAt', 'icon', 'logo']);
 let diffN = 0; const diffSample = [];
 BASE.items.forEach(bi => {
   const ni = byId[bi.id];

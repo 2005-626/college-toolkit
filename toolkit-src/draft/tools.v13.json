@@ -81,7 +81,8 @@
    "name": "ChatGPT",
    "siteStatus": "ok",
    "site": "https://chat.openai.com",
-   "icon": "🤖"
+   "icon": "🤖",
+   "logo": "data:image/webp;base64,UklGRuQCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSBEBAAABgFxbe5vok7WDCpiwJrN1QW4HF0BYQzWTpwgybJGl/yPK+juICAZu2zay2t7epzwCDxgLvBeL35OE4++ieAesQYwMGE62jLCdjYAsEovG+EwGH4SU4APpxg3YSO98kF5ig3jyswP71PM1K2ENUnGVP7QM7VtnAhU3bWQwtvlDzyQ8f5rWWJR0TKRiCWt6zktqxLuuwZwVmT6Z4WUvkh6RfatgoILAYileEy/Lf+3wf6RoIjwFKhHRJpy0C0f9LvoT6b9LS/tdXzDT/RdzmK7uv+rd/8v0iWMJq/+v715sUr1Yt5E9erVK82qdR8TrfKZ4+dGBjXrt6rw+R73G/dSjWbwuTIbPdaGurhyDnGrqCgAAVlA4IKwBAACwCQCdASogACAAPpVEnUslo6KhqAgAsBKJaQAREbHgvAEA780/Ny+N/4X/h+4F/JP5v/rPzU+EDqR/12TBSKRapaoFe9h/EJGL+54CtuFMzCAceX2gAAD+/sK0wpy3v3wnzexplVuk39fNdJg/+Q//qvE3F3PaDRgUWeuRLHp+XXn+vCWO8ScnZAKdn/C1/6aPfvcvyuTBFNhxLDK//9XTsLIkKb5xwf/1Gn/Gha5SS257zbI4pe9Zde+CzOx/qunIk/h9UXRSXGDRl1bPTFFLhJ2J7wn/Lm3Zs/cA4uvVP4/cjt42tTH2owuH2+EfGXY/x3O411piJUQEx+0NZ7/kBABELmU9jMB+8blmn3f++R3yElFCgs8WSX9GRe+dysIF6lusH/guY/5q62oe8gaEdeb5W2EFZV+SkUO9ccyO079qoBhv362VP4yeUmZS0USjWp5jmryysXQz9ypsUllZ427MdZlNQPSQxjLVthbhGPsL+0/+Dlwpr47QkKEIHV2W7KI/si2+y1Em0cVThhg2Og5eq2I+XObrL/jeNCcTP3h/3uNZWMUkxIAAAA=="
   },
   {
    "alias": "Anthropic Claude",
@@ -138,7 +139,8 @@
    "name": "Claude",
    "siteStatus": "ok",
    "site": "https://claude.ai",
-   "icon": "🎭"
+   "icon": "🎭",
+   "logo": "data:image/webp;base64,UklGRvgBAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSHQAAAABcNRIkiPxJ53xmB5zBkBETEB/3MfuHXmBgV4aVAaLsintEho3WjG0GPaUA2jPQGFxMcNRL50/6ajVVSfzgcd9otcHc2WxyGGTzYw2qmg2OJMuoYiIrhWaxFVLQygfe0hlCS9GGt+16NOys1gMltHwjd44AVZQOCBeAQAAUAcAnQEqIAAgAD6FNpVIJSMiITfoAKAQiWwAnTKEdQe6cZtmBtkbsA3kgiMSNgeC2NG9c/f1rL2EeShlRk8IijVQAAD8RaL1RPIuecStae1xUS3Ec4Tf0t8EsTpudHHKWtIPDTNSZ5yX0NCQ+0/4wgjMLhMc/4ql/+N31UQ2ldQtrXqInY34Zn0OHf535anuRkHzBJpNt6HoNK5eTfbH5goKOexLzD1rx5YBNGWWuiQ9Hwff7/LEyH8NIFmHtXz74YyEjhNwjCHC9D+XpJe16emapwj92dmv1Dd9ynubegqbWK58zQf8MtJOlyCSY6uJtC2hgkpC/lCgvW7D3OC9QXp6ijIyJ6+k6/epvFMK0p5ASmBHbI8OuhfdJyuT0EMSMot5AMbgjLh3s+kycGUPAYnptd3QpJc4c6IGfBsOlZp1CMajSP7PNIHCJIfVFZWGzwvZq/C03VFvp7DoAAA="
   },
   {
    "alias": "月之暗面 Kimi",
@@ -194,7 +196,8 @@
    "siteStatus": "ok",
    "site": "https://www.kimi.com",
    "checkedAt": "2026-12-06",
-   "icon": "🌟"
+   "icon": "🌟",
+   "logo": "data:image/webp;base64,UklGRlgBAABXRUJQVlA4IEwBAACQBgCdASogACAAPpVEnEqlo6KhqAgAsBKJZwAUa20jPoHGZX2sUBL2diLI1fILuYCz5DbCIakSIap3csGAAP7++tsDednR+cx/od/+Rn3+RMYxhOKJHrETud3Udz+8OPR0M4vsk6XzgzApsKMO0vmbTnaEk1PG2Hz/OY/bH/DyuaJ+nfwX7TdRU0n9zBP0I8ff7zsuwvL+CRuzkigqa/Lgdsn0zrpWtplq0NAIfYJ6X7XJfNdKZI/4z2fj5j+af1F6O6+mZte9Te5OVLL5Xhx337j7ttQZtzh/3L159+c6Uey8vUHJi+38Wylj4w2t6ZarlX/CbjX5GcuG+AsCVzhv8hY+/N/ujUDkozOMPScCWV8beW7sD1RgGEBnoKY0qjAy7i/Argri+nvUMlrhglMvqzSukwsyf5uSpl69FqnyII1Q25VETicDdyAAAA=="
   },
   {
    "alias": "字节豆包",
@@ -252,7 +255,8 @@
    "siteStatus": "ok",
    "site": "https://www.doubao.com",
    "checkedAt": "2026-12-06",
-   "icon": "🫘"
+   "icon": "🫘",
+   "logo": "data:image/webp;base64,UklGRgYDAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSBoBAAABgFtbe9vmA9DxcAKxl23FleI0sXLiUWuOoziDs03WCuD/OUL8N4gIBm7bNnJmd+8uvkfgjxgH1HrZtpAy32TDBHAGIbFAO31hQF6vG4ANwCEan0jxpZBSeiEP8xguYI0leZKQE0+uGv/Uovv4LwsmJz52Yf9Y/ZmeFcTzuQ4LY+MtT6wkJ24jaxxmv1ZVx3C42nupCvHHtkH6G6uHBZJcpDpEPpIhSyqkZD8Tr4GXbKN1u5xClRRCpYgehTJjvtNO2eg36mvdKPnQfdc8wUJXFylM+6ipq/0VHMaaupzBGRtp6jq2Rs0LNa/+83JFejmTcdkIEjeeH87x+jSOAgZYoHH9GnIvaRuwCIlxQDLMNnkpxfahVwv8VwBWUDggxgEAAHAIAJ0BKiAAIAA+iTiVSCUjoiE3+qgAoBEJbACdMtPrmcttr5o2X4IAmVhjPvJF2lBEQbxlHvtaOiUQieXkSWNWRvsESJISsgjRz8QA/v6cN2Mz5qFpjyWdKWyH+P8oU1TDE1O8/+dB+/a58K1W52jmsnjTztJ+tPs0n7zo2KQP47K40dDVu84aXYBNxAWycqS2cVgNx7CSyr3TJzaKBnUQu0HnfoYfsN29bSAv5AEHxLwwfLl53NuSd3j3l2LZC4mTSeL/smLN++YgiE/cbzloBOS9rNe815H2m86Oote7ooeKy31w0ZPijMhoWgjVh6YR406r5+5FPry0HQqQA0Ydk4Jk1/bs+N9SGr5BiBu5tBFBh1F0HfJMu/agMjgUPl40hjywBkEUp2B4CMl67JSO/1n0fJ9ASnqz/xTxPuFPToQJomNgUzM+3nu5s44dsheIOhA1URQMgikyzNeLCGztWaVsd46JouL1yt5eyrabcNd0cl4dmlihL6ip19xtip/jmktdbzT13aHh7M6+GpMpnwH6IjR5vQXrxGsAxObpsjExk1FXv/ycCS16f5hS6hwi3lu2K0aLbbYc6fkaKxBqMQ9AAAA="
   },
   {
    "alias": "阿里通义",
@@ -308,7 +312,8 @@
    "siteStatus": "ok",
    "site": "https://www.tongyi.com",
    "checkedAt": "2026-12-06",
-   "icon": "🧠"
+   "icon": "🧠",
+   "logo": null
   },
   {
    "alias": "腾讯元宝",
@@ -366,7 +371,8 @@
    "siteStatus": "ok",
    "site": "https://yuanbao.tencent.com",
    "checkedAt": "2026-12-06",
-   "icon": "💰"
+   "icon": "💰",
+   "logo": "data:image/webp;base64,UklGRhADAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSEABAAABkCPbtmpVa5+Lxe7uqWv6OnFpjmvk8K03rq3A4UnG5ey90Ms5PYiICcCrrhoYSPf+F9Uuf3xJBwWJIK8AU8vXzHl7tABIjgStu9ekV3thqmRlox7ujSqM/iAzY07LyK+jqH7FoXDGB+U7VVkswAEQDBepDKg8H4RApPkbjUGNv7rEJdigZ+CMu6jCXNFrKPWX46g7Zcbg99xIeu5o4UyvulMqI3oufbEoanvfaTGM/y8ZuWixVGNZMdblP1oM44890xhqX5boozDtvlILZ7zrSTZ4Hy7jaR3GL72GUl+cQxV2mYXy3EDipOsXLYzxW7MIBIPn1BDK4jAEgEOhSNX36APPCnB4WY2xr2RmeSwjf4yiCq871G9USFV7YerJ6902JHhbgMWjO+a8WZkCBHklgQymX35cmhb/76UDQLXDq1ZQOCCqAQAA8AcAnQEqIAAgAD6JNpZIJSMiITf6qACgEQlsAJ0yhEmahAPQA6RX9xv2A9rFogrQUDPtp3pQuXBaIobJsb1XGKucRpbwgSNmAP6THtb+/HTw7X4SvFkeGzOf4/wzkz/a63yOQha4+M2ZDra2Tiqr+4zz3ArUmR/Zv1V931/SwntI6uocT/o7AJ/8SNRrYowUX/nK32EDeG3v68NQTfHkbhyL/7wN4FdT/jh+lJ+Tmkf/yOP+Uz/1G5GXX/xFFHl/2Fn/v/0PrbhbDp68p3NrXC9JbI241eobbi4WleTlRrS4hzmeGdUDV5IfwXyLm/KEN8sVnZQNnz0q42phC3Z9H7GEHfsSaPhySv7nqOFsFuc9x9/P//OovYtPsfSGur2NAz+gru1ks6szsZzYCy6h8ukiGYhXvrbgBs06OBf3OzsM7xGONC+jfwK4OX8PxDwqWRCojW9fXzcOOkTYv8ParO0S8ku+DrY4nnTlx21Ul6VPexud2KWXTHo/cbNmTpofAk9GhSiMJhXakQrbmy8/OoJhMsPIgaY8b/w+vTApfzEXeD4MRWB/AwAA"
   },
   {
    "alias": "腾讯 ima 知识库",
@@ -425,7 +431,8 @@
    "siteStatus": "ok",
    "site": "https://ima.qq.com",
    "checkedAt": "2026-12-06",
-   "icon": "📚"
+   "icon": "📚",
+   "logo": null
   },
   {
    "id": "deepseek",
@@ -479,7 +486,8 @@
    "siteStatus": "ok",
    "site": "https://www.deepseek.com",
    "checkedAt": "2026-12-06",
-   "icon": "🔷"
+   "icon": "🔷",
+   "logo": "data:image/webp;base64,UklGRvYDAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSCECAAABoCzZtmnbamOOdW3btm373mfbRsku2VbNtm3b9nvX5l5rzl7YePyAiJgA/mfNrMzCXzILIZg71a02y6hq7dsbRt9dySoEBxysw+BRfZpPverjdbfVtTpcvCbDCe4ATvuz3tlQaMdKSX+0CCHwmJ4YgwN9z8fZb7mqloo/u5EFnk3asT9Ddzr655XOMVIeU0UlfTebutyYtunH67dLeoipMUbVGFU6mDBLeZKUb9ceDT9KpZhqUEw6Ar9VMeW5dFs4QOWpSFVSqdCh1LleUdp8ZX17LP3+1vt/SioqScp1PmOlnw7qDbY8H4a1nXXlCilKSSseXK5Cr7ye9DwEoxT7WQC6XClFFXp5SOfnVJJy3ZFlwA4ttsw8gwV/KiZ9+sK0xl+rFHOdStlGnU8GhIwhvypq5fLFTN2aUtJUHPhKbwejPGPkhpikO9u0+U55+q4BBtyZikl4GRkHqEhJf/wh5boAB9hbegw3wD3jNhWKklLc0J1Q1uSbqH2pQ7l7298UlZJynYJT8XDla4dRJ7DPrsACFUmKejJzqxD8WaUfx+HZ3XqgF5yuIkW9WN8ClWj3lbT+SKf/Ni3fA65Q3BHvGUP1QI+PJb17yR1FIV3WnRNV/nZvCxUItL5b5THmhdZ88vItN3/0y/cv9aAKAXZ9Q9WXnwxZ4wbUbEaYddErn3/y2ZvX794Yc8CsFnCAunXqAjiYGX/V3A3A3fj7zYz/IABWUDggrgEAAJAIAJ0BKiAAIAA+lUKaSiWjoiGoCqiwEolsAJ0yhHj3rtuFSA8wGOAc+B+tfwNftaWgJlL9kvYA6M3oLfsYtjAbg7T9570+K7c7JkVAAP6eoXbIwXmqT1do0VV+g+g9Fr+JgMwlmp+XSCCzo1hOj2Exi/qaohcIgjF7Ssu7KRZj8woyorIx3NCB/8uSr6Qv84DCDBav/1DH+V/jAr/z/YOP3rfc1QtyTY318LmWwEfgHgHbm9DR70Z5HUD7JD66x2liyOLlf7jUkzbpIIAxXtPo/O/D6xCPE0rtSuI3339X+z7n6vnfbT+osfjW3F/arhClkl08qGj0wbPoGH2PvmHdbIfhrP+pGeTzwUtY+Ttm/MVkr1EaHkFCjAbkN3qSzqDbP6KnTIbbe5fuomkECrneKeE9HyFSJLQmZ6zluLFLQnqCC5in2dfvcIVtsLN5De+Q17wDgZiStdJfO6+LJf+U+U4l6AKRUznJ8x8Pkt0KVdIaGoX7e8Z/ohRiqmhOAS//cv/8/mQvuhSslav4nfzaSG/h9zR+r5FHfUzEW51gMeKmHE8O0ihq+zUuAAA="
   },
   {
    "alias": "Google Gemini",
@@ -534,7 +542,8 @@
    "name": "Gemini",
    "siteStatus": "ok",
    "site": "https://gemini.google.com",
-   "icon": "♊"
+   "icon": "♊",
+   "logo": "data:image/webp;base64,UklGRsYCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSBUBAAABgFtbe9vmA8CSUivHEXKehvY+yq0GsLSLcxVKtamNCN85ZvqhCSJCgds2SgfH3N0jsF/RyDLoKFXTqYpK1Zm1ZyoiMeiTA5iItDVnWB7JkwQdOscuEnHd9cqH4Fc3wiqt00860vEz1VpkmOSW6wQCNcCIlgWxHKGuURk0X4r5YnbcgFHlGm2Ax/c8X6WvD4DReYUGcNLe5flq3bZPSjX6ZjAnPXOEUFJPzvpXuT3/WnLnWQcGR9qf7B9/ltyWQNaiUBguyLIKCnn9aWcr7lKe6P5DOFHku8S+q4QX42peyHj1XeTVdyoywOBmnfNyfQMTx+sOEnlcHCzIeSsisAx6ZA8mJi7PI+NSFeNaRf0LTxk09ioAAFZQOCCKAQAA0AkAnQEqIAAgAD6VSqBLJaSjoagKqLASiWwAsSVBOz/gHEValGI8ID8NaID9cuo3vF/7AcA7+1/pYEyjpDv6wFuxPV+Ko1mVfcJvETL2YWgsZd83csgAAP79myWhU/rGO4ipFDKMwV/zRIUFSOQIQUYZDmIrKlrFkkeziENIKq9ji0XJ/5BlhVRbjyyAQfLQj/ybfWIUwpeX333vo2u7jULG4HWT8ydpGwP5Yn2u/hRXXxIY+HPvflS0JLuyMJ6emrtCW98UxzkXnDfsgdPcaEM018fQwfVi9gFJMwHv2dB59YTO9eYB3cjj2CJR9ZUbUMD4IWDOpz/axH/9YOTRhR9B9UZ91HSxZganv51kZ7eTcGic/o6A6Zxwbwm9/xhusUf5bTSixYOJFhUq+GR15VQ7munrR4LppUnl8VcaPDIrUgvEzQNpOCmECxi12F47M3YEwUWiAOcR/+UIUbXJXCV+0LU/uTpWVUJ7SxubgQQesfbP5sp63xMXqPnOk4zD8CzLt4oloAAAAA=="
   },
   {
    "alias": "Perplexity AI",
@@ -589,7 +598,8 @@
    "name": "Perplexity",
    "siteStatus": "ok",
    "site": "https://www.perplexity.ai",
-   "icon": "🔍"
+   "icon": "🔍",
+   "logo": "data:image/webp;base64,UklGRgYCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSCwAAAABUBoAbfMG/5uMB1EEW2xVREwAmvJzcdEOFy9zlMPy96+UeJljOdxY6p3YAFZQOCC0AQAA0AsAnQEqIAAgAD6VPJpIJaMioSgNULASiWkAEVB+gfkluAX5n+IHhA+pTRX/I6YD9aeMG7d/t3ob84LOk+Lf472Cv05/2/AgfsceLY32MFDzbmkuSMC5UoErwlTVgsiW0utxLwpzMAD+/qBD039JUdrZRFdx/KJblZnIVTythEpHCSyitbzk+2zqjx3G84T/1wnbFYUvhra3daCd/U53rNXvvqc6/7FgxDx/4P/HcP/2BtTd4liTDsrCSbRrpGcvnO/jpWWQAR/1EBGGVKtZUaakT0zZfoWDe2wGeotee/MZT/IerkTr+WLW4AyKj9m+Ad2vEH7McuRJSPYi+bPNfrhzdKa3oGhRtVIT+l38Z3zv/aQwyzhZGqhFWPHvLYhczGN1c0KtA71s+U/74Sch//10HKgAfeoda43YbbfcP6c/PK6ArEoi1VwfK/+aL0Y8eFr/gqlcAaoWZI6yP9OdKroM1ZCkLVYrWJd0989NwPEUE8VO+jWeNgb62L4GBWQxjxY0/r692XWMhGpMD61ajIkxFrZe9XEYM5zDUFisXwrzz6YLf/rnpkVkm4LNhunbRYgAAA=="
   },
   {
    "alias": "Google NotebookLM",
@@ -644,7 +654,8 @@
    "name": "NotebookLM",
    "siteStatus": "ok",
    "site": "https://notebooklm.google.com",
-   "icon": "📓"
+   "icon": "📓",
+   "logo": "data:image/webp;base64,UklGRlACAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSBEBAAABgFxbe5vok7WDCpiwJrN1QW4HF0BYQzWTpwgybJGl/yPK+juICAZu2zay2t7epzwCDxgLvBeL35OE4++ieAesQYwMGE62jLCdjYAsEovG+EwGH4SU4APpxg3YSO98kF5ig3jyswP71PM1K2ENUnGVP7QM7VtnAhU3bWQwtvlDzyQ8f5rWWJR0TKRiCWt6zktqxLuuwZwVmT6Z4WUvkh6RfatgoILAYileEy/Lf+3wf6RoIjwFKhHRJpy0C0f9LvoT6b9LS/tdXzDT/RdzmK7uv+rd/8v0iWMJq/+v715sUr1Yt5E9erVK82qdR8TrfKZ4+dGBjXrt6rw+R73G/dSjWbwuTIbPdaGurhyDnGrqCgAAVlA4IBgBAACwBgCdASogACAAPo04mEglI6KhMAwAoBGJbACuPQC6A5//TAN5RIjUX+tBuSZez2lKEdPTXwVzuG3f+OUDwAD+/KYstK+Bu1hnQh6fkz7NXIGTOi18mFYHXNBTA5OGrFUTStrQ1/oNgLTooGoChTYG+KpfHptlzehr1qInvyz6JirW6KEbJ8Ew/+PS3rzo3tZd9+PVd1R5w+1RsaPOrYmKr9IOtPJYED93QBzjbzTYa+6X/wc54Dn6ROkk6PbSyeqon2JvReGK5UsageYt+JZjWp5gujR596rY/c14aG8YjeDfWfaMDTooeWxRlaULGYHxwLzgRScRsos7HcPu+N0PXjnFlMT2Pq/Ar8Ddiup5yD19/XeAAAAA"
   },
   {
    "id": "feishu-minutes",
@@ -702,7 +713,8 @@
    "siteStatus": "ok",
    "site": "https://www.feishu.cn/product/minutes",
    "checkedAt": "2026-12-06",
-   "icon": "🎙️"
+   "icon": "🎙️",
+   "logo": "data:image/webp;base64,UklGRlIDAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSIgBAAABkLNtm2k77zezcWJUbI3Otm27Tyrb5g9wUtlOb5WpjMrOzsx8b7FmreM+IiYAVVRs9oqobEHjiYMGD0kd1gsi5ZGGp5n5EGw5ksuoXoOqagicDFseMZj5j4FRr28ai5QDyGHUX4YIPVfAZrAR5DC6FDQS9GWDvBWTswIAEkEOc+k1Qc9hSLdDIZJADhvoI4FX15y7dX73mKaAvNgLIwmxuEyfyLgEwD3uBAwAGGn2XkMkOO9L/nbRAPcDT9VDDgAsJjFGUvVvexjgAUu81w7WALA4S5/ieQQWwH16xy+LASsooIPTmIa/7cTE6MnLnQGLVrdCiuNhGKRQA3/ubIZJr6mMavjTRrKQnvx4l/SMO+6ARSaqJzUw7vi8npFykOqZ6vmpPQyi9zQto+PXvjBICh6xVJ7g+bI7LKIGM3+QLmiKukCebQGLVEG7kyWSwbv/LpDk0+mARUYDdNr2xDH+/tS4PESQ2Rgg13ri0g2bl8/r0hCARblNDhmtFVSkGJvL53M5I6htAVZQOCCkAQAAUAoAnQEqIAAgAD6VPplIpaMioSgNULASiWwAnTKEdXeZ/jBywuyTYZ2Fx5hFvMB52emAegB+wHpkew5+2P7d+zkno0AHtme3AjPc21r/9JdULM/SX4V1/H+IAAD+w/ktnzR2pUVe1ofg3ILM0btZf1fLyH9h3kLemczvOFAEX1sutUxBNrxE2mMg0rmadwFr06U98tOyh8HqA7QlYB3f/Kv/a5/8QH81LS6wHo34LH+pz38zrdkAQXxfHX3Pps9Xb82FW0gSSMzog/2gK5gX2cpR3qeAXP25ZMXV7xTayHim8kXIbSd0XmAreWgdWOizY85A0P2w5zPljwZUqgpM2CE+u31JMDnl9AoFylS/31iqtyEmQY2Ocfi5iVFAqzhGZWcUAWkrN/MRBvnVBaWv+By3P/xn5pws8H1Wf5M/jHjgejDT+ILdH2eFHRJ4tKff/wh3YZ9hIDU5lq9pZJ/q0dLX9CR2HvzZ4WMzrrTFaDzsp7WtUw1v8H8L76mBask7r8vAX7ZX0X3NA2oCT9Ts+AyMBbW8VkynzUi6ld1VHofQAAAA"
   },
   {
    "id": "icourse163",
@@ -756,7 +768,8 @@
    "siteStatus": "ok",
    "site": "https://www.icourse163.org",
    "checkedAt": "2026-12-06",
-   "icon": "🎓"
+   "icon": "🎓",
+   "logo": "data:image/webp;base64,UklGRr4CAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSDQBAAABkGrbtrI3+9xzwz42vwxjVVVeoMysSUaW34HpGZgkg+N+o7Iyutx7z9nio7COiAkQwbKLRg2ydAMRlSEGWZrFD48uLWzpdANADEvByj/F7ePDAohKCxG3nJKT5L93ZycAaJUEjSoAK91SJvn/6f4uQCXEgMo4UFV2SyTfH0Nld2fLwqVHHxabkPRs5LPNPSMnbhd/uMRm/F/8I0lPKZu3IzPJnMy59G7ODXTK5r4slTmZL9n1B8UPli350gDdg/Onrn34w6VWQTl2Dl/5Tm/hbjkBIhoVAPbTGrilzDKqRXp0d41bMpZ/FA+u1QCKPSW3RJK/3187NT/YjaYVlkjatyuHhiLKos1yJvPr05t6AECjiqCpYi/59eKMANAogtaK7Xe2dAOIQbDEXQBiECyjqGDlA1ZQOCBkAQAAkAcAnQEqIAAgAD6VSp9LpaQioagIALASiWwAnTKEdJegb0E8AbmB1AHKzfBd+5BaAmVzdoIsriBh5RcsITCGT7IB7xVAAP40apOT+7u0w0Z/iVzMfetnSpLyfEQCQB3vD7RKq6MdVyr3/PXwt/6uFqwiOO+cuh1w5j/5TPW3q3j3hOCXX9e15nDH2O/+ZAICygECKtgKmayTb17bTcvNOwHqcc9adQzx+9HTZgDWyK3ExfPwDvI/XUY6gGoKLCv2aIOI0DL4/DH6D9Pz5dS7xfIs1bwA7GQHIed7KUZNJIBN4M1aEZ8jgnkzAF62KtBn+ciNvmAE5f7mAhQ0IlrQTgBT24WRq8TI4IbeXKXBNkBxEQB6hHAKHjbKM+mTEwHvzDPmje8hCNiTfPQIuENmdEBN78TZ/sWefrSoDX6+o9B/BX55jc42T6wHguSUZ43HunXbOzCUPmP3gV4tGTfXYtupcAA="
   },
   {
    "id": "anki",
@@ -812,7 +825,8 @@
    "pitfall": "一天做三百张卡，第二天就放弃",
    "siteStatus": "ok",
    "site": "https://apps.ankiweb.net",
-   "icon": "🃏"
+   "icon": "🃏",
+   "logo": null
   },
   {
    "id": "maimemo",
@@ -866,7 +880,8 @@
    "siteStatus": "ok",
    "site": "https://www.maimemo.com",
    "checkedAt": "2026-12-06",
-   "icon": "📖"
+   "icon": "📖",
+   "logo": "data:image/webp;base64,UklGRjQDAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSGMBAAABkLNtmyHZA3q/qj22bSuzbduhjeycVBEz27Zt28j2mujYZ6arvne9XRExAYhV0oC1a2EQs1ig5GZyBEz+xFgLoODwB0zxWXExgBjJboyxaWkCADUX3CEdnQ5DGvJdte2ss79J70nHgxCgYudGDRrUb9yu57DJi7deeZ8i6R1z/FVFBNWepv4mkynPXCOvzFk5CWnAQuaq3jmvzKPXNw1gpIfmEqPydTlBnSQ1LkbcCJT6GkDd304olB6AEVehUCKE5ymU/hrmMqr/Z0Cve1E3GcJxLrpoAM8XVdGPQRYBfcMsEPQPoZyNMOQYoEcQ7QHUTob4VxUonKDG5flEAHObPq6IK2EEKxjFpF57waZhIF1MEc9bI0ZKPKKLxfFPCxjAYjYjp/nxTvmrPyyANFlIkpHzqtlUvfMkb7SEAQBBxbFLjn1nPj/uGpUGi7y2nL7m/LPEp58/P6U/Prl8RC0AFtkBAFZQOCCqAQAAsAcAnQEqIAAgAD6VPppIpaMioSgNULASiWkABmgaTVmP0BP5F/St9V/Strq7Uq5e8ws/5uZPLTdOwlK7z3KJS1PbTY3SwAD+/rsqWzmnbHoaf3ZUeadtHwOPE6b/4n/uqNodSGWgR5dgo34lruLReJRERIF1+z+Sdj8NNfcQ1EUDbttG9OSm3orTHC/75A4n/af38yob+Ia/+bf+3PuEo/+IMDeXbPpx/8zcBaqUf8D0FkIkkyXt8jitPEfe/wOpv51SA3FcaGujdY6TrbUCAXxT4VVOT37LB0aXXsYyp9h/xX/tuZk3oxIOUU0g46F1WcR52jEz/JPiw2Xd4IC3Meb/FL9TwHNjvm3YoAaxHJ0qS/94Q09FiW9Lhi77Q7iCaE0o6zZixzormo/13C1bhBuzPycW2l0/yHHEuykhBtxYj8fjrW2zbAabVw3SI2wIhIyrH8yiuzaO/orf2UO/BF6hm2r7FIi46rzNppF15lin7MLF21ElpFjZ5lklt0cDJXKegRPFgPY8lzJPh9yudeiYuyuSHKVvGfuAe7lWvm2N0ibGzgQAhwAA"
   },
   {
    "id": "mubu",
@@ -924,7 +939,8 @@
    "siteStatus": "ok",
    "site": "https://mubu.com",
    "checkedAt": "2026-12-06",
-   "icon": "🌳"
+   "icon": "🌳",
+   "logo": "data:image/webp;base64,UklGRlgBAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSDEAAAABUBpJiiQ2NYqM3zRIhUJjb+2piJgAaO09HxNIH7XVjlzD2vv+lzXFMm1OC8Tm3ZYCAFZQOCAAAQAAMAYAnQEqIAAgAD6VRptJJaQioTAYCACwEolpAAgQLoDqAJzQnPOmc5S5vIvYQp/MUmUmkCmJPMHAAAD+/xIv8DeTxv0O1w+1r7z++MLjv924JC9T95uUJDtJ/H0Kej4QfVmngPMyrVt00pRc+iIcjdXJaf+Uqubw7jMn+v+xfsj433p/px15rLZOU88wb5nnkHCvcjOWmxTxnwbG70ue6Zf8P/ipFOfaafrXjCe/kVRm0T6CIthLNlQ913G1bqeylVnyF4MHTxM09beR/yY7J41Z+XQKDV9WRsOLaLZhBWs9yEahBeJjN9CvcCEHyiIrIXWxQB3GP0h6OWJg3eAAAA=="
   },
   {
    "id": "eudic",
@@ -981,7 +997,8 @@
    "siteStatus": "ok",
    "site": "https://www.eudic.net",
    "checkedAt": "2026-12-06",
-   "icon": "📕"
+   "icon": "📕",
+   "logo": "data:image/webp;base64,UklGRkQEAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSDMCAAABoHRt2yFJ1n+/X0QU27Zt23a2bds2VrZtjW2vbNu2Jyu+711EZCEiJoC8G6FgDQzORhAxxuSHUOl2HeCnk49iAEP9D9RdBNKLVWtQHZBUIIgUfkP/1x+n7Xnkw9//Tn6eLQKIgLCmP8ZjoIaaS1sHU5lYj5t/lpOAoc6pqs0JrXPWzQq8BH56EDmmhwhIaCRlmLzKEKZ99HwJPE67XyqRF6s/Fh/KWv2vDD5nVJflSZ0bMJQV9qdScU9JnkK7cygrNVk2xv1Tg2G5s/p01ciDWeJxRpOaYHhePgmGslobYDzOalKH50XVdok0jZzUpCZy5Zy1SbsmhTG3a44OiHPWaconIhUIGGKti7M5qqru7x9fe+7JZ58Yykrdn+ExRcO4UNW+8bEeqDAmAPyILQPjXZzTtze39k/qbIYRjfxcGqZp6HQgCT2XARzRuTLSiIhEfivjS49IXyZ8mEFaRrBPpzNCACK/F0dko4bagzGjSRPYqhMZnmJF+P9DEzPhTnXdKOwJ1F7yajhOUpgNqqpfzqHIN64LPgx5RFV1MkNjBtFkztTl+17QlysO0C5Cx5f0i1NLJ08rlzU+ZmFbIVrz8OtN7k+wI3lXVx+gzdQWCFC42+Q+JcFAi/1rm+98uT1Ake7Tu2WRMqPN+P6lIaDk5M27fCC72+QumWDiDNBg1NAaQNAcyO4xqVM6GHJpgMpDRg/s36dr/35Dx7dPA0MeRaB4mdJlypYpXc4DQz6KIbUh9wBWUDgg6gEAAJAKAJ0BKiAAIAA+iTaVSCUjIiE3+qgAoBEJbACdMoMu0YEGA2wG4A3lHnxf2q+CL/Cf8D0c09HLA4nMaQ9O+wB0TfRVSxk33HB3Db9pW+9MhNlOWOABeN8vikbIAAD+b3fmW5GdmphijTdwLYg24HvW0zRmGO1rdVXBrOPQ7Nx8bmoPJP/1SjLOlG1NivxQh36OlsPUu6ZPkoM5pcYa3LZBp/9SPJ3oK7tPTFdvkcmpQAycBP9Tj955QJv/Nffe54QAZkP08YGv1H/8ymB2sZtZyur5n7+E4nbgePfngl35oVSiSOjdHoQreb9e3zbq207FDriWB5oJaIypUR/oK0iQU1pZ09dsaeoJ6076cX/52J5+/c51HywBkSung007m2zeGE6mGCor03ECDueDC4v+4MqN35LbNjZEFMd0Er08rAuVjTmAlYWp8BQmJcyGnSaEowk9BWFAhWONWEsHdxX5LZyjXBVRSEBTuNlwLP3Pp5HyferIP7ZsiXQlJZNnu/Mj55Oclsd5H0Z/ziKvIx/pqpA1jwJSo6qboCL67+fMoqPT/CiSHNJvC2mafNqrDLYMtm1aRkvB22M6vpot76pTeb2PEUxGNjKfFTlfxkyCo08T/s0WqLWhF/8KNMUf2kmBxMaftxUgAAA="
   },
   {
    "alias": "哔哩哔哩",
@@ -1037,7 +1054,8 @@
    "siteStatus": "ok",
    "site": "https://www.bilibili.com",
    "checkedAt": "2026-12-06",
-   "icon": "📺"
+   "icon": "📺",
+   "logo": "data:image/webp;base64,UklGRmQBAABXRUJQVlA4IFgBAAAQBwCdASogACAAPpU4mUgloyKhMBgMALASiWwAwq/CCALwA3iVfgaQJnkJPbNABovCdwyVo06BjM4EE7iT8VoY6AD7Nsb4MUmMAGVMnjZ0qHn6QD6qFWH1taLIZEFTceWCS9nrThvdgJ2hjPoQVn63oJ7G1sv/8FSlcla4HRsXjKP1+LxlGg/zc8XlQuEbzy/1zC/+mF4a1ZhzVAjYv7OJTzwDP6Yuoym5kLw5aRBlqLG6/IOKHL92MH4Ux5qAnvEnWTyZqC+qzcM2I3G0/x+HE1oPMA+wfoUxgeEq902EnHxg55K6Mv88HvplD67k1W8XI3EU5/4pqTSJ/sYNU0UnyuASPmeg3nAHL4VyWe7b9Wdbmeo2ysXlz94BxjBN3aZ8rRLKKiWsQUtSmeZ9fTE03HBKjo75clI++64JYlKIG2gLTGYU33L4p9QIvbg9ao72ABf4iP7AAA=="
   },
   {
    "alias": "XuetangX",
@@ -1093,7 +1111,8 @@
    "siteStatus": "ok",
    "site": "https://www.xuetangx.com",
    "checkedAt": "2026-12-06",
-   "icon": "🏫"
+   "icon": "🏫",
+   "logo": "data:image/webp;base64,UklGRvQCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSJUBAAABkAPZtmlb89m2bdu2bdvvfZuhbdu2bWS2bfvvh732948jgpHbtpGkY9uZLH7F04Nj8i3xc8r7tyy8MI51+Wz7EM8foJQx7cxn1ukMRr0zNV6Ox7BuywfWKeFQ6ojDH7ki3qy2AkpPfeeKeLC6ewbHNgByYaPOs07zgX2MsY/bm60BmBJ4LWcRvqYrAfgJUEb4CPxb3OkfqfJzWOTPoHv5dnZ6ppoY+9aNj/i9LL7NeL8e2UY/NOsWqeXzmQJAN2nYlq4iBXshrcxv8pUD1bbH/i8inizIVgVvueCqRuGylznA7vMjgiTBq5sUxNinU1MrnPlKpKUAeXCqRvRZdUuUqxdL8tUg0KHvkW+CXD2+TIa0u9UcgFTYmCt8IR9Ok73ppI8iYUsCNnAFvF7fy19WvFf9qrVv6LOr46Nl/ye52v0LWPF7ebp1aLzaj7EpnXL6cyffSKqODg2opGjmzKZpm+bZuujCd3JE505qfXtwTIEOycDGdz/K3Y1p5c6SEKqQPOMe4fvxAS74KSW8h3sALZV6EAkAVlA4IDgBAAAwCQCdASogACAAPpE6lUgloyIhsAwAsBIJbA2wBDlWHeV8A/Gb8gOcM1Z7YZIHAA8QDpAfrH5qv9V6yn//9QD+5dQBvFn7g+j4FZ++ZHo2PYnAAOV6g4fpNLMyoAPWCXTQK1Pj+H/9Ha+bx/cSsmO41YCO1L/1aedRMcO5tvhyD1ZVTFTxxX6Kpq2ilYWxDiHGRmVC59Sc/3LEnvDUaw/n+4c5EeGgNb+ogxQHFj5AWYmfNgRXlthKude1Lm6boaXYuXMR+NGOCn8C1mG09KIw7HPdX9ZDVEf632Yd1VDqcJzNMzGPtuWz0PX+3Lyu+cGUwovfrxQZ//M5wgo2HQWpaCqNFlxKp1avkN4sElGhRepfs+z6h0SKbu/n42HczFs0AJlHDXqi3QcagItHNn7UqAmQQFuQAAA="
   },
   {
    "alias": "网易公开课",
@@ -1149,7 +1168,8 @@
    "siteStatus": "ok",
    "site": "https://open.163.com",
    "checkedAt": "2026-12-06",
-   "icon": "🎥"
+   "icon": "🎥",
+   "logo": "data:image/webp;base64,UklGRkgBAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSH8AAAABcBvbtqq8eT/+OCVori0QUoq7tkJK6mSEzG+AyN3dufel70YQRsQEMDVQ7m12UqedpI0zU2z4BpQL33vVzUNbFISfmr2PgvSR+wpa6AIRrr5Ue7Ld32f78+3IVlSgjZDmWYrvST5tlzU3fYMk/N5bfoXpg5Xx+XySeN5pRRdnAFZQOCCiAAAAkAUAnQEqIAAgAD6ROpVIJaOiITAMALASCWUAnQGLfN9oqyatoCgbiqfS6RBURDKKb9/98AAA/ujZavY+BbESbm1wv5rLgEMA8Kw1bSd160tzZfds0glRoqt0jFceew2kJ4YFm6oczIBXdm4YRNDR5ghR4wKhG1Wm6gAvUPNsIvZ4q1tbR4qbV3OVBChu+V1Fu8hHQGqmmbcR3B5Rdbj4AAAA"
   },
   {
    "alias": "Quizlet",
@@ -1203,7 +1223,8 @@
    "name": "Quizlet",
    "siteStatus": "ok",
    "site": "https://quizlet.com",
-   "icon": "🗂️"
+   "icon": "🗂️",
+   "logo": "data:image/webp;base64,UklGRhYCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSFYAAAABYBvJVpv3lVKe6w96kC3qN4B5KS9VFBEK2rZh2l0AKQgD0uncsp8JMAuVgms40DjmruZgQ2Rf+3t1pncN5Rnrc4p2/n52uWWuXpnLqHMt54JpuVIAA1ZQOCCaAQAA0AgAnQEqIAAgAD6VRp5LJaOioagIALASiWwAnTKEeZ+zW4cwDpAeIB0mPEg/W7fQOAA6SzygCmZeNGfW/vsPbHEXyCqmwV7fG77l3O1PgAD+2q3TXomsee+5IPzaNjTum7TNA/WaR/5Fz42vdqjV+erLtdGtAw0A+msiXsY0NhLKuX/9/FN2DL7rqj5G1tFf/dk/5zkpFxTGbfn6HH7esWLvfnM21D7ISj0n/4tP+jyW2RHL808IRA8rvNZDFeAW3T0yyXq0B9ip3NVZjAjUL+Kih4YdMmff8pq/jXWjH6vlMcWar2MEp6oazb41v7cS/WRi7LwCT8Y/RaW5Lr7mKMIfoVdQMvh9eL4U2YPhUTDMOrS9P2nlKzuPp9vvVJFG22d1rmTbcrD5MNFdRA+THAaSVBG4qMOUpCSl4dV039vTbmko1lQlkvt4FbhXCSLwPVvHeHEe47nlQvAwsiqagMn7z5i1RNJSxU61Pqrob1euUpQIgtaxi9uITnnfloda/5moehB+SN4x84el1ph6wuBV7E9Zh30AAAA="
   },
   {
    "id": "tingwu",
@@ -1259,7 +1280,8 @@
    "siteStatus": "ok",
    "site": "https://tingwu.aliyun.com",
    "checkedAt": "2026-12-06",
-   "icon": "👂"
+   "icon": "👂",
+   "logo": "data:image/webp;base64,UklGRiAEAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSMkBAAABoHPbtmlrHtDce9/72baNzDaKsY2ImW0rdP2DSitz6qrIRvRZ5+211gguHiJiAtRvarfb7aJhT0OW0qyHH3/08T1KQ5X1PsC/U1rt0mq1WnkwRTusuVgv8Lx6pv5SLp/hFhHn7rjqmmuuueamzUq9Us5tXY/jTp/HF6Xco3Pir+EYEN614V11S5qwfuOqV3Hc6TO87lSWlHL5qF5sMHD6rryllqSi63CIAQYZMbBbWUqa+mtUD6wOwnhbWVJb92I40NRarXu16ueW5I6srRc8IsA9eloNN79ZRZKy3sRwwOjpgPP3tJw70sz/w8MhvJsFBMZLKpJUdCdGBFh0hIEPEH5unbKklEd9g+MQ1lEDLAzjwy4qOlCDcLAANzDHPKpfqdJlUxPgAQYVogJWG65RS0pZn2KAQ3gYWBAelU9yllR0E06Hg1UIo/s2dXuTigMBjYMRce6H7398WlmSspaccvOIgNqAO87N7TGjlNS16EGMrueDMIwvsqSk7imP//L8mbNnz5w6G+ARbjtUUlLvpPHLlixevHj+ut+jGpUPlNV/Us+baMI5tTgNRinnnFIurY8B7lPRECfNvuTIsQMlpaEaiamUUlJfAFZQOCAwAgAA8AgAnQEqIAAgAD6BMJNIJSMhoTfoAKAQCWwAnTKDNvCZv8B1lfoAeVV7Ev7kejqngUCoZF48mB46gLNNrmF48pLo8sNdwo4FSlJtUFeKvoAA/ujQe/1iZBReIp+eM1/K4kPOj1kvTmyxuwvvb1IvPeFXitKXXas+o/XS3Iomev6/i1v7GQI+2xaC79wLoQPt+rHfyAhf32zgfOk882zUovL+oRtD1Hrdan/vXy8WEi0fVP+6oEK9zRtD/41b5u5L3/rid6eWPd0NKUXATjEjf3xQ3/FN7tA/M9ehORsWxP0vuEnZ0DMojAsTDtjtbPzn4yE6eIf9/Py0pivqeQ96/Ywf1+GdeTrhDkY4gYuPe8VWXwD5xCjd7xE3/z4ULzP9P4w72gaPIEHe18C44+zn88cTm2h9n+/8o3xvkVU/LJBh/208Ko2vnPFD/+doOk81Z8Hlk225g5U++YJrDerigmkFV+PxR4bfpx8I0EwP8yvOOvThl2nXLhxQe8b5jBLH4k/iPWNlkxNxYQ+WTJmk/cFP4FlxI5FntANOVfPD3vf/OWNeQIz/qLtZe3/XgExnn5hoZJ/5FZcvDmfjSnIESejp3NutvgutaMkUV9+9/OvbHJl3hDY89bV5SZuloSQIt/LAW5LUwqB7AMcMi1EbxWnZ2avagKJpTyfM+GyvOgKYVV7UHP/+6sbz8eCZTOOJu/Z4KjPPOJQxCPvzEzE901hRVGcREPKcV6jel3MAAAA="
   },
   {
    "id": "chaoxing",
@@ -1313,7 +1335,8 @@
    "siteStatus": "ok",
    "site": "https://www.chaoxing.com",
    "checkedAt": "2026-12-06",
-   "icon": "📲"
+   "icon": "📲",
+   "logo": "data:image/webp;base64,UklGRjgBAABXRUJQVlA4WAoAAAAQAAAADwAADwAAQUxQSFoAAAABcFbbtqntn3e8KH5NzTCMgI8x7GfsChGhsG3bxkq6p88AAD04fj7nyMQCEbT9gjYRc6b9BrkAvH6TCHK7rVa3ekJQMe0vTA8u3uFL+EHMh4T5VErMxympzwBWUDgguAAAABADAJ0BKhAAEAACADYlsAJ0ugB+F32AEeoVyroAjEOwtAD+M4iUrysl+0w/5L0n9ypsbAMFrVvgbjH6t/kVaWIn1d38/kE+KXodmGvP7QuJ+Qr++j361a0JaLhZVUb/v4pTSZ/PP2b0hlFhl5/z8Q++IvidzcmSPft/UUyMaBD5Gtqf9RBF8NHx6k4BC+pcZKpMf+e8ruMe/38JP/FZlNEJ+bWfBy/67Zz4HA/NmB+3Sr+Z8qvEAAA="
   },
   {
    "id": "yuketang",
@@ -1369,7 +1392,8 @@
    "siteStatus": "ok",
    "site": "https://www.yuketang.cn",
    "checkedAt": "2026-12-06",
-   "icon": "📡"
+   "icon": "📡",
+   "logo": "data:image/webp;base64,UklGRk4BAABXRUJQVlA4IEIBAACwBwCdASogACAAPpVEm0olo6IhqAqosBKJbACdMv/zf5hTAcADbMbgDeL950IkwMrw1NV8HLPbW0qaIO9MU4UVDDZ4bVYAAP6zvS4sq+3PLuUOH4guVcVjYrYPfhys8ShfpOEBjdVXoHDPjRNRsL5KZqF34XDe4g2FRv57Rv1QClTElf/neXgCfc3+Kf3QlEpDcK4aVANpWeUVUcACMY6TJ6yfdZvy+XurQNs14pE+8TKARZaDn9JR4E0qUxi2HBHn7/tna15IfUmqMntm/xYC7WMkcuzP+IzJxIeFDNeGDCtfe2GHomPqc3SsDEF1RdbolCBXoxoL4ZXq7i+zj7Dr6p6b0T7hH4PNAj8cf/0TXlX/flX9JiL9exTu6scjkerhBD54IxCcK0rOTvMyus/5NzJcwE0fOGT6oORbke+b8AAA"
   },
   {
    "alias": "Coursera",
@@ -1424,7 +1448,8 @@
    "name": "Coursera",
    "siteStatus": "ok",
    "site": "https://www.coursera.org",
-   "icon": "🌐"
+   "icon": "🌐",
+   "logo": "data:image/webp;base64,UklGRuQCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSOQAAAABgBzbdtvmEdizAjTgnO2G2I60J/csR6GKrAoQ/nOE8TqICAVu2yjtjhm6R+AXOweEYd5czC6beQiA61CjA56mAys8jE+Aq8CjX0bScjHSSjYyLnv4SrhZkclqkSVydQP/J7zv/uT+yezef5nD1Z6ZDczcX8Ghc/32J7TZtnedx4KJjUxcwuM+FmuFlXgPjO0pmTkhnGjtKDyGQQmkcZiZFWTOGzXaXCjyYipMh17Qu+gT6e8SjixKOAVMSjFxhP6v9H+p/2s4XB0kXQAeH4KuZF3WdL2QdA044Gms+4Wp4hdkvwJWUDgg2gEAADALAJ0BKiAAIAA+lT6YSCWjoqEwCACwEolsAJ0yhHA3tfCEuTwINsB5gOgB6AH+A6iXnuP2q+EL90fRATwMsDSBTOfHFmvDOX7ns1/kduOtpVv51QBg4poG5vbOk70dz3QAAP7o0JdPKjje/ZyWa7gUcptz0J9RAi7bsVskxSYm3JuWlP8Dkip1CQ/XeZSQn/y4l88un//EfiwkqAF2ML3CVL31Rp/hIKsmTp6UJZcDi+52bOrN8e/781m54uBVk/NsTUjKGizPMChVCdu7nLcr5i/2oQOtgcvgDxsqYdfBaW/FfZiX29Fz9mDGHOoAc+3t+1D7nke/zSx8xtH39/Cacq/rI1JH2dqHgGqIAvbMBTWy4ufHg9NzE/LpsOHViJSF4hXrF2vbLmgKPD4oS4fHb/BkRYRFvpnYWMLwBa/7xaJgTbUtrsH49c4XSdMH0OXw6iB4B5LrVDZpwSSl0nXP0hoRuCB7f3MeeoU17gVBl+6Sq0EUkpAkJSk8PSbaR0AGGNrdhdi52mR8Hq2zz5GE/lnwgByhew6P3CR+5rYJ+MaaZGw9InPbxpgDOiu5lEf5wAis6+/62TKTDf8gtP46znFUzQqZP0ncPrgEOE65OiO2Rx4QCkgAAA=="
   },
   {
    "id": "onenote",
@@ -1481,7 +1506,8 @@
    "siteStatus": "ok",
    "site": "https://onenote.cloud.microsoft",
    "checkedAt": "2026-12-06",
-   "icon": "📓"
+   "icon": "📓",
+   "logo": "data:image/webp;base64,UklGRnACAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSL4AAAABgBsAsJrqLsFdW+jpmYGOitpqloBR3EdgGXf77hdP3n0YICIYuG2kyMt4fI8AI0jADBKk6+2hYxhUEdGSCitFKDRBNiXMvSg/AuHrb+cH1MnQUb5F6qQ8RQ0IvjmRoIhZ5El5dLfHbsiuBI8EAMzubKn8xlI8KkZgmCtfPzwKcTNSuJR7ut0/i/Kzf0G/RMQyM50DZ1lmert9K39ink3fFcSi+WfOd4kIIPxdN8zfNaLxX2gJ/BdqEiIA+78CVlA4IIwBAAAwCQCdASogACAAPpVEnUslo6KhqAgAsBKJbACdMoR1B7p+Kt6dTA3AG8V+gB0jP7W+l2YALE7yqJbNgp/6f+ifI542TOTuhYMq/+gUGYU4lytAAP7t4ZFWx9SbPMM8cGNfrUJKKOmtjD6H31+ESlASMxryYu9Lvr9ZcTVDur/4l/ree7lfjPkn+eTJ/Rn1+/+TY9aBuhxTkGHPTjla79arEEl8x/FuVrJWMhTKTCo/clYUS14j0KoHdYBmJPY8ftfTP0u0WYviKsFuH+fb7bMnPNoDm+u4+e9wdgAe/o7B+QThdCmI3YcHfK1t+34qi6t7jLMBfmH/xsXKXVAq0K4b07omg0VHl+nN/zUaqAVYPrtWEmojUsT9SaJswJ0DAJzjGtNroWYMJudCoiaxcARfTGWJ0/usrG/1oji7n3fqbUs/Upm6r1TcmfSU1q/OQPZNYU99pZN8idmMh0UK29Nm8WJI6NF1ZLHC07dUq1fm61w7Kn26ZqUt/W3Nd+ck6iinvSEkfpPx7yXPoAA="
   },
   {
    "id": "yuque",
@@ -1540,7 +1566,8 @@
    "siteStatus": "ok",
    "site": "https://www.yuque.com",
    "checkedAt": "2026-12-06",
-   "icon": "🦅"
+   "icon": "🦅",
+   "logo": "data:image/webp;base64,UklGRioCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSCkBAAABgFxbe6PmG42zCwAXQIadKQV7bZoBV5BjN2QoIsdllv7PYZClDiKCgdtGikp7zL1HIMIgBOLlz97SmGXvsxwHwgA2KiD/MKaF44cCoCwIcVZZkaJFSBEt5KpyhtDiTIPciy1kTzYzB1Iojg6m/pkYXkNFnPo1HfirFBSUumhTk25qX6ggxP3ftKuqf0fYGHGF6HUWeKSmMzVfEJtR3GFkGb/zMWl4+yXaB1oeejR+0VjSi8KZoSe1P5YUzxn/TfwP5P1ebvzeq8g8hgff7wKZtc93tcrC/7sM1GXLVXu2L1UAheTAtReDBFSkdsWBS6927Ed6FVGyTmqxH5+sJ63FvayuSKONkGK0IVfVS4sBBWQfJraYPGYBBRuDELgqPdTn2sxrDyXbfwUAVlA4INoAAACwBgCdASogACAAPoU2l0glIyIhN+gAoBCJbACdMt35ZgIPAbbuaSAtGi3EsbTHELZwgJT0GMu1PIWrKlvegAD+/yNQ4AJOBBNT+JQHXeKQRkVzj5h9f3ZVHEVMHYOJDA3fWBDg8CTdfU9EJdzbG35UsqK6ekzTsS/Kr9sWYtSbgl4HTiTkYS2ynM6D6KUwq7TYxRTWlTRM/9zPdbzs7RhmJ/tYPxtueY5Ej+p12r+ACBsMiR/U5d7DdxaIPh90rjKsG/v1z2AJB5Y4OdKwfuDFmOz27l+ERYAAAA=="
   },
   {
    "id": "notion",
@@ -1599,7 +1626,8 @@
    "pitfall": "先搭模板搭三天，内容一行没写",
    "siteStatus": "ok",
    "site": "https://www.notion.so",
-   "icon": "📝"
+   "icon": "📝",
+   "logo": "data:image/webp;base64,UklGRooBAABXRUJQVlA4IH4BAAAQCACdASogACAAPpVEnEslo6KhqAgAsBKJaQATzjKq05i3Z/cBqgGQJaCXnj0W0GRz3kw2yhDJvZCLgwJZC78lmOZANppqmZsAAP7+wsrNcac8XoolF4uW5agrSA3/7NenfHueqf8GneGXmp/0g2rv+QiLjJ/HqVHcP00cBb0/7eDqsruvmJsF3h9AzfzYLZxWQp9Uj5VhzV2/4L1sfEQUhPWBLhMxXT/w/pnJSiK30LLpx3K/VDAzMEc5vX6AbDv2nmAqvGrpff2BvRPQnuF7R//KgVq0kr//Bi5/T7b6pQDIHwRfI9qqyAEIKfnfuv9IQL39c2es727Kdv+y79AY09mf/h2+UtPVITTdUlvmEAcwmXp42Zd+WFcKDBcRYC32mTv5YHpPcho5uzb8aX9P+cs/+mNe9DWKzQlB/8XWy9G7twFpp2z2y9di3bpbHHagr5VeBrZ/JkZRqpizbJO8SPm7M61obdTeKU8h+7NziIqPCHJoQ42R3KAFAAAA"
   },
   {
    "id": "flomo",
@@ -1655,7 +1683,8 @@
    "siteStatus": "ok",
    "site": "https://flomoapp.com",
    "checkedAt": "2026-12-06",
-   "icon": "💭"
+   "icon": "💭",
+   "logo": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAADQBQCdASogACAAPpVAnUmlo6MhKAqosBKJbADDbUEKBcgG8khNCDi+HwatuUwb5jUr3BBUFwwAAP7+7A22QFhwls3wH7+peQRO+REepF0Ry6FOaTtU9Qznvi0f8OT+lkvTdnuYGsVaa3133DOSX+8YdThzo7PegNOIxtfK7oz1y/ZYezNWiNTSzoIN8CrkXy8eADFYZWi+Fk+PD2RCm1gQ0A55W9oLdgsEszhR5YQv11+XxKgrLv7nqYY4sS+l078/YlTAC0qdedVJLmKQqAAA"
   },
   {
    "id": "xmind",
@@ -1714,7 +1743,8 @@
    "siteStatus": "ok",
    "site": "https://xmind.cn",
    "checkedAt": "2026-12-06",
-   "icon": "🧠"
+   "icon": "🧠",
+   "logo": "data:image/webp;base64,UklGRmYBAABXRUJQVlA4IFoBAADQCACdASogACAAPpU4mEgloyKhN/VYALASiWwAnTKEdQeX/ir+QHOGbBbgG2Y0QDpAN5F/aH9sSPoU35/hJt8pNHtYxsdqNU/mXOMfPd0AAP6/7wKdkhh/Zrnp72q4R0AVPF47gW8u9B23/LjfjX5en8Nf7zXgasTkKqZEy9x+qQP6SMNNfS2Q/+mWwZSL7iOUmKBIyiaK99V/+JYBgB0eJQDPBA49w/5Oz7+dceT48O/eZ2fvUw+hvaZdXb9SgDiwn/hfwduwMXFZvZKSXsOJOSGFXGkE22J8duYMe6PQ6yeWYbJJ82uqKp8YlADKnONRVr5DRJ5LBHttb/uNcUSz0Ycr4Z75txDYfXYcRzIa/oC2w6aWhWFgPRvnPvQrHn5bsX/T/7oBKHdW/Po+fiCsH/mxYd9qFXOahiepFij6L9aXbZBJU+1pJS3bvbpAH8Mkh/Za8ziCb0AA"
   },
   {
    "alias": "Logseq",
@@ -1771,7 +1801,8 @@
    "name": "Logseq",
    "siteStatus": "ok",
    "site": "https://logseq.com",
-   "icon": "🔗"
+   "icon": "🔗",
+   "logo": "data:image/webp;base64,UklGRuQAAABXRUJQVlA4INgAAACwBQCdASogACAAPpVAmUklo6IhKA1QsBKJYwC/OYsicLa/hFSxoIvopq9k8Yaz7TGZC7YXLqAA/vhJTxMeXmGCJG7QJvX3R6PLqIu3yZfweuYEpDT7IPjG4CebJs63Vq0aSUvKT9vmcLvvpV6bA/5t5G31OnJT+IemRE10bI3XB+JjUngJj+Bo2i3YuzBCr21UC5MY1+VU4vNTyuqj7PjYlrCq8+FpZnWHfnjM0yiM3jbn8rTqHUu3+EYOjIVvOaVTwuuv19v3BidP6POkvOTQ/fvV6gAAAAA="
   },
   {
    "alias": "Excalidraw",
@@ -1824,7 +1855,8 @@
    "name": "Excalidraw",
    "siteStatus": "ok",
    "site": "https://excalidraw.com",
-   "icon": "✏️"
+   "icon": "✏️",
+   "logo": "data:image/webp;base64,UklGRmoBAABXRUJQVlA4IF4BAAAwBwCdASogACAAPpVInkslpCKhqAgAsBKJbADDTaA2wGhR5Kr+0xGpfsue/J9kahMM2GLAFJetiIp7PqbdBXasAAAA/v7CPn4qwPCX7bvIDVIR8/z8U+cF07pnxE9ZUewJRJjPdLvMehLP7cmyCrK6r/BdIumboRiSjZyuXst6WjbsZ5uv5OIp//5x/E3hWuGNB1i6YSJBeTndrDmAyPm83NGTQOQ6cXZlstq5kjKO6WAofsH3NOe9bv8hRPd5Ot27fn7xCex7GsWJNdAEUwZNDtgh98FHYsYe501R1+y4xiA3/1yO/cech8a/dARCWhWj7ZqPhhh8N0yPNxzROb7p38G3ER5O9jaxZrSOpSSorIJoFGuFkcytJFO9yVtc/4R9w6/FF54X3XI6PW9DX9xIb4jQC/f7K/bhG3zjZqRaCCvgZrQ+mm2XiiakaHcSPxL8PxxnuH3yZzx1CYAAAA=="
   },
   {
    "alias": "Koodo Reader",
@@ -1883,7 +1915,8 @@
    "siteStatus": "ok",
    "site": "https://koodoreader.com",
    "checkedAt": "2026-12-06",
-   "icon": "📖"
+   "icon": "📖",
+   "logo": "data:image/webp;base64,UklGRpQBAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSIIAAAABcBxJktQ0hzHrnq7xAbPAEwIHlj+zpVujW/pFhCK3bRsPIMfROo9QJSXrZ25y7i1J1cnrkSDHjVTVbQeLn1BuwBfo2lrrUxWkOyuliaPDYkqGF+6RDTh3Ycjcyczrs4Q6+SuY7/b9/9ruhd2fK63w+3J5NdfEcl1Jm/hdWEvV3XdFVlA4IOwAAADwBQCdASogACAAPoEyk0glIyGhN+gAoBAJZwAFExbgWLv3q0BRcc44hpx4hKmLGgivb0wukCF0AAD+9KBZUhJBRKGXk4MKgaluaXs3rWKcOeS1cf/w37WJ/lUL+iUYkppKY5UGZgCifPbn+qmKZ75t4F2idDgSeYcf3MAb56p2jb54raadX9Waaa8Pz7MWofEcls4WVm21sks8DZQf9KOoeKygcS5oz7BDMrj0BdefjR/lNNlZbT+5mPr19zT/25qXYyC/g1Frd5uSjAucqq8G6HrbOazjestDDGGSrgGOVAMTjHOfbzX5PgAAAA=="
   },
   {
    "id": "obsidian",
@@ -1942,7 +1975,8 @@
    "pitfall": "插件装十几个，笔记反而写不下去",
    "siteStatus": "ok",
    "site": "https://obsidian.md",
-   "icon": "🔮"
+   "icon": "🔮",
+   "logo": "data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAABwBgCdASogACAAPok2lUglIyIhN/qoAKARCWwAw0IgDeQCItVsQnlz4PqeqAoaf1MO/urwtf5UQSfcPAAA/v8JER9RqmLwj9yAzUtcVzGMy3fDO9cFIAoBfjgTSlhcefbfHIvL2XV8s03j5d7o0rHkp1/mw8t+IlHIO46DwidWz+N1cE9rFBEGxK3j8DBpfXtpMucIOCuW+1aD4E7m6aetUrsrda78eXZ6JXzH9ZJST0+L2IFiNwIvCiYpmPKbIPG09MwRol6BrfgNH03Rrsgg6DHLX227QtK/N57YlOhi6olC2xpQ6Jvd6T8AAA=="
   },
   {
    "id": "goodnotes",
@@ -1996,7 +2030,8 @@
    "pitfall": "只写不检索，期末翻页翻到崩溃",
    "siteStatus": "ok",
    "site": "https://www.goodnotes.com",
-   "icon": "✒️"
+   "icon": "✒️",
+   "logo": "data:image/webp;base64,UklGRh4CAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSM4AAAABgBxJkmpn9vnx/xc5wEx+KXSikyxhBh+YmZnh9GCgxdLElwERMQEUEdX2zOy/KpgVn5k5vt+c7K4niihQYSDBH6ejZRRC7gAQtV+ZqQAnhUADSA1/bClGqDJTOKrUdkFc0DPsI5hZgnkYds69nl59gCyBs7EXFx3+P3UrelavLPGKX2AehtdTr8t5r9VBiIdgstOrrzIzD9VmGkFqf5ZiLoSSM0DU7BdmpgKcVlCg8rEUf8wT5RRRRFTfPbX9mKqwfTJJXu9OVmf7O4giAlZQOCAqAQAAMAgAnQEqIAAgAD6JNpVIJSMiITf6qACgEQlsAJ0vob2csD1AbYDxSfX/0wDeSUaCEA1fffv42d3cuDPuNButnn9H1xrdeLgNEAAA/v9Pp3ZEDYtpzo37zjZwim3GWcm/6CMY4Y7zZ4uOUw/8lG5/u6G+kz0V5110cWsmcFcz0JIqqyY32kqn5QoWMeVsh3EjvxkTDeQSoTxbMf4199hOHJTj9v3Tx3hm5aDfpdb5geHr+AlJgCfI2Wo47Jl8SZxgT8trS9G8+MBGm81b/BwjrhSP2HQZq3PvDBksk+iziNUFT0DugI1MUWo0lVQtemofH8z9JPUHYxsayKT5ssp74O/51iRE6ye5NXhiaOqi5isv71rT89nbDaelYkAydooIJVxhrtYb9ZVAAA=="
   },
   {
    "id": "marginnote",
@@ -2052,7 +2087,8 @@
    "siteStatus": "ok",
    "site": "https://www.marginnote.com",
    "checkedAt": "2026-12-06",
-   "icon": "📑"
+   "icon": "📑",
+   "logo": "data:image/webp;base64,UklGRlACAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSKYAAAABgFzbdqvmvt+KqDCDluuASmIrwgXknC29e2egN/MwIiYAZkhXx+s3nc/n0zYnmMEMkxt1vhnDbMBGas6LSG/SBgOmqlRn/mmK9OKu7u4vKcsV6MpbtojG7UmMoMpL1OOfgn/171+j6qMYQT2WqLJji2jcZXmEK49e6f2cryPMVNmLVTMMWEvu5CWku7TGYIb5vTrfz2EGM6TVtjx9i+f8PZftKsEMVlA4IIQBAAAQCACdASogACAAPpU8mUgloyKhMAgAsBKJbACdMoR/hsA/ADn4/N2IAdYB6AHSneQATKyKIci3TOIjT6zKduLmImwpFPSyrPkAAP5BPjqrfXrp1S6Mt/16CPdnejtNv2ZfAlQP/eT1zOXmo038Cwov36wNII8bfA0UjohcZ2Rgbd5hL9MoUEl3GxOtpub6f//uykBXQNdv9OU3e74ji+z9v/t3Tsq1SDHIiR7NDEfpHrodvlH94Z/UTTlk/Qmf/C/c17e3b1qMBhUDV/VJP5xrZIsrBqu1ZrnFqOmmibt201a3ZWhzE1juH9E43wd4jXqOonMSVcs9K7/lq2orDpStR6OZJI8PMV8RsvDSOmzGcEE34dOfPX3BUzvK+Sni37buwt9hfwx8SpXXD1XdBEn+Tcg+w3Ysl+8KtLTPB4Ry3cMNyfUNWwG8pUD4+klTysj16D4TV2TsOeqQlY3t/pZ5as2L48n6sxouGS+esMo2z5VIR+TjDAQP54FF71ARr+j+AAAA"
   },
   {
    "alias": "Calibre",
@@ -2104,7 +2140,8 @@
    "name": "Calibre",
    "siteStatus": "ok",
    "site": "https://calibre-ebook.com",
-   "icon": "📚"
+   "icon": "📚",
+   "logo": "data:image/webp;base64,UklGRtQDAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSOIBAAABkHNt2yHJ6p+vqnpt27Yd2bZt21bm3dS2bUa2bXt7qj48QePrjYgJgH2ylLBM2XvY4CGDRtaFEI7IseLAnVupIOKqwKhXAOGgJElTGE5cVaWSKpCXEZnilVK6jkVlTUPNOwfOnz177vgbKnaFG1fFCMNnjPqYASchlIinv5RS6sMJ+lwFLxHP/pKGH9Yw4D6ICGHxNMqXOUbzuitcz3OQkB/9/5Gf0yJSJORvo6+kXzhlqa6zN18uCmGXVOURGT7+2ifJ7vDsgjInafyPpJZhvSgRqvAaSl77ZUjFQxB2zDWXSTzzhaTmq5QQdjkH0OfphzQ0VKXgWOl8jal47QAVqdkFnl2hUoZ8ujxCckECZLG0f8kvs5UhFfdD2JXCcxo56hsNNV8kh7AqjbMMOOIaNQ1lSThWZbGBYc5YTUVqdoJnE1TAQoa5eAolKTkfoQQMoc9dHWhIxX0QVuXQnJq3y/k0NHyeHKhgURblJfkjzxNqGqpiQFUT5VmszD9IVXobpdGBbAdUkUoqKZ/8lkqqcBkkv68V603SkiTnA+UZ9TWjloG4RBlu04T6+5V1M8oBKfuPGjFi+NimPUePGDFyUBqgXt86BbzMvWpmcvHfHc8B4EWGXC+qAFzPdSA8VwgAAFZQOCDMAQAAMAgAnQEqIAAgAD6VOpdIJaMiITAIALASiWwAnTLjdVkALsY9ADpM65nSAywNKgzj6AicI2D7v/I+wma8NhYbate0Pyp+JMRz4AAA/v50YHAT2RAyG9jOkxAkLg4KyHR4pwk1m19/zNJgZOYKpxt09nm3QDbJ9UeVqyZVj1aXmw43NJ3YRHN0tpTQgYSVbXRkho0ZYbFy7/3GZZ7cWPDYDyAJ2/9WWzzHcrzdnJb4dzTNudpHaO5R4rcP9XxL90tqmlQqQEP5f3V0UYf5fsyJYmzf+P+Ga0GqkMka/1V/RTzplO8M+rjhcbzKwOAYl/X020Pp7GNc/8Wgr9mzt/+gb5rLLm/vboxNwDF+ndns2zhAbz2x0l/0uasNZfmCM6aqg2vGrJQ66ugAr2mvupxu99ydhDw7ssuaSoYdi8mh3jyC9ttPxySj/6Q1RX4Mulemdp0wB4dwcS6suOBAXJZAUy27WVXu+kyouCxgw2MRw88HkK3rpyR1n+/7kNarxYZHD+wINlN9oSc9ohhDvIUDon5vIvR4qij6dXs0MaIg2+/wMLOkTJJZX4XvjwCxe4xJpmuZwUB+RMZv/hqjANRegZ+w+ifsX71sN4AAAA=="
   },
   {
    "id": "zotero",
@@ -2163,7 +2200,8 @@
    "siteStatus": "ok",
    "site": "https://www.zotero.org",
    "checkedAt": "2026-12-06",
-   "icon": "📎"
+   "icon": "📎",
+   "logo": "data:image/webp;base64,UklGRnIBAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSHwAAAABhyAQIBzwP2whIpJOKGgjSXlm8m/3Hm7zJyCi/4zcto1kdx8e5xVKRhevSVLaq5MyrWLXbXvgT73tRfHTaHbNT0aR35DnT7OhDKC+IYUiw09AkUWR3lADUNmQRpFDUfqHKs0BoLghC6BtRgANSv2H0trSnr3+ycwKiIgqVlA4INAAAADwBgCdASogACAAPpU+mUglo6KhMAgAsBKJbACdKM5M3FruwehrmLf3T+q+wDn/9xA9gDnyfY8/cYM6BVSYBWQAAMz//+PO//j+T//x6gM8u3NfwlwiZvrP9ZX4CoX4KCz/92XzPlH+nnx/08s28+79A2kFkQX3mP93ftDH0MzdXtAx/7X4yDLm/ol8SH/huFJvCPTfus9Y+K7855i8uhj93VOlGqx+/v/iUc4ocdf/6IGGbYZwlkHYFp4eibeP+n3HSlrZdJ+P6Nx1IX+MXIAA"
   },
   {
    "id": "cnki",
@@ -2219,7 +2257,8 @@
    "siteStatus": "ok",
    "site": "https://www.cnki.net",
    "checkedAt": "2026-12-06",
-   "icon": "📄"
+   "icon": "📄",
+   "logo": "data:image/webp;base64,UklGRu4AAABXRUJQVlA4IOIAAABQBQCdASoQABAAAgA2JbACdHMBMAFIAfwDfVf/+ZgB/gNR3yRNQT9LDTjMRFu/H3qqa0AA/vpZG82Bxbg5y6y9KcQn9g7ueV9jLrzx6cYx9IjUoil/88iMY/pzLr7mv/kGSy+/w3roJYBiu+N8cToKdRmGMAJQ5uvN55mHV/uPvSQzbzt1PamXC78SesU0z/9r5e/KJ3dg0Orqnh/6ThEujYf9FGWQ64O8NTE6i5DUlP4O38Sh/sWpP49oCxtOZTBSdSh1FD3utLv7AEovIWwZdAf/7Fqc7pub9uX7XxIFHMAA"
   },
   {
    "id": "carsi",
@@ -2272,7 +2311,8 @@
    "siteStatus": "ok",
    "site": "https://www.carsi.edu.cn",
    "checkedAt": "2026-12-06",
-   "icon": "🔐"
+   "icon": "🔐",
+   "logo": "data:image/webp;base64,UklGRsYEAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSBsDAAABoL9t2/FGntH1PO8X1DZnbXvHtm17pljbtm3b3h3bticZ20Xy/FAcx0bEBFCrOAg0e/CP8OHD4T8ebB4AJ9RXIOeetdVWZ/Xae3NA6qEEykNmVVUr+7Vs0WtRpMosVB5A61BSfjSbMjlkgwHanDl6999mP6WitSgZM21/mTcgOj/ReZ4LTrHROnmvzchEASF1pq1siPxoj6CgTLRpMdy00manIYjG/mwrLkCz1lW1EgdObqzYd7ZywUr7LVbFUWL7bsRHk8pNuQgI6SsjrfBxwx4rxVF4yErxHJNsdqAGwpd2J+oxwY4UwaBNX8epKiPWPAqIitOSNXeKcxrz0cahSHw8iIAvRqgzkBxHTZfsB5LyMkAI5ud5aGZRXl4OINn52cBZscF7V4ZWP5MsDNm2sTOJ327dFt7wQmzxx1t3v99Ub7qn+RNWufTIx/3xfjZ7j8RFNuuL09bxffvhzcmT/X0ffiEULQ32ubs/15yctiKc758T6cNsG7Ug+nrD7hfTwrYfjlyLXpLMHdaz3IbKfFvx78mdF5ecsci8W70rq/cfjlwrUugPzLavf7HPEudEd9iZPmiXD9ab9To/un93ZCSt7mjT0I5t2VZ59IZpNuQ1+zalTff0xH8j914Z3fqGHfx55+v9x7/1UnbhKy8Pe+6jPtfNeL73xGenPLzbWve3XxNe3n4g9GFWr9JW0HJS+34ljfwDJze84td9hzbfJ88fLYeCs4qEuPN8onHn+5LOdSSd50g96+xcpOCiFBEA4X/sPuuVgIpK7/9KUUQQGTplnDh1vqdn9RHOPmPD8JQymxVAAOEzux/1GGwV5+C407ZfhI8WVeuyawjJi6vb4efCbXYXTjTxH5udh+ZuqmgqDhzXnTpwrpIz06YkqiBkzLeZF+D9ZvehNUbZ7AQumG7zMxBAyZpvWwYw0qbHOqfO/5uV0G+zzc9Eqalk/Gv2xfA91d0BGp48WfKJ2b8ZKLUr8Q8fMquontv0kksbT4lUmB16OB6lboHCx0JmZhUVZmbhxwtBqK84iOv2xKyjx44dnflE9zhwQq0AVlA4IIQBAAAQCQCdASogACAAPpVCmEmlo6IhKA1QsBKJbACdMs8xrIB4gGSAfrNwDv7Oftv7N2AwfgkAJUEM+8XdDX1IH6Vh0zXeeJtyvrsBBHbvXi/W/QAA/uM4wy0UESpoMJYqpLiCAlFRz5h2wA+NtGuSA6HAGuuuhTETnjlDSazf+Wa2/7VhN1iAQuX8QXq7HD+CiHA2sfIeVW+1RyXLAR2syeKvyTxtaTuVc26A+1gxadreqTxHat8TJZgAbH/5Nev26KsCKkk7bFUkWpqcxFqRzOf9keOuqBejkWAMn0swqRvdeS7+vHKaYeVBB4JLpy7jmi3yZSuQOsG/0khqyqo85+KGSKz+S2/FCfhPh1Ok2iZysr84rRk+zMRFylE5NfRA4DqIhUYuzjcSiFpB17w11z5amIwhqFxuY/TBw8f8cBLvJfwlNgpTp8wq8jUiTWR5fYIA055NXrD+jpXIj6xly0d+VtiG3g4+CPgBFnrtVHx5AP/z2lHImiGGl400HPcSyLviYoAA"
   },
   {
    "id": "metaso",
@@ -2326,7 +2366,8 @@
    "siteStatus": "ok",
    "site": "https://metaso.cn",
    "checkedAt": "2026-12-06",
-   "icon": "🔎"
+   "icon": "🔎",
+   "logo": "data:image/webp;base64,UklGRuACAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSMgAAAABgCPJtutk7n3ywpOriBTBGrQwTKxYe8JDZCPv3Qpe/f++///i8oiYAMrFkNriMHRSQ4F+Y0ArlJXN3YfHhg+7mytoibJxlZheraOAsnqd+Dg0jn1yvYqCYyfxialPdnAI7ihENlE4cogw95QEm5A8zRUWXuxeFr5t/t9b+Pfm/72Fwvyz3fN8oX0aIpsonLYRlGnibXwyRUEZPSU+Do1jnzyNCgiT+8T0foJQFMazs8+vhp9nszFCucLqWuNVUKpFMVShthhSDlZQOCDyAQAAcAoAnQEqIAAgAD6VQpxJpaOioSgKqLASiWwAnTKEcDe10wHvg6QG2d8wH7AfpnllfoAeWN+zPwXeVHczUEB+K9jL9MoxykPf5zu9PK9YuHapxqmosZSfJI6U2sQA/vnqgX6PiXc++i8PIDTjxXAysUt8hdzOJozi7JxOH8CbW238Qa5AY6v+p/UX75shNDYAji6+8gJr3V74s6n+rL3C7a//pXMJvW600u3P3DzzlDOl/clHx7f8G/K6a4D1lqv//qnr3vW3HIeW61Liu41TLsNXZfMQvdtlFuLvcVDKk8we57eNBbb8/7Ql/QVulNu+KvuzAJNG8+M6gYa/H/Hq1pPvNdDJN/P/9l//Koy9bpfaDwE85QzRf+efnr6C4p00FbjuGZaaZjTz9f8ixyeYKVrnQh2UbbU+SY/zz8v5lNKufYruW6Dzb1KJKB5pwPzTu506oa4eP1ZUvFqo/uDPTrV3eDCYdrO5j3RREFTeV3yNxhITnZWcuWYrN8N1lb2JJqdmdqiyPHd+M7VsUtCx02hS98BVy40BO4zFqHNoNFlGZ0V1VplQsgShTnZzvTj/j+8SRJWhE1XYic5xn7Y3fDJhRt7iT2ad+4OXZ4rjDBf8VKXmTCMQx/lhLl/7aWooDffnOcyhkONsNENIKUAPgAAA"
   },
   {
    "id": "zhiyun",
@@ -2380,7 +2421,8 @@
    "siteStatus": "ok",
    "site": "https://www.zhiyunwenxian.cn",
    "checkedAt": "2026-12-06",
-   "icon": "📖"
+   "icon": "📖",
+   "logo": "data:image/webp;base64,UklGRhIDAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSCABAAABkCrbtmo56+x9m7nbd4eZmTmOmRwzcyTKuKh2+QNm+AFW5OKY8eacs5e4pOMiYgKQdU5EnEOhcyLiHPKdKvITyUiCfFUHQAFo+8CxfZoAOBUHoLl75JCuWgAKoHbRxUdfU//n3cPzUwBg7NkH73//S3+86F1dD2Ddc5aMt+dMuhxY8vV2zCSjj5YNnqQnfbBs9JFcvtEiS1ogg7Gkj0fWsqIZS0fuX1elauSB/2ZmVs7MLG8taT6QpPlgGQveSDJ4i9y/0QJJhjSSZDDzJBlTT5I+HplDvr20Z+GYQROXnLj2iyTTe6eWTRw8as723jfkKqzY1I7ifqc//LowFMUNGzcgK4mKiCYO6DMEQKIiookiq4lDsVNABcVOFZVFUBVWUDggzAEAALAJAJ0BKiAAIAA+jTSWSCUioiE3+qgAoBGJbACdMoRwN6BxQTgcADbAc9J6EfP/6h3eQKy43QYbJmUUtGi9B24eQ3dI/4cWfpID96XH4Y7EWn4yeIwAAP7k13xYkGWQ/ZMMnpZlcMDoO7n/diw5qFOLpETskoptd7lfLxxfIhTZNrrQs1T+oouENqdetl//g8qJA6irm/jkgs9Lzze3/5yRqM//89Nod0WaqS2vR2ibN27LTtnBCf9ixxIPaIwPN1CVP9wv+6aO0m7chYebMwg3w48DVF5+bf+Hja+tUmR7VwV/31CgX/sKvFmQjtimDvlQL+LD7ZIQ4LELu5wjUYvwhnAsBkVHvRqJuFEYuXWhYX+T3D9k9fPYHn0vRmKfgaa9ecTFPICU6U6UHKRbU9JelOf1LjSg6/ik87ReZ/lneibpX6omdAOPVNVn0Vb6e/OvQZPuq3GqrYY+1k9pa5UJuFiy85dnxCz/c4qC5REJ64wDUef4YETzA/maEfjz33cQz+lez1I4dFeRqZoJytsOk9kpCRuqySUoUe7ndgTSOWHAEI6Qr4BikO7fn2KO6/k1qyD/4gIc+yYT1ezcmPWwDT8SmqZm6O+rmAA="
   },
   {
    "id": "semanticscholar",
@@ -2435,7 +2477,8 @@
    "pitfall": "只存链接不读，收藏夹变垃圾场",
    "siteStatus": "ok",
    "site": "https://www.semanticscholar.org",
-   "icon": "🎓"
+   "icon": "🎓",
+   "logo": "data:image/webp;base64,UklGRh4EAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSO8BAAABoCzZtmnb6n3Mufa1bdu2bdu2bdu2zaJt27bN5zcKC2ffP4iICQBIkABJgsEBEgAIgiAIkvAA6A+AJuQEDIUcx3EsSHi4EU7xAEgJmcorZs2ZPSPgzBnzegN0gwSQ5JVGPAuMi4IsDWtEy/n9r4u9B/Tp0bVj21bNmzaqV/vDJDge1qa/qYcwTp/HRuDZT+gNIM4NHWSe6gxGso53yBb6NyeMq/7MsWnSfvozeQd9Ho9CEiQF9nUfOKRIim36OEFl3Rj5pTaApa/Brk0wVgBggF7FQk03+f81sPBxMOm6IZAtvRi01G3yYUluvR2VEqD3NaDG+EZxIBZNtGWzPzM8/iczjI+V2Ika7p2ZFiDpoPP/Ge43Xa1lYD2MBSqdulAeMEKADuZu6rW2nzbzEAsUOvhzJGGFBEgx2NpnbSft5rJA+tV6MSdo6QsrSaZP6q+9YMUixohfOkHgCP2F1ZOnGzv0v44IAZUu6buqoKE3AApT7ssZb6jWNIg88389kxFWGIgWDf6rHPdScWQ6qro9Fhz6gt4Wm3RgJDR4p7pEYEkSLl8Ik7zVnbNVdS5oGHHQor2q/qOLIYYRBUmKMQf//6XbjREGhh8tcn3TczFpGHEvWkz6mAaG4RPGzwfD30ACwt8rhuGFHwmEAQAChBUAVlA4IAgCAABQCgCdASogACAAPpU6l0gloyIhMAgAsBKJbACdMuOCyIK3yMeq0vqAli/eRP2+WAzdBpq94Ldt9O+wB+r/+u6+noAfp2NLonYP3fhejuuI4E8zxYPAwijJ/0gAAP76guwxWm+GvhWYVm5m82UQqQ7N3BcVq6zAc5HwZBRT+AhQhEr27e8rmxEn+y+wOfmBtzlByXxZUAKZrUC+lPZ0eSyhP/A7SvYGa8tGIX9CRP74ETpjFGmOT6+CgjE1fxvmJfn4Fn2i19D0/YTQpdTH0o22/pTzM4pRI3/60m/Ap9Qaf4193687619acl+wMr7r9KdhJLkfkrex88vOGPIbqtL7d/3ft8Xo3Nm0n5i/IZd/zfyVWd44fV4H9/zOfwJAdAdkxZ6/6e//m/R++qGe7KchGO3uDjxl7Sy/16/2E1LQiCeD/c6ZP/9eHRhbjXa5yzO/6/9VvlZcx1GpbvT0Jq0m1/9PMLOqPMxc2Oj8Qi5D8OgY9RTLdbxefH+Re39W7EjhXlNfWwnQmXESrq9/nYQ9zAO5ux0mWOjEZhHG7rDFmRqAcqolcNuXF/Lm9wXqwYg6W3tyNPqMnRCsmb//Fx+TspFpb6Gu2//JW79A05Bs2jfU16PrLJ+wDPk6ubtpSCBWFLgTUC9Z0a+zPES46wNSff4mlh79jRgHuPBRPOLGWFjJqjVAAAAA"
   },
   {
    "id": "immersive-translate",
@@ -2490,7 +2533,8 @@
    "pitfall": "机翻术语照抄，论文里用错专业词",
    "siteStatus": "ok",
    "site": "https://immersivetranslate.com",
-   "icon": "🌏"
+   "icon": "🌏",
+   "logo": "data:image/webp;base64,UklGRtABAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSEoAAAABYBtJkpOti/GedCAzDQnBecq9dbEiQkHaBsyugk2EYNqtmrRtQLAUxRmjwvvwKH3Smfa8rUh+9fvSWLz8LpXeNf8LAt36v7IqBFZQOCBgAQAAcAYAnQEqIAAgAD6VQJlJJaOiISgNULASiWwAwPEALsA3jorwPau1UdzloCrKsksB8F6vkB64tWXjA6gAAPagukYDP031f89YFBe5ACBAQ4Y4hDfx0baQ8cFDtdfYtk+Xs0JMd4eiQtGyBiuxsbLNFXPM//sHf/+RaSM+NBuZ//8iGu2b/Loz+6A+Pj5DSbjUofnXd9FH/AaZzuyzEknBLjSaL+jsuSgP7StrO2kosKZdnvLkpci0bvXba5jCAejhoyMwWUcK33Pf6nJio1wscK7WLGn1WN0L6hYNljL6f6wsfd9e64OBRpdoLkCl1Zi+2OD3LB83ooAX9x7E3txN2lMKBc5DARGKiK3rl/sS/zX/8XMD9TjWOWI1yZ5hmafiX/7myt5Qa+573qE5OYIRdpW4Y5CtVQtOJFuxyAOCSZVdRUeJ9LRT/oy8L34Cbd3imimf5ykDDDi9UBu8Z2AAAA=="
   },
   {
    "id": "arxiv",
@@ -2541,7 +2585,8 @@
    "pitfall": "把预印本当已发表结论引用",
    "siteStatus": "ok",
    "site": "https://arxiv.org",
-   "icon": "📃"
+   "icon": "📃",
+   "logo": null
   },
   {
    "id": "pubmed",
@@ -2595,7 +2640,8 @@
    "pitfall": "只看摘要就下结论，方法学没读",
    "siteStatus": "ok",
    "site": "https://pubmed.ncbi.nlm.nih.gov",
-   "icon": "🏥"
+   "icon": "🏥",
+   "logo": "data:image/webp;base64,UklGRn4CAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSJQBAAABkLNtm2m7+t+ZiW076eyUVmU7vW12tlPZ6liptVXZdrLemTdYa+2JiAkwDnGdQXbJGtVz1ixiULp2tRolkF1s6YNXOZ+/2QFT6/6Ll/fXV7YmZZkK7QrMkaQTcCkfyJA30dVituiV8PuX+sD9p0KpqUC3QIZ7pa0BEAoJ/m1di30itQAOgAqmdsPU+xi8/9TI2BjBh87ADJE6BBdD1JVitvh1keoGG0PUZKDHf1eKWRPDh3e1DQ6I1CS4GKJ2wjT46BneVDNRRHYCZslTmxFJl4qYErdE/6tjHFHTgO5JoK5EGwsMC97rTBzqLEzFR2L42CRK8L9aActFagGiUGthmv7wDA/K2Bg+PK1kcVKkBsLFoMYB/UXqFBwiUBetLf0wJP5nM9gIgUlHYLFIrYRDBGo7TJMvnuFJRWuBUIj3r2pYHBWp0XAAVCg1HugtUueMBYDXPgl5E10qaovdCL8TtkPKNBXaCZgnSSvgkDrh7qucz99sh6l1/8XLuzOtNSkGRWtUz1mziEHpWtVqFkNOh7guC1ZQOCDEAAAAEAUAnQEqIAAgAD6VPJhIJaMiITAIALASiWwANQBdgG8qkQaj9n6A8/qu93y4YsamAAD+9MCe5cWVBl9/9jZjFB+8n+NnAt2+rQOArxmkA/an/hQVVI5kRmfz9ryoZmnwzdiaH2AE2/XH/SoPIYjzpMy63ord//VE0pGPDbNyeAg+YOwjxfissQ2Ac6NOb475wIQRwY51MgalZo1e5/0hrmD0e8/lIi+nzNtCkFh25sjB0wcej/PcaeO0I7ULkK14OGwAAA=="
   },
   {
    "id": "google-scholar",
@@ -2649,7 +2695,8 @@
    "pitfall": "打不开就硬等，先换 Semantic Scholar",
    "siteStatus": "ok",
    "site": "https://scholar.google.com",
-   "icon": "🎓"
+   "icon": "🎓",
+   "logo": "data:image/webp;base64,UklGRkQDAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSG4BAAABkFvbtmo3+57zJJk5Yma2C2Bm5howZIjYOVMJHCuy3QIzsy3WvWcn75373EFETAAyFRD8T8XoGZBQWxAsfPl1N4LUJMC+Vv7haYHWohhwjez6RT4cCQ1ZocDsR0wWf1vk6+UIIUOBbT8YyfibTOzaF6AuQTgVGVnGSN7uD3Uoht2nGavIxCczIKEkCBY8YzS6GPl9BxAAKLC/hZHlVUzkhSYoCvS+RCbm0RLvjEKBSc1MxjpoiS/mY89PRnrjHwcZ2XYwi5aFSc1M5vFa4ov5KND7EpnqsMQ7I1FAgX0tjHmJPNMIBRAEC57RcozfdyAElCqGPTTzJXs8AxJQqZjRRnMZ16EBTpG1nfQnHhR1YUVHhnEvXAFTW2geY9cqiK/xlfnszxAEDwSHGD2J1yDwhaFP2V3VzT+ToD4I5rew24w062bcAkGuYvEzVn7cDEW+Yujxty3dqeXLxfEQ1ClAjxlr1s/rDSjqFUGpCLxWUDggsAEAADAKAJ0BKiAAIAA+lUCaSSWjoqEoDVCwEolsAJ0yhHhPoHFjbZmIMIDOAedjpgG8U1mZugqUnjN+hf976nO+Rfrs1sHO2F3iKbqdNrWY4s8b0atkqYJhK1fAAAD+/tgLpIpZ6IUu6lWLa8aVIKR9DUyqoMIrl/PzPHfkbp7z5fNNUue/ysDlLZ1vGu8ahFE6VRS6V0KZ6p5m/JmOP3/R8jzBzFAnpwNJvMyuWk6KbfQ8G94ivPjXLXWFtBURM0+Tqbp0qOHTkuzVOuch+hFyEadu3w6BrKupkBr8tGgob4DN5+RHRbl0s7Yu4KGbnUd/ucFJcbuKq3yrDqpXLHfxEiM6geH7oTF/+QhpDmA8VvDDrI/Lh25JqhFReMpj8vW6DbUo422K5aHKQeiyhKaIeonAkp+nyELvN8eCzIFO/RMW13cNKdJbfSZS9Z4RQQHq5pdQGgsmex5CEj4mfJ5QdKpAJeaa/7wd19bn9VATGF7Sli8nyNExcFcp/osb+J7NqfJgc3tevw6Vauy8W1XvxiHUwCkYI02QfVYcObmSUY0NNOA3oReShYVWYbUiw/AAAA=="
   },
   {
    "id": "ncpssd",
@@ -2702,7 +2749,8 @@
    "siteStatus": "ok",
    "site": "https://www.ncpssd.org",
    "checkedAt": "2026-12-06",
-   "icon": "📜"
+   "icon": "📜",
+   "logo": "data:image/webp;base64,UklGRooDAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSKYBAAABH8OgbSNJK2927/hT/iFERA73vLTdy49zY5LQZucqoUiSJyDY1p4m+io4HTLu7u44hHF3aXH59r+KkiAriOj/BACAfZ7THQcmc/4VG8oMdd+juPDYdUcRq2ktINlh9xuFQ+0zO8vB8BD5AdWXrfxgWMKINxhaeBzQDvb6Va+Vkslkcg6TlX58ZfYCUNt7j+0eKpsW/EujXQDM5N9sjccorJWi67rtqutaMEwAlmOoXq34ZZPKFwMnH4vQdbg64VFzEfhkbUlvwqVmwcJ0i6wvaJWo+ZeA+UiSSS3d/wRwRP9Bf+7HgPGy7ze48RBUfWfcClvu3ZQBc7ZMsnO7+9y5gYofE876AgDE0/S3XJJabHwe7+3t7d251FWFvtnnKwW2/vrSuY+qEJnu5xSGOLgtpVwPpKSU2+NSSrkvpJTyWJXj6fx8IsX1HeZy3JmfH0syMz8/rog1rw0g2Pg9zTC30/Kut421VuN2z1DVbg0gRP7+MQfn8IcniB5+8lKB5drz09ORS2ecueOnpxde7D09PfNGBUcIEY4K0xKRiBBCWGEhhIj5AFZQOCC+AQAAkAkAnQEqIAAgAD6JNpVIJSMiITf6qACgEQlsAJ0y4342zPk56Cun6s2QA56r0Ac8Bqnz6UrAw+7MvoALWCBOsl6/6ddHWXlW7F+Ad7KoUEAf6u0fwAD+TPHvuGXpbfzXS2M9J6fP1tUE4SoLkL6RTbuC4tqNwPM/Ro0bkfposDeu1TGJRn+0hngeugUlL/eTaeV3HpSzu7X/66D+tP94MOf5XN/Og8/v0f2Xyf6/4lDp/j/qkvQr2U3zkcb9P6oCuIaAF3P9PA4IEYWsuF6HFSvIavLgE5Vm8R6D5StHSV7K7bWIf7lxClg7jqGZwuQXJTs0QcQxeqVadfYQemjUrFmANjxy8k3Qw5Moc/D0tdfrE2Lfv+/s2QoQLBBhFCxEVuHQV6woamTlxInKr9+29nMfGxzFtXZI8giHp2x4o+Jpxnx/DZ+gE9CLp4uE2jagfaiACHYbd/nxamOxb6PrlQI1s2DU5vMPXSz/EpT582cZgZc6SnqxITfoMfC/jKcbFHVjXjiWvp2VI2oBGL5rOWCY92EgasSOu1tfZ/45x+u+RzZ4arP6GgErDDl2U+NgzTxnmchPGgDvBSAAAAA="
   },
   {
    "id": "endnote",
@@ -2756,7 +2804,8 @@
    "pitfall": "毕业换学校就没授权，先导出备份",
    "siteStatus": "ok",
    "site": "https://endnote.com",
-   "icon": "📌"
+   "icon": "📌",
+   "logo": "data:image/webp;base64,UklGRoQBAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSF4AAAABYBwAaRzsME6UbNUM2HuPpIVv+PYVEQbStlm4hF4EFmTbqAnc1kQgUC9NOysCZejj3PipF+SjV9Ne3dn0yfCpbaQzcqNM1O+D9vld+F35XZpdj2L+hasiEMZfaYkAVlA4IAABAACwBgCdASogACAAPpVCmUklpCIhKA1QsBKJaQATk3kmzccy7fiTqI2QmZ5HX/7J/ZIV4f7+zFHJKJ4ZmGKgAAD+/kG3fCwkYYNrYH/E7F9UFa5qzo98ZifEeGu6Ut7+/NgM9Qqov8zhCWiCEzJTGW+C754n9eNn9mtof9DkN0t3xs53lysYHD50iAmlf0Ae//UXImf/lmn+jXNiiJsp8vzPCF3n8HMqZuZw2mShanfxH3tu4sWjHGMjy3d0S0KLHQl+DdFPF/3z8Z19diab1/8ExWddCxftpdQNt9rtRlXVrf0ALC6JvZhJlq/+Z+JdTwt43JjafaVrJr+VPo56UAAA"
   },
   {
    "id": "spss",
@@ -2807,7 +2856,8 @@
    "pitfall": "方法选错，p 值再小也说明不了问题",
    "siteStatus": "ok",
    "site": "https://www.ibm.com/products/spss-statistics",
-   "icon": "📊"
+   "icon": "📊",
+   "logo": "data:image/webp;base64,UklGRo4BAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSEEBAAABkHNb27FHV2xWtm2bpW3btnvb7G07GRu/wBObn9+84zYiJgD/k9ovb0b4OAevPhiRNbHifhjtc+41u0DW0rDsp+TwPfmuXbLczinvxYRfUC7cyYKwDifAoSUGUrl9IwGjutm5RnMgJIDnIbp1Pyi2XG0Upv3cxpS9Rj0CIolPKM/fvIdCJEtVvPjwlPI0SZRBYfB8v8mQ60smCCcf8us17J0PKkDz4FEAD+BzKa5bT9BK+CwK4Al4dKA5v8ABAPND8KQQzETvYwDgmJ+/9QQAhXtr6NYTtIcVxQAAPG9vvBlq3uDBb9oYvG+m1rkB2b0EQC6SoBaQcKEFcG9OqXz9UFm3N8cJeFIIZgKcc0dN5a+/qkCqbmchnQuA40uCfgC40hd3aqXwSwsrsBQlS+I1helHGbLAk/fy6vptER/+KwEAVlA4ICYAAADQAgCdASogACAAPpVGnkslo6KhqAgAsBKJaQAAPaOgAP74eQAAAA=="
   },
   {
    "id": "connected-papers",
@@ -2860,7 +2910,8 @@
    "pitfall": "只按图选高被引，忽略方向是否相关",
    "siteStatus": "ok",
    "site": "https://connectedpapers.com",
-   "icon": "🕸️"
+   "icon": "🕸️",
+   "logo": "data:image/webp;base64,UklGRkADAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSIwBAAABkHNb27HH6q/7fmMnXTK2bdue0raN0lN5Ots2S9u2bX0vnmvw4YmICUDMiv8V1gXSZED3IlBbgjInSH6ZDLEjyLnHwA/IEXCsxGEcXZK+eZUKsaHYanySNGwEtSHYFakNHBtxmEmPZBD8zIXYUBT9ypDnB1wEhVVFy+8kvbVJKnYcqXVq0sq9ewCBrRNdgeTjOWLJQd9DSIjHum4SZ0U07XIVaJwMWgp1bDiYvhwORDKP5gokFhGVwtfzRKGo+OTjqU7QqBwBBOunwYEg5xlJvw6cSCJASobUOZ2mgjj0pG9CnIe4SEDXbc8+nH4yFPFAHAbRM6FgCZxwovHLGfZhGygURb6QZPsosICeb0zg82s5USia3/r1YiQEYRVVAt/wf487oIAgsWwOBOHjMJcewxrzIx8UUACKiIp1kWjYGg4AUUE066Mx7cJEH4cFJoIxoSLQmBw0pG/CeDwugtgVa+kGxhiPXj04FkQz9jPsj+5Q2BTI0HM/Q683V4PCrgCav0QGoLAtcQCgCotWUDggjgEAAJAIAJ0BKiAAIAA+lTyaSCWjIqEwGAwAsBKJbAC7MoMw4JBdgG8RlexbOPnj2AP1V3xr9VWub+V0MuD0KdTE4skY5uZZI0cV3z4oz5M8AP7/fIH/ie9C+2pkqp/jw9VPa53Xv/pHl+amTHGb1Tj+w0y0iNszVoLw3ZRYxtqaZmN13f+cwJ1rzW0/+aJ4d/k7xOs/a3++cR7FlnB7gSHY7vVWI/vjCq7WQBFY1GlNkPDj1HJiOWH4z+A2NLX4AccFAcQjwJU9FcEd4b5nZTQL526CGiq+4IsqixcH5pQz87M4/qXNbWRK7HAV5OLHc6/jeRGBui1qNFyOPfSsPyaHHbALVWwuDoloaceINuy1A9lmJhgdZbHeckO5hNYmlCAEan9fsE4/i0PzgQ5Mnpx8ZiR7AIgF6K7qhi/6b9uc/BNCvmaFktRADe83BPqT604Zo8vTKAAY/iI08nM8ppGx9rdYZV4U3IVS10MbqgMUww54YgKkL5vl/z7LrRZPWhIitP9mhTiNrlKOABeAAAAA"
   },
   {
    "id": "tencent-docs",
@@ -2921,7 +2972,8 @@
    "siteStatus": "ok",
    "site": "https://docs.qq.com",
    "checkedAt": "2026-12-06",
-   "icon": "📄"
+   "icon": "📄",
+   "logo": "data:image/webp;base64,UklGRm4CAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSLkAAAABBijYth17vvaj+f8XvTWje2tMNqqVdyyt20u2bdv21m0/H55P/T0iYgKIPEZfLcxxXTyNZdX6g5rHZg+HlDFZvCGRLgbfH/Q1A00qHimkKeYhnGaEB0egvsW7UQCHH/xZCobxUEyTz0MaTQMPXjRreN+WwPyEt09Bzx/8HpokHgpoiniIoRnkwZnmGO9OD2x/8OcoGMBDPU0ODxlAU8VDEAg84sEWuFVvjTKOTY4TQibIyCjcqqTkEQBWUDggjgEAAJAJAJ0BKiAAIAA+lT6aSKWjIqEoDVCwEolsAJ0yhH+HoHFWbuthnOTUvqU2wHmA/TD9Xfe70wDeQiIz/WwxesAlERxVqhSKDxT7IfNOnSMQvYBHOLQA/tiQRMiTN5Zl4xQebN2oVlNFeoT1SzgNcyIeibdWlKbiOdWdoCaMoZwr27/+cmPPcNQ+iHrcTP+bkR5wg3Ev8zCUK7H+jbpTV3SHBrW+hT9LIUxAnwT/E7XlRiFS4OSfCJyj8QYTnSDmQs6ZwpbpqVnnM32ok5Rx/rP9dMDIWSDr1IVO93jn+H98A7VV7cdF/u29Pcv5dEnbeM29RmcdPXMQSXxAHrpxoQZB3/0xlkI9C9uExVWVVcu2hii8HnD6fS4+G1GWv/4qP5S10S0LdA//4ZX/J38aM5Q1Dxj7+hs+f6W8B+n+5/31pDhsNfs5RqXBOSBz6TuuoCEKoI5/LUd4Qx3yQd4YAEpI1nTozNDoMfw0nrCUs48R5bGYDtSROf+vuycDo/71CBbhi0apTLl0zGajecAA"
   },
   {
    "id": "kdocs",
@@ -2982,7 +3034,8 @@
    "siteStatus": "ok",
    "site": "https://www.kdocs.cn",
    "checkedAt": "2026-12-06",
-   "icon": "📑"
+   "icon": "📑",
+   "logo": "data:image/webp;base64,UklGRoACAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSC8BAAABgFxteyrlS7IbqeDOEnfvyEsZ2eMO5Yx2gLs7yf8hl5BAAxHBwG0jRVNYOIbuI5CCMkBhart1SV5V1+cSwCj4oIGB5Wt6cDY/BGhPGWSLr6SzIqQ468inSh7Go+4q+S4+k3ey1g7zQxP7P3q/dPZGUtRoO6JlACwPO6GhdK7xrTA2M1oZVPjGQLyzCK2GnpyElri3bmCBlsGwXEFyLhJewttkjo4RcJzciBmTlrvVOBO2rhiJS/4B/rm5alHiTlTbjTyRbEzGfpfZ5DZmKHKeYCXuv5gHut9i/qunfqVR5HtovbECo3SmGf5f13NaQaPzODgXbdDpXO3F5CrFjlpILqtd3uDmK8+ks05IEevI12IWxr8ujC6c+ex6ZQDQ8EEZIJlbr16Rl63tqYJnXQEAVlA4ICoBAABwBwCdASogACAAPpVCmkklpCIhMBgIALASiWkADMzO9VunLzl/s/cA/Tz/JcBWtjXFd2v5Vk1Q+Mx6RrPkxA2UUGdwAAD+/yp0B/6KuY7P+JWJ/+rybiYDQtYFc/fvjC/pqno6Xx02/+jMTxKhw1lUGfAeH9/zb/8vMT/t/uwuRHIeZ3MP//v+8+Z74Lae8lKGLq3Le28f/0d4oiOUt/FEOYn/3m7ksWc7hE06m90jx37xhoEO8lbf7YD5aTY2b/oaxnzRp+MkEbh/yf+aXwa/Y8/p418a55t2UfyBJnOr9AK8qK3lfBr3jsk7VJXongdq6JRTvmy/vMGZAnemNVEL5NAfTWjsBcswMB+bmaSBPUFESrNcgNeffRchu5B8FBI/giEidHC21GAA"
   },
   {
    "id": "feishu-docs",
@@ -3043,7 +3096,8 @@
    "siteStatus": "ok",
    "site": "https://www.feishu.cn",
    "checkedAt": "2026-12-06",
-   "icon": "🕊️"
+   "icon": "🕊️",
+   "logo": "data:image/webp;base64,UklGRlIDAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSIgBAAABkLNtm2k77zezcWJUbI3Otm27Tyrb5g9wUtlOb5WpjMrOzsx8b7FmreM+IiYAVVRs9oqobEHjiYMGD0kd1gsi5ZGGp5n5EGw5ksuoXoOqagicDFseMZj5j4FRr28ai5QDyGHUX4YIPVfAZrAR5DC6FDQS9GWDvBWTswIAEkEOc+k1Qc9hSLdDIZJADhvoI4FX15y7dX73mKaAvNgLIwmxuEyfyLgEwD3uBAwAGGn2XkMkOO9L/nbRAPcDT9VDDgAsJjFGUvVvexjgAUu81w7WALA4S5/ieQQWwH16xy+LASsooIPTmIa/7cTE6MnLnQGLVrdCiuNhGKRQA3/ubIZJr6mMavjTRrKQnvx4l/SMO+6ARSaqJzUw7vi8npFykOqZ6vmpPQyi9zQto+PXvjBICh6xVJ7g+bI7LKIGM3+QLmiKukCebQGLVEG7kyWSwbv/LpDk0+mARUYDdNr2xDH+/tS4PESQ2Rgg13ri0g2bl8/r0hCARblNDhmtFVSkGJvL53M5I6htAVZQOCCkAQAAUAoAnQEqIAAgAD6VPplIpaMioSgNULASiWwAnTKEdXeZ/jBywuyTYZ2Fx5hFvMB52emAegB+wHpkew5+2P7d+zkno0AHtme3AjPc21r/9JdULM/SX4V1/H+IAAD+w/ktnzR2pUVe1ofg3ILM0btZf1fLyH9h3kLemczvOFAEX1sutUxBNrxE2mMg0rmadwFr06U98tOyh8HqA7QlYB3f/Kv/a5/8QH81LS6wHo34LH+pz38zrdkAQXxfHX3Pps9Xb82FW0gSSMzog/2gK5gX2cpR3qeAXP25ZMXV7xTayHim8kXIbSd0XmAreWgdWOizY85A0P2w5zPljwZUqgpM2CE+u31JMDnl9AoFylS/31iqtyEmQY2Ocfi5iVFAqzhGZWcUAWkrN/MRBvnVBaWv+By3P/xn5pws8H1Wf5M/jHjgejDT+ILdH2eFHRJ4tKff/wh3YZ9hIDU5lq9pZJ/q0dLX9CR2HvzZ4WMzrrTFaDzsp7WtUw1v8H8L76mBask7r8vAX7ZX0X3NA2oCT9Ts+AyMBbW8VkynzUi6ld1VHofQAAAA"
   },
   {
    "id": "m365-web",
@@ -3102,7 +3156,8 @@
    "siteStatus": "ok",
    "site": "https://m365.cloud.microsoft",
    "checkedAt": "2026-12-06",
-   "icon": "🪟"
+   "icon": "🪟",
+   "logo": "data:image/webp;base64,UklGRpwDAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSNwBAAABkGJbmyJJX/xRDYrbDTNTc6th0MwraD9MklG3aj3MswBmlOgYmiH/+D+RkVFbiIgJQN55JAvKdkBpwfIV+eUrm6vhynGo7n6dGaOm7/dA0hwabrHMvZC00lWOhxQNQ62QBI/tVKZnPJEk7o4lmeq4XvfivRcHQDDhC0OCMt+DqDjAY00wKzKOfXz18vW+5ualS5dNAQSCg8xYaOztbKqpqXsw8K+vr+/b5UUQ4A61wHgI+Zl/GP/eBdT/oMWU9+C8VMgWajCzMMantVjD4sBN8IDDWWbMW+BGHGGIBf6eCwEgjxkiVDsut6gx5cMqODhMHaIVcN/ETwyxwEsoAR7baYyaZes3ZGYx43Z4oIRLDLHAT5P2Uxk1Dk2Fg0PVQ2pMeUuOW0HgYwEgmPubIRZ4BBsZLJLxLBzgsYmBxWtQ+5RjwcyCcotUiHe4R40Zf9QDXd8Z/zMT+UM0xpV3AMHCy9/6+vr+DTyoq6lp6uylsTDjQQgEmLJs6dLm5n2vX776OEZjoVlYAw84QbSHeWVx4JcJEABOvPfir+u4qjFR7Y4TFAtOMGO6cjt8UutQ0JQwzqslh1TBXpZ5qwFpEOx5rxaz7HV3NRzKdKhuXrl8RX75ghLgULYg2TvkAVZQOCCaAQAA8AkAnQEqIAAgAD6ROpVIJaOiITAMALASCWwAnTM0MDejfiByBmzZhBCA/C1dAdQBz5XsU/t3+wBxgaQJmbyQd8gSrWMLoLU1CjCgKtrmi7h0B/D37dpwAAD+td2LE12zNohV7yjEa2+94IfA/ppBl1D2PxgJj4Io0KSjQK7LSfkD3FonJBs//lyD4/dbg6pdj3rGdzpMmHU+y//WncVJjj3cMXOC/VGdBMyo0N5C8Q5yTxE3eGjBqN4O+2GjyWI9At0SI513Q5qa74KIAlRDwI9dgZem0pDPL37sBt+nDMvEq9yZoOEhDt/wpl4NzJ4/NfNhVej3NAlj7SED6cAWXMOjVgJocqLOGB0AcqVNk2mNdfheoGMACQF8qjHMxVTnkjdboRBavplAkWS4aJY39xrTogyDevzGsDX8tbOSiTC9r6BXIfaneuPbsEKRdMJkctYgKy03HTZMFettuMmn8kMf9y57Ck9RNl4RwgpVxl/PIe3rA+jTi+MLYu8H1a3CZbxD+NjMCuM604CWZ52ErKNq46+WqPh5gAA="
   },
   {
    "id": "tencent-meeting",
@@ -3160,7 +3215,8 @@
    "siteStatus": "ok",
    "site": "https://meeting.tencent.com",
    "checkedAt": "2026-12-06",
-   "icon": "📹"
+   "icon": "📹",
+   "logo": "data:image/webp;base64,UklGRvoBAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSFQAAAABYBPbTqVLFIAbzIATUEqHi2/aZMutIkIgQNBABAgOBQjE0rrJViIBIQ81OzJCmrqX0a0zQdWtZrdWaG/ZWa9BVw/a/y/8XXzQlbvLD7r2f8H9FQBWUDgggAEAABAJAJ0BKiAAIAA+lT6ZSKWjIqEwGAwAsBKJbACdMoR1B5f+HPLAZAfbNvgOZJ9S28AegB0meFmVATLAVcmzQBfxmSDoejWHZ2RM2zuvXLnQAAD8pR7Q5acmk4zI2R4vc6/KmEXfvDR+INWfWrvsMC9/9CpZQqAF9SURYt4mvmno//m29ofqfe68CFO7NMP/l+Q+S26T7JLoC0JNksWdxZHgcIamyYsXDZIP5OYsAqv0mxfX6zt5zkW3Uit14q/IuosA0JW/7oKuTrMBsbky8g0M+5XrsFtqL9dXYlA2JP1aUxkdWE7+ul7QuPAfaFx14qhpfP9LeOvCczdU2sBdUc/iXap3t2LTr2beAIwPZnV/r/nXWy78NPtJezshlnIb0B87qLlnOogK4+q8Auu4oFL29G9gm2U50N5ilko1C+lN7C5pS/z7PzKfc0EjisGPuDWXpxqazYcJ1soUete4UM/FxFOirq30afFfEzYZwTXs+X4609jFv82scXbOxwAAAA=="
   },
   {
    "id": "github-desktop",
@@ -3211,7 +3267,8 @@
    "pitfall": "只在本地改不推送，换电脑就没了",
    "siteStatus": "ok",
    "site": "https://desktop.github.com",
-   "icon": "🐙"
+   "icon": "🐙",
+   "logo": null
   },
   {
    "id": "wjx",
@@ -3267,7 +3324,8 @@
    "siteStatus": "ok",
    "site": "https://www.wjx.cn",
    "checkedAt": "2026-12-06",
-   "icon": "📋"
+   "icon": "📋",
+   "logo": "data:image/webp;base64,UklGRlIBAABXRUJQVlA4WAoAAAAQAAAADwAADwAAQUxQSLgAAAABP6KgjaSIDJPh8S8ZPEREDuS7AFvaGxGIZ+PkySQob4EiVsBhbNumc74R27aTbyt4/df0Xn4NEf2fALD7E5Tnw0Wt3Dx4nUpJ+d7K+RL8njTHZMRRvVGQfX4Jp31/qb3tqmd7bRjGDDgY9JUzkjb+Dn1DAu9+Nxwl3H++DkAOyJYyiCOBnpE+tSUtMJ8fSbhtuMZvwIrtik+IrUZrhu4t3sXu8YsuN4ZyS1ci0ImWJqM65UEL9SMAVlA4IHQAAAAQAwCdASoQABAAAgA2JbACdLoB+AC1M+AA8m/2HQMCLTAA9vmjYhkyBMwwmRBzZLGf2v8n/1/4qdcGkWWDZK72Jb6F/bOOc1j1q3/DY8jOqhGOb/7/db9a1gPazf2H8ncFu16Oy+/kZKUIvf5IISNdLogAAA=="
   },
   {
    "id": "zoom",
@@ -3322,7 +3380,8 @@
    "pitfall": "会议号公开在群里，被陌生人闯入",
    "siteStatus": "ok",
    "site": "https://zoom.us",
-   "icon": "🎥"
+   "icon": "🎥",
+   "logo": "data:image/webp;base64,UklGRnoCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSLgAAAABcFzbdqrcAS4V6dRrcfdy4BeCVCERmNlUQnByO4iICcBXf3roLfcHYw67pTdI+/BnfKjtn2oQ+6kkrUNR+KFsrNP75EvHOm9+KBl3Jg8gLi1RxIChpfbhUxztz1hycsjqe6zpirVQLHFmHa+sC+/MOiqWWLEWHms6ZPUzrIRPcoQPA04PiKwZ2xiAgnFnsnhvuWvgc9m4uU/wPS9cbLL4NdaX/4heFH/6koPZQh1ut4OazwZJH74CVlA4IJwBAADQCACdASogACAAPpU6mkmloyIhMBgIALASiWwAnTKEdo+gfhXGANtf5gOgt5//UAc957EflAEzP6ACPlY8FP1+sraXxi1pkKY4ppjSYAwAAP7w366BvVeJbZAY/ba+KfutEevFpGCoVvQR18jepd/Q5ASZGX/fw8UhdM/4l5i4BfdiOl3ffvqrD8LwXf/Uaf70qCXfDuXW2jU2gB6Vzb+tpj+rPjFVzGDg/+MVt5A7pVcnbZyST7mZc3Wki0SZfm5N/Yv6rtEPwQ/UPSQEvvd8s5Fva3C8x3Fjya5f3Q35uuMif3NS78fumdxdsK9q/f0G/Z4L6fA+qlCIGfwsu6phiLeu4vsu+cxRv+mXqEXMeuLVSrVxEgdVVmXefloubrdxTvCgpbolQGZ9LD1DbqyKmWO77mThw8Qv6GqHbOrj6QFfFKCAGgbqD+UyXUVwc3iKy/FxXtnyO9FG+5Iia358EGTR8tJ73dzgDtp8DAjnKMW3zBBYw6iZO0v6wyOidNNz/EMbVGB2NLnpf+iUTfxS0lNKO4OOc7HV35AA"
   },
   {
    "id": "feishu-bitable",
@@ -3381,7 +3440,8 @@
    "siteStatus": "ok",
    "site": "https://base.feishu.cn",
    "checkedAt": "2026-12-06",
-   "icon": "📊"
+   "icon": "📊",
+   "logo": "data:image/webp;base64,UklGRugBAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSJsAAAABgGJt27LoxbVatAVw2IFG7RwajQ2wAJouxYlUdxifae7N5/veJ8731UkRMQFkokDt+ONL4cdxK0xGMlH+BsrvC2SktIBgNfwLFMlzAwHlgt9CFQhoFGiOWIvk03OwDuD9UtfX/4eDrvc+Cx2SFyVoEag6FvhV94trP0VeICUrlRLfKTJSdAzl2xiZyEjmUvv46uLyz2fDspuMBABWUDggJgEAAPAHAJ0BKiAAIAA+gTaUSCUjIiE36ACgEAlsAJ0y434YoBogHAAdJh5ACeBQAhk/jCWFtrIdkIHl4GSqqKmHh7VPeUbq2fVT8AD+orhImO1kFIcUuQ4/Tbi736T51vPUyGwnEZMtQkBPrF97mle/32oo5TslKEcPv/pNn/Qk/+CTPuRmPwsuT2isXKFi0W/9PvbsVfDHtqcvecWEVozdDsurekr3Uk5S62CD/oL8lTgyMrXlMd2s5iX6e6+f/ASt4G/iu+njb7x+eGbNaryCTRZAQ2I+LIf0lx7v9IvwrS69G2P1IXMazNtm7Zq+1FskpH9V5aWSK0Do/tEztRuI4anUFOBvLPGDQUImswF0Qb7hjafvmU2oEyCyC5Wr0LEt++o+LESoAA=="
   },
   {
    "id": "dingtalk-docs",
@@ -3440,7 +3500,8 @@
    "siteStatus": "ok",
    "site": "https://www.dingtalk.com",
    "checkedAt": "2026-12-06",
-   "icon": "📘"
+   "icon": "📘",
+   "logo": "data:image/webp;base64,UklGRrACAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSPQAAAABgFzbdpvqShriBlyCRQHUA/XY0x/HbidVQWacnt79Ueh1EBEM3DZSVNg9xuk8An/oAlCv+/mS0mXu1zUQHHL0wPJ1ywy3LxHwGQRU7ZVUSUpqEiWvXYWQcRxIUWaoQo4R4Z9XBz6UT6gPHlZ/5NHsKSygcN/Aw/lq+nWZpoV3AR0fLOSDLQKam2gpVG4R+KCwmMJP1CdqOZSnevNriza9igWi/cxkQeJ8sa5cEo1MdthX7IfYL2T/L/b/ik9bXXwA0VZXDQJaS112CM4vLHVdeWfOhTlX/3M5luRyiNngVt3zXLdVxoAH4ku+L7wu//cFc18BVlA4IJYBAAAQCQCdASogACAAPpU+mEglo6KhMBgMALASiWwAnTKEcDeLfiNywRwNgg3AGOJ8+d7EH7Q/thYYzYZfShKgfb1OnQts5+qBuxohz18GBjlxBAAA/ujngCz+VMvv9JmCW4r3tDCoIxteZU+b97olbxi8zzpBAtOAge6XPxDSE6sTRPmNjSC3zpQWf949/f/V5j3NDMaUoO756oRUmvqVOp2P6ff/xfTp5pTByi3EJ4DHJnWOpZSb7XjyKwUAEfZUK7ROJg4K5bysc43+iLpoFdYlNp00XkhkDX5xFRfHkLWf+qfxUIbr27srhnn/j01oPLzWuT4BKdNtVIy9dV9u5wTswzVHjc2R/6OCMPg1hByEvDn5uHH+vu8oekna/fO+J0UgLHljNN3SKfceB1SNeNB/+tQCpXmfK3qH824TUeq0aBG4xApCef+CPtrBqPwxXlDh4TY08N9tFG+7WwWVMrSJs/j2x470YvoDEOC1Kl5HBG6jOMyNPxhvqF0smDKlQi5Vyu5wTExESAt178uu4WwlTR8dgAAA"
   },
   {
    "id": "overleaf",
@@ -3491,7 +3552,8 @@
    "pitfall": "一开始就调格式，正文写不下去",
    "siteStatus": "ok",
    "site": "https://www.overleaf.com",
-   "icon": "📐"
+   "icon": "📐",
+   "logo": null
   },
   {
    "id": "miro",
@@ -3546,7 +3608,8 @@
    "pitfall": "白板摊太大，会后没人整理",
    "siteStatus": "ok",
    "site": "https://miro.com",
-   "icon": "🎨"
+   "icon": "🎨",
+   "logo": "data:image/webp;base64,UklGRpwCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSL4AAAABgBxJkttoFs+lSTxpIpUDygvYAvgBzlY/sDLoQERMgAWz7/uCmlkfP2bBgsXTps7vW7QwxVlyeuDSfJjspg11ZtPJjimh7rh/v5Q00PVchSQkyAA1aElqRlRISfnEDkmirtVdezI0sBOZD2XYeHZkkARNtWinVirIfCjDRpNBdBtLhh2SaBuYMvRLi1A1DWh9yutak17f7vQjpaOdtNFt082mwyw5PXA0xylYvL3V2U/RggWzn8dKG8v93ywYVlA4ILgBAACwCQCdASogACAAPo06l0glI6IhMAwAoBGJbACdMoRwN6r+IHJjvJfQA8sT2QPKAuXPO0eLjbTFj+fRnZ+kPOqXd/8SELJH2B338Y1tShwf2opxPgopoAD+/gWLsRQG/zipj7uxx5p4y2D2rfWVYodY6aVKJAL6Lb18Hv1I8Ca5r1cvcPFKLHL/Sd+IHrKI71JhM+kefHsxvkgsX3M7f/eemP8Rz//Hi1gPvpLgXQt+x/0/jbJ7RYrY3YanX/nTb4KLX/+IeOo9TTS6r/MMr/32uuluSS72iVfkZemnTtG12IN3QzwMXHtiosmRFEjQKNNYoMRJ2s5Q+zVjSeqHt37Ro3TvPd9WIVmx6XfenPvBjAGirK0VE0vOS80akaf5R/3XZF+c+6a1tmb5x61rfLb7pbxU1E6J60GC6zlBuXPNpI+2Wzne2vkdIc6r7u3Wirab/7zkruvaXAZ4mwkPj/rm2IhOZvZeOT+kcZ/haZtCXdb/ppO9tYpLLMXhSKXoXgN0spf/YQ/+l9rxjYWaVp9HyzGRsM4YpBku/YkViyJfwQ9/00XarmmOFrYj+rEg9N8Fa/w/SAAAAA=="
   },
   {
    "id": "ticktick",
@@ -3605,7 +3668,8 @@
    "pitfall": "清单只进不出，最后不敢打开",
    "siteStatus": "ok",
    "site": "https://ticktick.com",
-   "icon": "✅"
+   "icon": "✅",
+   "logo": "data:image/webp;base64,UklGRl4BAABXRUJQVlA4IFIBAACwBwCdASogACAAPpVCmkilpCKhMBgIALASiWwArDnAuApnbsBuGN5g9ADpM0aBs6cy/zR4HLGSXYMfavXDHj9zGo71NpAAAP7/MmL+H1+uNj/H3E6YCG/bPGW+wGeTjpmN+cgvIXaCLtPkscvth2vBN3DZcDv/EiXwT1Urzichr5vf2mE7A2fVW7+wn8f8drexevdm8HtNSLAj+9eBHx6Wun3al4lDW+q1bAoYvLhJ1kNP9118czt/4Acf9/0s5Td8YoyqaZ+wpcw//cEH+lzSA/f/mAP1/v7GKz1/33Nyf9/bdqQpN6qVJi4v2T6bVIYDfghzBxextz2VslDYwssP8qZAG4G/QJRz7+Wh9yD/00V0nuuU6UPmWtp/ttvzwaYvQEcxWV//n8DdVHU2DomcwzBZzlNLnhEOJ7wouK4BcA9Dn2QaGZLyWW4X3SIiuuAAAA=="
   },
   {
    "id": "system-calendar",
@@ -3660,7 +3724,8 @@
    ],
    "pitfall": "只记在脑子里，冲突了才发现",
    "siteStatus": "aggregate",
-   "icon": "📅"
+   "icon": "📅",
+   "logo": null
   },
   {
    "id": "tomato-todo",
@@ -3714,7 +3779,8 @@
    "pitfall": "番茄数当成绩，实际在刷手机",
    "siteStatus": "ok",
    "site": "https://www.tomatotodo.com",
-   "icon": "🍅"
+   "icon": "🍅",
+   "logo": null
   },
   {
    "id": "ms-todo",
@@ -3773,7 +3839,8 @@
    "siteStatus": "ok",
    "site": "https://todo.microsoft.com",
    "checkedAt": "2026-12-06",
-   "icon": "✔️"
+   "icon": "✔️",
+   "logo": "data:image/webp;base64,UklGRvoAAABXRUJQVlA4IO4AAADwBgCdASogACAAPpU+mEglo6KhMBgMALASiWwAeFvyXhCnC/AVeZ1AG8oo0BGew2OqwU8ZpJ3PKPifQ4CqBFQAAP7/XQqH/g79PeMs/ouDFLVWke+ml3/8YsT2M01R/1/j/wZf6YxZ5M3+n4rwv9vAuYOw1GOzzRqcvtiwa9vghrMS69cByWMCdRdM99M10JhNA/0jkvGbH4/YC17ayUyUUzyiLyZJYr7j4t4YLyoDVeQpqPTH8I/bXnTQNEYEA9lK0/5m0okSe4Dcp/eHvtm58oKeFjhZITdkmP4CyPdGgOBMzVa/4icdQks6AAAA"
   },
   {
    "id": "feishu-calendar",
@@ -3830,7 +3897,8 @@
    "siteStatus": "ok",
    "site": "https://www.feishu.cn/product/calendar",
    "checkedAt": "2026-12-06",
-   "icon": "🗓️"
+   "icon": "🗓️",
+   "logo": "data:image/webp;base64,UklGRlIDAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSIgBAAABkLNtm2k77zezcWJUbI3Otm27Tyrb5g9wUtlOb5WpjMrOzsx8b7FmreM+IiYAVVRs9oqobEHjiYMGD0kd1gsi5ZGGp5n5EGw5ksuoXoOqagicDFseMZj5j4FRr28ai5QDyGHUX4YIPVfAZrAR5DC6FDQS9GWDvBWTswIAEkEOc+k1Qc9hSLdDIZJADhvoI4FX15y7dX73mKaAvNgLIwmxuEyfyLgEwD3uBAwAGGn2XkMkOO9L/nbRAPcDT9VDDgAsJjFGUvVvexjgAUu81w7WALA4S5/ieQQWwH16xy+LASsooIPTmIa/7cTE6MnLnQGLVrdCiuNhGKRQA3/ubIZJr6mMavjTRrKQnvx4l/SMO+6ARSaqJzUw7vi8npFykOqZ6vmpPQyi9zQto+PXvjBICh6xVJ7g+bI7LKIGM3+QLmiKukCebQGLVEG7kyWSwbv/LpDk0+mARUYDdNr2xDH+/tS4PESQ2Rgg13ri0g2bl8/r0hCARblNDhmtFVSkGJvL53M5I6htAVZQOCCkAQAAUAoAnQEqIAAgAD6VPplIpaMioSgNULASiWwAnTKEdXeZ/jBywuyTYZ2Fx5hFvMB52emAegB+wHpkew5+2P7d+zkno0AHtme3AjPc21r/9JdULM/SX4V1/H+IAAD+w/ktnzR2pUVe1ofg3ILM0btZf1fLyH9h3kLemczvOFAEX1sutUxBNrxE2mMg0rmadwFr06U98tOyh8HqA7QlYB3f/Kv/a5/8QH81LS6wHo34LH+pz38zrdkAQXxfHX3Pps9Xb82FW0gSSMzog/2gK5gX2cpR3qeAXP25ZMXV7xTayHim8kXIbSd0XmAreWgdWOizY85A0P2w5zPljwZUqgpM2CE+u31JMDnl9AoFylS/31iqtyEmQY2Ocfi5iVFAqzhGZWcUAWkrN/MRBvnVBaWv+By3P/xn5pws8H1Wf5M/jHjgejDT+ILdH2eFHRJ4tKff/wh3YZ9hIDU5lq9pZJ/q0dLX9CR2HvzZ4WMzrrTFaDzsp7WtUw1v8H8L76mBask7r8vAX7ZX0X3NA2oCT9Ts+AyMBbW8VkynzUi6ld1VHofQAAAA"
   },
   {
    "id": "timeblock",
@@ -3881,7 +3949,8 @@
    ],
    "pitfall": "记录太细，坚持三天就放弃",
    "siteStatus": "aggregate",
-   "icon": "⏱️"
+   "icon": "⏱️",
+   "logo": null
   },
   {
    "id": "paper-planner",
@@ -3933,7 +4002,8 @@
    ],
    "pitfall": "计划写满一页，完成不到三成",
    "siteStatus": "aggregate",
-   "icon": "📔"
+   "icon": "📔",
+   "logo": null
   },
   {
    "id": "7zip",
@@ -3988,7 +4058,8 @@
    "pitfall": "装了盗版压缩软件，带一堆捆绑",
    "siteStatus": "ok",
    "site": "https://www.7-zip.org",
-   "icon": "🗜️"
+   "icon": "🗜️",
+   "logo": "data:image/webp;base64,UklGRv4AAABXRUJQVlA4WAoAAAAQAAAADwAADwAAQUxQSBEAAAABUNq2AdP/ny7eOCISMu9DBgBWUDggxgAAALAEAJ0BKhAAEAACADYlpAAzgTzOZTdFm/IDXAf4zaA/4l/F/8lwEB1WClWSeAAA/tB7e45U13ORr8ERSG2+X8nvLMvYxLqffHgvA0C/6YBJQRu4x/0//qdtKYXP9O+ZZLb1UwRf//kV73uj/8WjvD13/+FLijPiWX/xj9Y6P6lKH3cc1sapbWUcbk0y3nH2jGzKA0qqcb9/m1f1xzDeRveqF/fk/AxMifx8HfOXEoXcC8qy7+PvFaN/+Gyo3Fvn4vQaMnB4AA=="
   },
   {
    "id": "nutstore",
@@ -4048,7 +4119,8 @@
    "siteStatus": "ok",
    "site": "https://www.jianguoyun.com",
    "checkedAt": "2026-12-06",
-   "icon": "🥜"
+   "icon": "🥜",
+   "logo": "data:image/webp;base64,UklGRk4CAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSFAAAAABYBRJkpRSgg1crAyU4GZF3sz0LNc3IiYAc7lEexa7oLiTo0hNRWwo8otdV2YlqoSuUKJz2A8mCrgXSxDBXHdcZBnXKqybBKcPoS0jniWWBlZQOCDYAQAA8AoAnQEqIAAgAD6NNJZIJSKiITf6qACgEYlsAKwy9oEIgrhAw+hAeIB0nfMB0APP/6hjeXK6JOXmAdgNZ2MDZ9OYA1WzH07bNsPdLkvwKSfH/oatCkY7V87XDDrezBIAAP79Lcg28qSja+njK+fLRn4fGI/bbIO6DnfNY4tRo/gO3nF9/KmNBWJY69yUu3hgkVTJVi9BVmQWolPf0h/JAsM5dUPHHduw4qP/yK2s0/NmvZ9eTXKjKTHc6kIxa+jNIByOenwKTusyv4BQ/HaZ5vvqGP0pWf5QWlQGlC+Iz1uZt/N7DC8MA8M6XP6SvciA8/nFl4W0tdIwJK53qAikFkYRQcMDL+LMPAAH/SW0PRgav0AsdF+PMwzX+qQ/OGEsmLkxjg7Pc3FdiwGhzdpsZbAej/mdduhONmZZ9B0FeyoDjXo4DH/4AbMfL5Ekk4NbjaPJEyMyrnrqujJi2v3Vln1isfs2PN/3FfNCohvKlAeOe3C00wHAOO713rSwu7VfmZN9F5N7sc/1UJF+2mD/yvszoj8ukPdtYNtjatV2mRYTC4wXPq6jYf38+zm4rV9oYywWRRLann/6/MHiO6j9IRCRPOEmxiOYPzXRB8Bvfyrj5v4B8AAAAA=="
   },
   {
    "id": "everything",
@@ -4100,7 +4172,8 @@
    "pitfall": "文件名随意起，搜到了也不知道是啥",
    "siteStatus": "ok",
    "site": "https://www.voidtools.com",
-   "icon": "🔎"
+   "icon": "🔎",
+   "logo": "data:image/webp;base64,UklGRroCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSCUBAAABgCQAkCGn4uRoWyfbtl+xOMW2l3mIbeOWPCMn28lMBVUznR9ExASAWqdsTVeXLs8FBKdNviD5Np8nwn0KFa/4qoo/Q5XnmSri7lD1c6Yi9zMUeOmvZAqFbilIQ1Y6nrDsfTFYxk0yJ9EAAJGHzCbj9EKdugDpsE99uVLZSEoxwIa+E1hNaahjULhMtVFd1ISSPmqA6qYsSnpU6Kg9JXNUB5VHfUVx/q9UHeXyRuCRA2W7iqTkQcE8hXshf/xWkN4HtoDB9+W+nrlXZOu4ek7lMbB6WcxdGKOXUeh7CdB6GYXelQKtl1HocRjQehlZS9XmFyXt1wGrlZE1AIBrdZvJ1FHnAXzUJ7IGENuIrAEENzMGEB0tEQYQ3ywj4ij8Z3JvXxb8IwBWUDggbgEAANAJAJ0BKiAAIAA+lUKZSaWjoiEoDVCwEolsAJ0yhHAw2iwrwPm5nAeJL0gPMB+yXowepDeAPQl6Sx8AZ4zK9PQBvtC0CyRFOmOYz1hYaEGEm4UV/r/RRAD+9oi26yvWjY/WQd263Pq2sSv53+hxoVmQPHxBvvE+pQMb6AD1srk2iLIf/Dv8MY3tYzcpnH9E4aLsvUJIgl7/jdpLb4DDnX0f8m/0NtmnIyfV9NV9XCGZQ1cDZgrYuOV9e3sIz75Hi24tCZQ1V3lY7LwW59ZlLT5mJRbdbW8rBLnIn0ujgKRA4+UaZ/78rN7MbVm9wy5ghRjzOwJrxU3EDHS3KSkmZ2yoF4D3vn2dfWJgAosGL6Btyqps8TKjDFtW7IIut4ya1iDnxEC7mcb1bDrWJI5Xak8tvyQ8wzYM72y0E1DS2HEEhGC/PfJ22nEISCrnSy+VO7Tyl/QAVRYLNRGfWyaI+YUA7d4yIorE3Y8uQAAAAA=="
   },
   {
    "id": "snipaste",
@@ -4153,7 +4226,8 @@
    "pitfall": "截图散在桌面，找图比找原文慢",
    "siteStatus": "ok",
    "site": "https://www.snipaste.com",
-   "icon": "✂️"
+   "icon": "✂️",
+   "logo": "data:image/webp;base64,UklGRjYBAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSLcAAAABcCPbVts86PQVWq3ceX1yS3A2A4of5OwyIhi4baQobZfh4BcQqEwb2lGhtUQ28hCmgsB/gA4+jPLBEJnIQ2jOqeU6E51brhOjbKyxo4zdE+0jD9GUI4DIiCsDog8hgMd5tPPwkscPesf/qon0Q3hH5PwDuHYj5aZ1s3HtFlJi27o58Agx8Qx4gKnTRMKdhCfmBHeWqO9RPEvCnlOqdjNJwptWlVOKdjdJ0ru2mFIvICWSkhKLGgIAVlA4IFgAAACwAwCdASogACAAPo08lkglI6IhN/VYAKARiWkAAN0Fr3DpkShRIAD++ter8ve358EMcyI+O1Dsdi8taO/JOkSgVCain7akD+ePW8L9jxet4LJrNd7dwAAA"
   },
   {
    "id": "wps-pdf",
@@ -4211,7 +4285,8 @@
    "siteStatus": "ok",
    "site": "https://pdf.wps.cn",
    "checkedAt": "2026-12-06",
-   "icon": "📕"
+   "icon": "📕",
+   "logo": "data:image/webp;base64,UklGRvwAAABXRUJQVlA4WAoAAAAQAAAADwAADwAAQUxQSF8AAAABYBXbtpLzhVR572XFrQtDC+3h7nAqRITatm0YCV6dcgYACKsax9ISeKkF2/FyS8wn6fFjpgHh8WsAuf6zSvsg2hWjmhgTpakYuc1wFCtS7A8h/xP/40vp1HObOwoAAABWUDggdgAAAHACAJ0BKhAAEAACADYlsAJ0MEVBTrLSQuzr3gAA/oWGH/HKxjBC0Njx/HBcx/7/vIvzGxJSdZ52JV30DKqc+hbXf0/bUMlcndnF1DqfkVr05MdcY3/z3opPRT3/+MuGtSSNf/XaQn5p9/eFmzi28LzbkXSnuAA="
   },
   {
    "id": "quark-scanner",
@@ -4266,7 +4341,8 @@
    "siteStatus": "ok",
    "site": "https://scan.quark.cn",
    "checkedAt": "2026-12-06",
-   "icon": "📷"
+   "icon": "📷",
+   "logo": "data:image/webp;base64,UklGRsgCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSHUAAAABcBtJkttsQSMXFRU+SFDYOpEXEQD3a/LXpBcRBJM0xU5oR6BC6/Zg/KmF3bWoUGF5sNjHggpTpFkuIZsxThi/PFjswe/oeFLwpLtnjXwPFA2mYvz7NXleI9PrXehd6V1iTkrXaUaFVfmFFRUqtFvpr2wtKgAAVlA4ICwCAADQCgCdASogACAAPo0ylkglIqIhN/qoAKARiWwAnS9K+QW4dtcMBtgP2M0oDqAPQA8tL9Sfg68nB4/dXxzhvUHsBrm/5mGNoWTYD7dZqsQdylNv+pMEqKdxUxmaH75YAAD+/0TXmaTKpgAIIV/+GoEn3I3KVSWWloO6DLU2PxoiF07Z659bXosojYUphH1l34m7EN5ofOmbqGjn7+u+nXSuLwSMENVcrWQF3qdp3Mtm2B4SnkT0dYNI1fl2fgceFeHh6cfw4Z+cjheh/y65qt7R9YA7kGEL7oNZnqag06Ql+9NQau/Y0f4DvdMAAfzlfPJTiB3NCmVVpnBIjfl6tH8ZVFh35bE0HDkhVj9Q0zWW+aRLFGqDlBdkGgIlCYHqltgvuYTYCCvVJtmvyVFC3qJvxtMGljws/1/+TuLg6T1a0L3EvP7DJZQdFOT5jROmqWWhwCK/8YCXlvhEKtS9eO2RpOuJ0n6JLVD81J8UtxoVu5mLM/Wl6uMC3iCFMWHeFm98fi4aCNlb38I33bNfVxeMnogV4tkpSJ66KCYc6j72Uh5JC7sj7nKq8ZtSIdR/0eX2T7S0n0w1YbsQ08A/MHm0ZaJm9j3ttE0Hf7L4484nheu2Lv/dIkXO7PT+iSUI7fJqO46mUScnRBxsEGRwA8NBTV2E6Tko3LIyFVeRYjIip/I6vjeSz1RjS3jLvdf/Q47dwgD5EAXIXgWNu0k9xkL99ghIVhWA4VPgAAAA"
   },
   {
    "id": "aliyunpan",
@@ -4323,7 +4399,8 @@
    "siteStatus": "ok",
    "site": "https://www.alipan.com",
    "checkedAt": "2026-12-06",
-   "icon": "☁️"
+   "icon": "☁️",
+   "logo": "data:image/webp;base64,UklGRlABAABXRUJQVlA4IEQBAABwBgCdASogACAAPpU+mkglo6KhMAgAsBKJbACdMoRiW5upQTSiRFJ+I6tnJeQevXQgrdVG7fjxpW+KQAAA1o06JX6wlH5E67YVWsb9WkoPx4Z68SXEn5p+gcCyCTi6EB80krXzRE/axO6P5Jy281/9KdGtjcY/Kw//tof1UK7/IRdfwHgqaTa39ab9P/tscIdf60iTlrmrDu2xC+xGytAApB/FRQpOmprXX6UVaLaFJFz6GCJVN8AZFSTLeiP87iOx55BOR8O7Io7f90lGtr5u1fIHlkX/j2XWAMq1H7P8cNMHuCcV1fbfyA8jhFU2AcJwoO148bB86fWyWXxlrzCff+5zEgXpg4BcgtNv6RoCxgJha7FKJVOqRpBdayF/Vf948PjiQaNSQFTCreYRsvXXqoUXPgjyWLWWOcEz1z+CRhU80AA="
   },
   {
    "id": "bandizip",
@@ -4377,7 +4454,8 @@
    "pitfall": "免费版弹赞助推荐，安装时看清勾选",
    "siteStatus": "ok",
    "site": "https://www.bandisoft.com/bandizip",
-   "icon": "🗜️"
+   "icon": "🗜️",
+   "logo": null
   },
   {
    "id": "pixpin",
@@ -4430,7 +4508,8 @@
    "siteStatus": "ok",
    "site": "https://pixpin.cn",
    "checkedAt": "2026-12-06",
-   "icon": "📸"
+   "icon": "📸",
+   "logo": "data:image/webp;base64,UklGRjICAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSPwAAAABgF5bb9sG9Ar2T3kAz1GGCEdIVRnE9nDpbQ6WD0gRAWiDiFDYtm0jA927dY8gWhFt9/G6n1T113G/nbWlQJvTG8QhvJ02FCjQ7lEEJefSKP+X5wKRxx2FsP6QVMEOoSb5WAc6S2afwJzkQt03qj1eq4Lv7gDAHwA4RinaUlopkcRrV41CluteQzt8KPSjGihowTipxfO+alRkMmlHUskWwDwAwxMwALYz/jxs7IFM1FGXwQyDbLVsS+AKWNecsQ1g0J77qL0L8QRZeuNdebhW3iUY8BRH17vW3/Gh+0ZZ5gu6SFriqzN5fAnDlx5fF8PXy/+F5l+5uvH+KwRWUDggEAEAAFAGAJ0BKiAAIAA+kTqWSCWjoiEwDACwEglsALs5gYc/WDrARYAFG2jFatV80+j0H/44QKm71uGqGKAAAP7/T6O3/tO43tnyEij9PqvFnzPx3Aid6mTQIvmaHpdA9c8jb2/zRf/H837cf8HuD/jF6ov0VBiXCIh3sH9e94u6rSMUZTTFrLQbQq2wE2zlFDJvTEKShhoZqI0eGF3MORf1H7VgTceJk7rmVyHC9w/hVJJe7aVbi/HmidZbz2UoNuw3F3TvIDGN6+e47KGZV78RPY1SsnMT8kIgSfKQY/d/qsPTmOf8PoHEauo1Z6AWmESfGCphYSJOOZuDZIDOzjtJQqt5VVmStnwQ7o4ZHoPwAAAA"
   },
   {
    "id": "localsend",
@@ -4485,7 +4564,8 @@
    "pitfall": "教室网络隔离，两端互相搜不到",
    "siteStatus": "ok",
    "site": "https://localsend.org",
-   "icon": "📡"
+   "icon": "📡",
+   "logo": "data:image/webp;base64,UklGRrQCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSD0BAAABgFtt27Lm+RQdQUf4a2wQWuhoGcJtjrgsQBWdgMMEVHHP/2C/JgNEBAO3bRvZSfc+5x6BeCnklgJ/RCWBZMlxSklAqjDrACivSHJVASBFkAONOrKD+enpfJBFvQGIANczdiC8p+hwpn1NSH3AZVFIY6w1Rorikgda+pjElPdFSOXzQsV7ziC9G6HBRQ4aKDV7vWYJ0Mgt2IDy5Kre3rntPpDkQ9furF1XMuDZE5fk95bkpQ16+EpKS4UuP12SdD/ZhZI6WfG8YuJpAIPC2+/W9+z3rQCDwVMSApAo8QoGLf7Qwx+2YHDFEiQg4binsOi73158u31YnLpOHIijIpCMOARAJRluoVQlSJbW77skPN8l+neNSxeQmPG+4K+rwp6uIuiysK/LyLqOHBch4gqV/bgqA5Aitrj89/8FAABWUDggUAEAADAJAJ0BKiAAIAAubUqlUqIlpaWFgGxLYATplCPa/VYkBtgP4B5AHUA0wDpM0b5EN1Y7yX9APZV/QA6ZvC4rD4jql6mQGq8Yyky/nitE3EklIAAA/vrqOBA2YOvc06rM08NcSll5egUKLVL/q9kvw+s5Pbw75193Wnw73qyMhTijSzhwuGze7vCdrgwQg7SpWeJil91qU+zqvWW5/9Tpxs7S/vkoAcTqa/8WSXuW2Ne0ofxh+Lj6i7Obf906huvIZE03L81lQeDfiTLN4TnxCLX4eDR9zPw+VOMV83wpwv/kR/uVw8iv/aCdxN2jXAepRMQH1oahSKj9DPZh3QX0MO1qqOuSGIl48YEJ9uikeKV3whb0yW9192Jy50/tSfuWfvnuS3GcNj6629x+7BBY9Z6vZYl5u5ShdbX8jiDOpRnir8PHLfrgu3Wtf9gz6+IAAA=="
   },
   {
    "id": "powertoys",
@@ -4537,7 +4617,8 @@
    "siteStatus": "ok",
    "site": "https://learn.microsoft.com/zh-cn/windows/powertoys",
    "checkedAt": "2026-12-06",
-   "icon": "🛠️"
+   "icon": "🛠️",
+   "logo": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSCoAAAABQBNAURJ8ocP+sWB82XSLiAnIFlJ+fgZ3ImXL8swcqjeyldI1uBPIbwBWUDggfgAAALAFAJ0BKiAAIAA+lTyXSCWjIiEwCACwEolqAJ0yhHA3lf4Afsz/mecM1Z7gZn4I6Uf7sC2scAD+0dAA5JEKXnNo737dG4WU/5f2fHOz/+ptevzR/+BZbMaF+fQNje1yTrZZYU33camBaxL/qWJiEosRKx47+AbnHaNHUDogAA=="
   },
   {
    "id": "pdfgear",
@@ -4594,7 +4675,8 @@
    "pitfall": "OCR 把公式与页码认错，直接打印",
    "siteStatus": "ok",
    "site": "https://www.pdfgear.com",
-   "icon": "📕"
+   "icon": "📕",
+   "logo": "data:image/webp;base64,UklGRgACAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSE8AAAABcBvZttP8YvDQr41tV7+BnyEv3ZNyU0URMQGhXhLiUnH2WcgiRhG7mbeBD8fth/WXsMsl/n7lEvb08/xuBx/Hm7mLyEDMQtaf6BqRljoAAFZQOCCKAQAAcAgAnQEqIAAgAD6VPJtIJaMioSgNULASiWwAnTKEen+q/irGAJYA3i1v4nAFuvedfRcXOqw3VNul2Zf546Ht19atl7yKp3U8lAaYAAD+uL7XFsdI/7rhVB/K/hbrJP/jxpnGPAr/+IO5AuqX2pBH/x2/W/2w6V3w2AP/+K4NIvv1DOXjCoA8cf/ziLOIsThAkS/rk+f5+4gF8X/gXn3tPC7/mA/dcB9NPO4E64tU/sTBLvfzdCzm+nA23+J8rjsTAxC83LfFmMkAMJ2VJ5RY//Dbxidzv94ctTCQiehFDnSkR+f6eYdWoXgiAEpQwqBuTaccgrcLmG4sKYGr15elBznfkFW8oxKz6ezjrefm5SnzKunZo2EFhAmr+It6d4MwdFiKCA8zDC+GNpZr+p3u0JA3iBjFWBC8xN/PXuOAJqh1fPVH2+a+xe7ffJ2b/qWhQL6Cb292IUtTg2H3eVpZ4gd42Offzlqda/X7Jo8ABPMmVBGNpeyg5FAA5A0AWao0sADmKNnLt+wAAA=="
   },
   {
    "id": "pdf24",
@@ -4649,7 +4731,8 @@
    "pitfall": "压缩太狠，图里的字全糊了",
    "siteStatus": "ok",
    "site": "https://tools.pdf24.org",
-   "icon": "📄"
+   "icon": "📄",
+   "logo": "data:image/webp;base64,UklGRjYCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSCIBAAABgF1te9rm++WC78M0TZpZaII0tzAOD2I7xVvGEWJJX1CVNogIBm4bKWqW6bDzCJwSAXF7vExfXtLluB0DEZyIoDK81zxD3w8rEHFIAb13klrbA1qTfO8BypGLMzI3dGByclaEOsuthLnlP9icSQtysqOQMqcHOdOCCETJglt6seVCKYnQPW37NXuIpPRjja+M/S0LhtT0RnOE66dj7V89xW3DIMzNhEFJc7KiDtM6ow2RZfYSqtdgvQR3NuFLgg+aBn+XTuh3fY5xG/pfSPk35L/6K0uEXsh/2UckSpb+//VKKQnyRVYQOfVV5uerrOUwXmnh48tFyWlcDD5JamMPGE3ycwAod1yojh5cceFhVIUInERA3JmuspeXbDXtuOIKAFZQOCDuAAAAsAUAnQEqIAAgAD6NOphIJSOioTAMAKARiUAZDrQAgXz39SCnbVyxiSJa6G0ib949VqQ7r2sIAP7+etp+y/2f4Bp+E7KEK8A8MJ5e6S1OW+fIENNY9toX/mIRzmnTw7zK8zUIfRb8Y+yimKD++7168mgvhaY6ImogdAcHF37+4Bh0CNwXTY/gLowdp8MHm2dQt2cWNrjvMfasCHF90WbbtfhTPPN6sPOWyUSTYXDtzNroZxHcYC6g3rDygNC9qaZNSgIO/T7jO7ZAYoHN+90K13zPq1+6rWpV1s4q1HnFfNqfNSla5v8/MGKAn1jIAA=="
   },
   {
    "id": "screentogif",
@@ -4702,7 +4785,8 @@
    "pitfall": "GIF 体积过大，邮件附件发不出去",
    "siteStatus": "ok",
    "site": "https://www.screentogif.net",
-   "icon": "🎞️"
+   "icon": "🎞️",
+   "logo": null
   },
   {
    "id": "powerpoint",
@@ -4763,7 +4847,8 @@
    "siteStatus": "ok",
    "site": "https://www.microsoft.com/zh-cn/microsoft-365/powerpoint",
    "checkedAt": "2026-12-06",
-   "icon": "📊"
+   "icon": "📊",
+   "logo": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSCoAAAABQBNAURJ8ocP+sWB82XSLiAnIFlJ+fgZ3ImXL8swcqjeyldI1uBPIbwBWUDggfgAAALAFAJ0BKiAAIAA+lTyXSCWjIiEwCACwEolqAJ0yhHA3lf4Afsz/mecM1Z7gZn4I6Uf7sC2scAD+0dAA5JEKXnNo737dG4WU/5f2fHOz/+ptevzR/+BZbMaF+fQNje1yTrZZYU33camBaxL/qWJiEosRKx47+AbnHaNHUDogAA=="
   },
   {
    "id": "wps-presentation",
@@ -4823,7 +4908,8 @@
    "siteStatus": "ok",
    "site": "https://www.wps.cn",
    "checkedAt": "2026-12-06",
-   "icon": "📽️"
+   "icon": "📽️",
+   "logo": "data:image/webp;base64,UklGRjgCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSAQBAAABgFTbdujkSngSngMqoQ6og+IkcVAcPBwgAQk4IA5+HNwzSPo7YxwRE6B//3WCDRgYN+nyC2AweLwPAxgweIYGJ43nBJ+AbADGYAOzGTA2a+VYAGMMFRN45HqDbAYuuX6DSTVgptafyoEprQlQUhyG2lyzAc5NLSmpA+SiHEBpTcAlSTGB2jQMuSnb5KIGOCXltCmFpATo2sYBlKTCOD+6pC/skTt1bFKJoWIcoTS46WlM7G99GciGmwp75DM1g+8AlcPMN4Cmk3HwNGOCp/FfnlG3bUxJHTDQdTomNjilmKwjz6mDTUlS39z1YhzGziWmYejlbihtu+H+mh7jJ3ZR41P/Z1ZQOCAOAQAAcAgAnQEqIAAgAD6VQppKJaOiIagKqLASiWwAnTMOM7eq/ibUl/Ntil5hTcAfrp6//PM9YB6AHlI/sB8Ef7dejp//wXsA+Ggbi9wOIAD+7Du9ggLc1/+vaYYjSvbZS7vJHTXUPzA1X4YE9aaj0/5Dap4LBChvdfBYLO5A6+j1GZf9ndnDemsvnscN903Wq2avUoe+mQhVSZuK+9f0+3kpajvek1bWvGFxd5tThMQXDpZ2OZiL5WZ9un2eq14ZkxPTxeWoAXp+DXwa6Dg/2tOu947SO+4vrxqSjLlkl51pzkFJx06KjH7i6CW//E4sUeVqUpRB/tnAl7okeW/15PJt7FRChi+yvCfPTnyUScAA"
   },
   {
    "id": "canva",
@@ -4879,7 +4965,8 @@
    "pitfall": "素材好看但与内容无关，答辩被问住",
    "siteStatus": "ok",
    "site": "https://www.canva.com",
-   "icon": "🎨"
+   "icon": "🎨",
+   "logo": "data:image/webp;base64,UklGRqQCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSNYAAAABcFPbdlTdJGCBmvaPhsASEljoQQAKcEAqyHAbhlwHEcHAbSNFyTIfPgInTQU0/TivIazz2DdAZXCnA16T543b9ALcDRXsQDKEmMgUQyA5WFQXarQL85F59XSIpUV9Kf8998wH807/PxUdWs+DBR70LRwM7FIWyYOLhakwcGehOwdUeDHnUnLmC5jObaVNE5qNuZzMrekZKBjYjyrjzKgQOa9MColroGjQ0Sv6EH2hTqXTn6v+Xujvlf5e6u+1/F3I35X8Xcrf9dN/YSv8L5T9V7q7/woAVlA4IKgBAABwCQCdASogACAAPpE6lUglo6IhMAwAsBIJbACdMoR155z+JPJsupwKMxA3ozqAOfS9jP9wvR3MAEyzpIDEfaxHCX3oscjxL5jvh/2pf9ty9+BOcIAA/FRwIiTg/KRLmrjpd8r9NUAmIL4uDvdNzgOs2hojFb4lh/0YSTHeAcZVjU1HhxnFXYMzx3jB85NPKIen/+OfKDJ4unbdCNT8bHsIWWh7/++N5CZ2j662r0+H6KmFDWkHgrrPp+I29/+v/53RA8M9gFu1bqX4CMtJpKwmgELMkmQ2iI7hZTfOJGzDqPH5Zr9GY+70NWswsjyctfZcAXLq6D+HNaXVzkpaGkh+03FKqGoaa5LgwAkz6nI4gcSPtxwKSh4aE9mUJAi9tR9gMNaZDYwRudnmYTdqzzHan/cDO0d5/Wm8TQUjH3VuC6Jd1/yk2In2WlICd7ui43ruTFIFc81Q7nvyPbY3f4VcuZfuxGy6GRUX/gPs/wo5TX94Llug5zB5+fFKegfzNl022TTJSfC+VdkHjGCU03WT3jKUDLkfJ/6HrjO5rRI3XxCnTOKGhIAA"
   },
   {
    "id": "islide",
@@ -4933,7 +5020,8 @@
    "siteStatus": "ok",
    "site": "https://www.islide.cc",
    "checkedAt": "2026-12-06",
-   "icon": "🖼️"
+   "icon": "🖼️",
+   "logo": null
   },
   {
    "id": "obs-jianying",
@@ -4987,7 +5075,8 @@
    ],
    "pitfall": "追求一次录到完美，时间全花在重录",
    "siteStatus": "aggregate",
-   "icon": "🎬"
+   "icon": "🎬",
+   "logo": null
   },
   {
    "id": "gamma",
@@ -5040,7 +5129,8 @@
    "pitfall": "AI 排版的中文断行难看，直接交",
    "siteStatus": "ok",
    "site": "https://gamma.app",
-   "icon": "✨"
+   "icon": "✨",
+   "logo": "data:image/webp;base64,UklGRowCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSLwAAAABgBzJturmRCBmJaAVB6DVVwAsJcURsQzbj1m4ZLbf9TW+f285gYiYAFhWN+EDMdNDsC5DsBexdeTEydxy7OuUlfPMgvdNixmxqBn+4RALm/ovqScWf8z8uGXFLYAea37UgUiFXVRZubzRWoZa/oPWPWkR/3vSoget+0DLW2vNi1pFRDoB4Oh0AVxrnAEgdS93SfxA3UiZDn4fGhnTx9+1O4lLHbaJbbxTAjHrrp3fhWBx6d0TM917iyIsAVZQOCCqAQAAEAgAnQEqIAAgAD6VOJpIJaMioTAYDACwEolsAJ0yhID+gzkUYDbUbiLeHt47JV54+KsKDN3xstWIDtZJkVkJVPXS+3oQ2p8PgAD+/EdCw0uofMVblv0byino7bWCj+Y+iXLC6EDd6Hsoos+lJKYgZnIkfrjQmM020+O5yxJadoulpj8fd3WRf7DekM/1mjYtm2vf5g5Grjou7gHNfYnSfhjxGPzPYVu94zJXU09yHJc5qD34NILif79inTha/2CPmq4C8xVZ/Yu8M/+ywLn31zugKhMabxRQ6JVcvwgG9f9G67ww8O63xUDLtffpmaP5lSnud8c+aFuC4rL5uwCXC5yuJGi8AXG/kjxScnDmkF+ZyinvMczf6HKo/7N4iCXFxy1JlmNe12xvpTYAtng/fQVrkVyRFOm7M1Wf9VBGZX4aEiQhThJtDL7rC+s4KVUmFtjFZtzPFr/L9H5LDHS/05ZVhejdDxX2eD8i2Je/hgRTh28ESmN0NW38rFIQlrIAuAXVdJyy5Rofh4cP+BXs0ZN50adjOFXULZTy0ip1SUJ82U6/AcRuAAAA"
   },
   {
    "id": "ppt-template-sites",
@@ -5092,7 +5182,8 @@
    ],
    "pitfall": "模板里的占位文字没删干净",
    "siteStatus": "aggregate",
-   "icon": "📑"
+   "icon": "📑",
+   "logo": null
   },
   {
    "id": "xfyun-zhiwen",
@@ -5146,7 +5237,8 @@
    "siteStatus": "ok",
    "site": "https://zhiwen.xfyun.cn",
    "checkedAt": "2026-12-06",
-   "icon": "🗣️"
+   "icon": "🗣️",
+   "logo": "data:image/webp;base64,UklGRhIDAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSJ4BAAABkCvbtmlbc+11ru3wPttWZNu2bdu27Rcysm3btrHPwgi2/yAiJsDgnDNyyRlRfIVhG48/+vJfy99fZ5J7ZhBVWX5fwlHjSq4ypctkEbMxiKofAQAlldYAlD77HcAI4haDklYDWig4K5yDCqvBNpzyXoWWcK1wTkNiiMWgvM8QhkeFc3BgLPkOBPxjBu2GQACc2kMggAiW/kqpIKJoMgSCYKlvtAqEekIigKHEDmo/lJL6jGUY5f0L7YP1imUEdYKEd/Hy5dufm+1WQnhSeJoak5Yr2jKULkL58CSOiMgyiH3wIoUwxaNEZhjM0jfLhHZn+y6eGJGlZzF4WTpmyty1vRkju26VoaCVlEIIIYWSucmlpXM9mBKuy4ciI0LcRkpTdmwqAfPunqXTJk5duPHArVNpxMgRALq1woXBxQzy9+z5Mxdq1xsfQWSEIiIiIyIiQpxzw9ZiyyjAQdvXbK4avWbj+g2e129YFU9EhZ4BQ5Pgczoxoqyb6Jn4Q4SF57D4nkqMOGW/Hx33GxqeNUQ6MSJOZRql/fJD4WYsYwRWUDggTgEAAHAHAJ0BKiAAIAA+lUCaSSWjoqEwGAgAsBKJbACdMoRwN7Xw5jk8ADbXzR4RIgX+oJyDo0wIlv7Psrktj8wHGCrDNrOgAP6v11xEfvKCjg1U8HGtPg6aQP4Tp/hA/D+VYQBMPe0cPZHGUPxfp2GYpUNP/SoDi4uwLY3CKH/5z2SxF93MW1eingr9BMG4iQRLiTPbATMzKquhlTxkStMQ5bB0klUXIZPOVKUMdKzeI9pDWXVKqgrPOl5upQEge87Ihh8sSj/N1BxWD+jb4y+CROv+VA/fd0TUg91Gu/Go49qwfJdtj4oif8/hRQNCI3lc2AahBn/g+2+zFnCGh8n8j6+YxBxpdRfTpMStqla4hXQirea8VZiVxkwBxTVibdRBQ1Fg09XZ99rmgbewo9w26l/meOT/TKJ4zmCVgs4wcOmey8DEzakWPzKOoWWfgAA="
   },
   {
    "id": "mindshow",
@@ -5200,7 +5292,8 @@
    "siteStatus": "ok",
    "site": "https://www.mindshow.fun",
    "checkedAt": "2026-12-06",
-   "icon": "🧠"
+   "icon": "🧠",
+   "logo": null
   },
   {
    "id": "figma",
@@ -5252,7 +5345,8 @@
    "pitfall": "草稿全堆在一个文件里，定稿就复制一份归档",
    "siteStatus": "ok",
    "site": "https://www.figma.com",
-   "icon": "🎨"
+   "icon": "🎨",
+   "logo": "data:image/webp;base64,UklGRhYBAABXRUJQVlA4IAoBAABQBwCdASogACAAPpVCmEmlo6IhKA1QsBKJbAB3BfM4kB+AP6rpAMcA58v2DyINVqQcXtZ1gAOWqjfUROo1DYLgPBwAAP7/OdL+9fkWm8pE+dswiDm2ACaMHdVGE30u7k+ao7xChb/ZyohA8y0/H/LCw///iYI99/j/jgY52dwS94BpuEiMDNQHyfRV7HNZH3XNiTK/r5hlPmEdaPJNLGNDWiUnj7WpXjg5SnQU6xgm2EnA560zYyTFm8agD5/0Wie3d0ctLuekb+Revs4H0HEQm8kvc1K6BAOcqnQ5YD9919POHl8HiuW/5fsyx/kqw3Z/tKJwmei3hKnRbIYvf7A31DjKIK0rQAAAAA=="
   },
   {
    "id": "keynote",
@@ -5309,7 +5403,8 @@
    "siteStatus": "ok",
    "site": "https://www.apple.com/keynote",
    "checkedAt": "2026-12-06",
-   "icon": "🍎"
+   "icon": "🍎",
+   "logo": "data:image/webp;base64,UklGRs4CAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSBABAAABgFzbdqvmPokMdYRSWJTwF3N+NTjbdeQ8ijMzohRn6+kShZ4riAgGbhspapbpsPMIrOMB9Mrjy5fHi5Oyv3YjScShMrp/5wbv96MqnKQyMHwjqUGXBCU5HQKbyaEyIYNGbhA1kJMK3Hpb2qdU5RZUedoWWWVfO+MfM/jjWc0L4LDHX2bxyz04eAwYYp5i4ABe6jMqM1HO6oIiP5PKAvIQQ75CfJDuB2O+Ij96Y0ufVI4P+WfRHw8vrcXli1Uvj1Y9nlt1fmReYj/I+l0+u+bv+g//hf2/sv+XcNjP/6/34QDx1XxfVL3YfNURSfpSQ8qXQdd9mfT1NMvXW+JCkYwLD0UFTpDEA+iXx1evW+MKAFZQOCCYAQAAcAkAnQEqIAAgAD6VRp5LJaOioagIALASiWkAHaAV0Z96rqmC3faB8Tubv8h/vfsBfpn/s+Ag/VxHvu3XS9NUpqKQ0xaiALII0y1VKULrLz6iA2gAAP77xDnjPi2HX2HZH+TCb3qd1O+65icSSOEPFV8g8TZnaauiqp1Pxfu5bFEvZbGaj98xmE8x2q6RYiWJ6D5zeauFtncGGjjYrfidZNJeBJfgmDuOSfAaMydropTxIu4yOrIPpfJVpsrkr6Lamr2RVwh3bTs4rzrPwUaVP465HTbBog5hRaj9i0+hDRcZeNWsEHp+kYfhxiABokjA37uLjrqB2XwzX0GfRTa0AlKyIyAWIH9+ZjH+OYfv50OUs1ENmn0SQ50ThfPeP0xvhNbHOZYOHsAmn1VnKjd78lxQN4UWeQK8wcCozZANK7tl2UoGht9LwB7A3LbMWd8WDqdrOTXO93UGfNCNjUxe1g8GW7menHbGtSnyVgMqwXl3hVp56vNfnL5GKiCIxTa/+D8zghu84ntcoWGbhCs/x2y7LMBpyAAA"
   },
   {
    "id": "campus-system",
@@ -5363,7 +5458,8 @@
    ],
    "pitfall": "只看班级群，官方通知才是准的",
    "siteStatus": "aggregate",
-   "icon": "🏫"
+   "icon": "🏫",
+   "logo": null
   },
   {
    "id": "wakeup",
@@ -5417,7 +5513,8 @@
    "siteStatus": "ok",
    "site": "https://www.wakeup.fun",
    "checkedAt": "2026-12-06",
-   "icon": "⏰"
+   "icon": "⏰",
+   "logo": "data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAABwBgCdASogACAAPo06mUglI6KhMAwAoBGJbACdMzRA5hWiI6F/s0zyHlRE2XSJXaqnZOtrg6b3VFyjkwAA/vYMoPOSbIUhcQKSGzJkqTnyozIw/tkZQasL39UxyJ0TF/H+Sskr5IH5YGXe+xjwu9u5fHzlxwZATIM09J2Ar95zpBjM9aKVcMJH7EiFnSBO8CBLmijuG/xvDnqIvu6hxMpYjnZ+8YW5UcL+FQGWyGMEpwIHD+24C4IxS+m5pFPUpHvJqjTxRW1M24L2u/RwTkwefx4f6Ntf94jPnk44Cx6cHs5BGnzrPNgAAAA="
   },
   {
    "id": "xianyu",
@@ -5473,7 +5570,8 @@
    "siteStatus": "ok",
    "site": "https://www.goofish.com",
    "checkedAt": "2026-12-06",
-   "icon": "🐟"
+   "icon": "🐟",
+   "logo": "data:image/webp;base64,UklGRj4CAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSHQAAAABcNta27K8+TrcpdMBYAHGIpSEmlASBnKHzt2Z4c37Pu3/tlQRMQGOcp2rwlM5ttLkqPqE4aFM+R9YvVLGIdkFw5DRfKhaiM4VpooTrM7/L2J1uqhYiE7aYAtGPXsBi3osjHWIKhsYzkvkKNYYn7099Wo+clZQOCCkAQAAkAcAnQEqIAAgAD6VQJ1JpaOjISgKqLASiWwAnTNQpA/FXkBHme8akqf8cv0N7Av6upkJlgLqmEIsmGKZjKYUcVHmyudwAP782tzD9umf7+mc8c3c0T1h5mp//3Jz//J01Vz0vtfn/7aH7c+xZtaK+lWn/QCyi98tMUJVYH0RX+5gDv6pT2WMOf/+ryv0k/5avDniZhP/+KT7EiUIH/zXb5rt7pmJ+jdF+ZH5Vn///nxn4/5gP5S8Dv9uRGBJ4tiYCdWgrHt9bYH0H5uv7CYZtY48kCRoFaifCARijx8mutDQEOPSdsFS0Hb6y39c1tnO5TESqbblrqv+Z9f+TemENOQsC3x/b+9nb/UVGrkJ+vxNW//V9PH9cB2N1XG7L38stQvv/4sM0O/9L4nbrw910B5GPpDuJIanHyq1iDv3EteQNBH79L5fYubxad6roTqGAht4dzn88M0iWP9bDx+7V+mJbcztm2uoWosQXg3JSx3yCkHGeQfwnY6ODqgZFziz4zbT+KjufP6ztp9LPAuzJOC7gcxHm6NlmXcb6kMys1e13AAA"
   },
   {
    "id": "shayu-jizhang",
@@ -5527,7 +5625,8 @@
    "siteStatus": "ok",
    "site": "https://www.shayujizhang.com",
    "checkedAt": "2026-12-06",
-   "icon": "💰"
+   "icon": "💰",
+   "logo": "data:image/webp;base64,UklGRvABAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSIcAAAABcBxJktRMgB1a5wg8UKwzujVrHC8smG1umD3fEaHAbRslg2OGR1BDxj74z5fy54c11FBL/TCpZeippW6aRC3T1JEZIXonGI2dZAoQmewbYeDtQp3jUPgUnAAtOJmgFo8d3l9yFQDTKboqiUC4i0mpVSqN+wS/i3vwu7oFv8vgdx3hXwj+VwgAVlA4IEIBAADwBwCdASogACAAPoU0lEglIyIhN+gAoBCJbACdL235n8gDoAXZBz4Xsht9g4At+uv/8ir5Hmt7e8TD8pdC77trutNwm+C/PYAA/vcTE+3Ba/sz5+5IoYeohWtNPHYdkItfwBP8ei3y1413DDKCSHiKhNenUN8+YX/9NIVGCj+Gc1E73euKUb/aYKpF8DfojgS3qQoHcfdIAGzyFxgFF/DEHOLiDPeYPTPZmiDaeiQ7Jb8VZYTk0Ka1BA5K8aMr7gGM0c2MpvyQEsGMefbHvj1aLmJtWN4cTmIKrIllLXft9P4s+SNCn+Xamda3uxM4bTeQD3n6Fre8E49UmDutR2YDlioThPRdZxZ8yzQrYKjs/UDydKcQ0OIU3RjBX0uuXwjaVuq9IBybz6LUc/pg9YXXZE6n5sF1PhvF6F0TYg+EAAAA"
   },
   {
    "id": "cainiao",
@@ -5582,7 +5681,8 @@
    "siteStatus": "ok",
    "site": "https://www.cainiao.com",
    "checkedAt": "2026-12-06",
-   "icon": "📦"
+   "icon": "📦",
+   "logo": "data:image/webp;base64,UklGRuYBAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSCoAAAABUBrJVtN/RV9+Qi3onxTZ8jQmIiZA3D38fbR9wTFR9n/0DZaL3lywlQBWUDgglgEAAHAIAJ0BKiAAIAA+lUCZSSWjoiEwGAgAsBKJbACdMoRwN7Xw7LycADbgXZLvMZqmruCzgM1UNgSzcRzYvobjiScKazINr06szm79xYAA/SADkyL0qAYUMF9/KFsG2eh4gm9mrusUirEC084L7Q34TjsvPzR5wDh03N2+J8MERjE2o//Jemw6NebHue+E/+BQEbHfne8jvQgLWrNriDFP/yeFeNgwambjYBkQ2FvC/JDJ0AvbiOT0pfv6DIvi0057bLBWTM3by/uj9H5aEFTqOTwarUdWDStCyZ0X/xclH3btMhtoyfL+17XOrfIQHDHgY+kWEb1jlFNxHVsLeguBPPVP5N2HrM5j0YicBWncePb7Hr5cfsoIU8lF0/PLNwR6iHdkkzPV3raV9fXdO6qjhx4t0rr5eKSa8AnPT2YS5zJl+53UTLVQjjH5+GiZ2V1Y+JwH/SyJ9kR515495roonzwXMpAf2ueJkQcxCHso9TirXI6VXZpZULHjb0shEWmF6bTJyA8W9a1QBjS1L1l91dFQQ4SAAAA="
   },
   {
    "id": "alipay-campus",
@@ -5634,7 +5734,8 @@
    ],
    "pitfall": "校园卡借人刷，丢了要自己赔",
    "siteStatus": "aggregate",
-   "icon": "💳"
+   "icon": "💳",
+   "logo": null
   },
   {
    "id": "weread",
@@ -5688,7 +5789,8 @@
    "siteStatus": "ok",
    "site": "https://weread.qq.com",
    "checkedAt": "2026-12-06",
-   "icon": "📖"
+   "icon": "📖",
+   "logo": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAADQBgCdASogACAAPpU+mkiloyKhKA1QsBKJbACpLUF+AfiB0/RS/ir+AEuAXH/pgG8qs4ASLZVQj7Ec5rRU+3AA/uBUpNMLliAXySgwSib8ON54vMGlWihOrE/2JV5eGIya2cL4+yJYFSKyQ8vWqD277VBxC7ihXHIMjoxEI6rSsxARMJ5zdvkIES947WnL8U5Uyyv4XgXw4XPrA3upf1/8OKXJtUllQ1+AO0zhJPexWaZlV49E+EMQAAA="
   },
   {
    "id": "duozhuayu",
@@ -5742,7 +5844,8 @@
    "siteStatus": "ok",
    "site": "https://www.duozhuayu.com",
    "checkedAt": "2026-12-06",
-   "icon": "🐟"
+   "icon": "🐟",
+   "logo": "data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAACwBgCdASogACAAPpVAmkklo6KhMBgIALASiWkABEAP8B9wHto+dvRKT1VggZKk0ENpKNJ9DPfwFJDwpfrsAAD+/xIOf78P599JfDQ5+a2dK56zYj//Og/3SlFYV61m8le1MeRUju0c3zJbQHgVedilqz08dXyg7qjTcXZ5diHxYw45z/0rXr6SDOlDOChzdhPIv3rpzprtqFxbaH4P1bP4/URP76uHcEF7uz5qWW/r8tNqo/gSkLfCjDntm5zqsXMnUHiBwsazT7WpsUXDShZVu3wDf9zWrkHfSBwK1Vh3s+AVEpdbGL8edgAAAA=="
   },
   {
    "id": "campus-recruit",
@@ -5794,7 +5897,8 @@
    ],
    "pitfall": "海投同一份简历，面试一问就露",
    "siteStatus": "aggregate",
-   "icon": "💼"
+   "icon": "💼",
+   "logo": null
   },
   {
    "id": "campus-infra",
@@ -5845,7 +5949,8 @@
    ],
    "pitfall": "定稿前彩印一厚本，改一版全废",
    "siteStatus": "aggregate",
-   "icon": "🖨️"
+   "icon": "🖨️",
+   "logo": null
   },
   {
    "id": "keep",
@@ -5900,7 +6005,8 @@
    "siteStatus": "ok",
    "site": "https://www.gotokeep.com",
    "checkedAt": "2026-12-06",
-   "icon": "🏃"
+   "icon": "🏃",
+   "logo": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAAAQBgCdASogACAAPpU+l0glo6IhMBgMALASiWcAxNmK9/AP1mSTa68tTuoWWQ9UgB/pXOzMQI3JgAAA/vKVq/cp/2OfmKPx0SRhjRrP7jPcY2ZaOLOTZO9ojRgGsEYXT18Gb6SOm/6q+f/T/5//2cM02VJE/plD3JhE0ObARCbiV0vvQysOOOD85Zr8ksRjTdWIOM46ww75Bi6DU7RlC4w2GE+61B1TSgKcj6rou1faxlPmKk0isG51AAA="
   },
   {
    "id": "fenbi",
@@ -5953,7 +6059,8 @@
    "siteStatus": "ok",
    "site": "https://www.fenbi.com",
    "checkedAt": "2026-12-06",
-   "icon": "✏️"
+   "icon": "✏️",
+   "logo": "data:image/webp;base64,UklGRtYBAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSKsAAAABgJxtb9vmP2EKTsBF/XSeOItOGoMDuLdjb3jgJCAgp50jYgLwL46pHE43qfJhSDbKLO6+iVrpcG3K0qkl8ruSvKsoTUC1digpfrkpAT4R4UwAK+hGpCWIddknl2SbSN/H0bEGDg5JvmklNEpx9IF9BUE5mNZ9Ag5KcMFYlCaERim+pBiTL7KNow/ZlrH8sjRRa2kJ/S89EyizxpkA6q/XfbIBMZXDoaSIfzEAVlA4IAQBAABwCQCdASogACAAPok0lUglIqIhN/qoAKARCWwAnTKEcDeZ/iBzHezbYZETEAeon/T90B+mfUA/5nnAdYB6AHmdf4v2CP8X/sPS9DPl6z++23UCB4AA/uDNSv/Er3gcT+UBxzf8Phzo33YLV1hfXL5dK48Ty/+RAdZOn9nedKQeU//gARH2b8Gdw2pb4WHDz6MAz/VoGMwUeTVXd+aB/f/A7Pmco5UnREzPfYcR+y3/X/I8+8BfLcID7v9VgrRwRuYDdCfOxGqOjQVu20USXR4pAPdKwpNBa/MUClokzJHrhLNO0oopPfefpJSFj6Xzf5WonAfVRRttK6EjRy5i0K66gfeIAA=="
   },
   {
    "id": "lepao",
@@ -6005,7 +6112,8 @@
    "siteStatus": "ok",
    "site": "https://www.lepau.com",
    "checkedAt": "2026-12-06",
-   "icon": "🏃"
+   "icon": "🏃",
+   "logo": "data:image/webp;base64,UklGRvAAAABXRUJQVlA4WAoAAAAQAAAADwAADwAAQUxQSHIAAAABYE5tW54H4UUIYQihZFAGG0IGm0mPSRmUwfOjjzOEiJgA/J3SmVGinaBIBdfKt2FOcjaanygFkAgSNyORaWzye1dJqvebJwCuStVhnb+nSVJ7vjxR6pGMXeImgETY+NrNSc569dNMibiwtyIVw3GMWANWUDggWAAAAJACAJ0BKhAAEAACADYlsAJ0ugFEAwgF2AbwgDsAAP7z/Df+bj0rFS/XSTP/7Y/RBbfmPXvP/w87RNxtxC4mvtZ9m/f0sXEa+94c6AqD6oiUWCJT1AZPgAA="
   },
   {
    "id": "vs-code",
@@ -6058,7 +6166,8 @@
    "pitfall": "把整个硬盘拖进工作区，搜索慢还容易改错文件",
    "siteStatus": "ok",
    "site": "https://code.visualstudio.com",
-   "icon": "💻"
+   "icon": "💻",
+   "logo": "data:image/webp;base64,UklGRr4CAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSFYBAAABkLJtm2qrQ3pnZp/kUt3d3ZvFc9K5TncjkaBagwbJ3bVBdKJDhebus74XmVkWEQrcSEoGTnDnEYgTDIrPvTrSDWiDmFJyh+T3I/2A0jHIoOE5rVhSzo8hlvS9pCUpv0lea4khk+8cISlW+BTQOrzF3HcGJH2H0IBWLspgja6I7xg09QHaEY3tlP8SmonZD8EODeMU7WHg9Gv59ZfHwm8Kb1TCGGQdphV3tfeH3viFEtDyxTSQd5W/vWoHss1njzO0pCW3Vd10xfLLElD40cPsoxUG5EcGbrWHfcioPB+F3QyEIo4E5PEiGIUwNLaSQjr98/cWwCAUqAzmv4s4/cuTThiFFEg3kbhKZn90Rw8iOjrtn0t15Lmkdq4Lvyi8nuReYCb0Xu2Nc68MGpPdyxTudfJ3EeNdTUS9qyTv0pK80pLwXY8n+xeO9gFKx4xF518f6wK0AQBWUDggQgEAAHAIAJ0BKiAAIAA+lUCdSaWjoyEoCqiwEolsAJ0yhHRfp/D/ZAbZ3FAPUA3hP9xC0BMpbtX0Ky2KrMeknz+o5gfH8hTcp2fSY6HIcYAA/uLVJz4Wl9QSt4kEgjozUN4j5eI8eW/cNKu3SwfewKUsys82V5AOftsHFN6V9WhJGJ1wFqT+aaZ5S5aMOBS/LuM6Cs3uPycfRaoj5sQvqWm8U0nFLBB0GJfr5vR8kTTtAO/TmTWM6B9ZmDvS7kP/aGchjqEC17/WQ9NfAeK6lbAkuGG44jqmLSC+2yZGfMgXZPUepjN8h0Z6jkeVc9cbZarrFNvy3eKzMLumE1NE/BzXkO/bTqOxbriSd09txfadBktwlT+iD9HBfNzvygkqrj/AmDDBJ7nA1Mk5FWVcMWwlvAI2oFLuCHzLNd7jHd7CCokkyAA="
   },
   {
    "id": "onedrive",
@@ -6116,7 +6225,8 @@
    "pitfall": "把唯一副本放学校账号，毕业收回就没了",
    "siteStatus": "ok",
    "site": "https://onedrive.live.com",
-   "icon": "☁️"
+   "icon": "☁️",
+   "logo": "data:image/webp;base64,UklGRlgBAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSG8AAAABYBXbapwnIRKQEAmRgoRIwEmkIAEJkYCE7i3dfyNiAvCti4gIU1QSH9a1hGQb9kpA9mF/O5R8OFp3sQ6RtEU2xLYN8iHYN2yI7wKAh1MtQc8ZDMPZclo/7YJ6Gp/VYSdVkJ9iAMhOsIQla1Cv+IMAVlA4IMIAAADwBgCdASogACAAPpU4mEgloyKhN/VYALASiWwArlVBfgH4zaYCFAZ8B6/9kUAycUU7n6kgukw9+zRM7j+ZARUAAP7+h9LMvsF82lo/t2yW7XCosBbmUefel/sQ5zllE5Vz33P/RiUcpZz/wcv8rgFzoAhOnR8WmIRetRcj4embimWF5mSJSof48WRbo9aJoCL804m19c7w0PShgaBtqS+f6DHR2z7rdptN5HmAMQEv9sFz/lJaLdgvhRhRp2R6p94AAA=="
   },
   {
    "id": "vp",
@@ -6168,7 +6278,8 @@
    "siteStatus": "ok",
    "site": "https://www.cqvip.com",
    "checkedAt": "2026-12-06",
-   "icon": "📚"
+   "icon": "📚",
+   "logo": "data:image/webp;base64,UklGRioBAABXRUJQVlA4IB4BAAAwBQCdASogACAAPpVCnkmlo6MhKAqosBKJQAB8aNQBOaEE11d42yPfxMhRwqZDQfd2YAD+/xIXT7/yMD52I1KvdwDf3Xv+Cu/Ff4Dv1wMv/Fj//FuVmNJrjvg+Mj/j2J5p2fumAg/EvNKizFjyidfl1KmN3StPodhYpc2Ef7oBR+KZo5lfez7qnfa398XNc1A1m5l5Ie6YJxYF04Jq+f0r3hm2FJgpGZUj9lidz80eNsGz0Z1RHogfq7w1fSkv/Oju79v9T/KG0OTSUqmzDq1ab2XfkrdeTfDoyyxY4tvjJ/5K+eH/7RJB7uj7+Gmw3pKCtcnSl2D/q/x8UG4Jp6v43+w/cN8fR9167UotTWPnYLEO8wKWLVKSdjCUIAAA"
   },
   {
    "id": "kongfz",
@@ -6221,7 +6332,8 @@
    "siteStatus": "ok",
    "site": "https://www.kongfz.com",
    "checkedAt": "2026-12-06",
-   "icon": "📚"
+   "icon": "📚",
+   "logo": "data:image/webp;base64,UklGRkQBAABXRUJQVlA4IDgBAAAwBgCdASogACAAPpU4mkgloyKhMBgMALASiWQAI8ANU9HTegB/GSc0GwnRfvXHGhuWDE9f+W+T/xMgAP72gSbYydhxN5vdk/IhaJDGpsL6HWW6xM9l08W6r7NP6i8nbfnHa5C3+V/ineH+kulyG///M0f95v+FFKwZ2Mn2JWGgOHxc6knB1fIfDlxx0ApadJHd+ipumL/hb/+rEP4wRr/C3r67TcX/M6uuWxXfyxb5pd1f93r/Q8wU3MCO0+MRXqvnNtfI+wD9ljVHnNV7ymSGfqDxlo0VUeoFUYyxzzIK9mrylaTdNuIbHYjKXQcTPT688aGXcvoZN56BV0nWRwkS8O8kjYbQOb7JYNuimaYe9x/orXMzpijibujE6qHpfbSaqlrKkMDswpOKOTA+onUDwFZYCQsAAAA="
   },
   {
    "id": "qr-code",
@@ -6274,7 +6386,8 @@
    "site": "https://cli.im",
    "siteStatus": "ok",
    "checkedAt": "2026-12-06",
-   "icon": "🔳"
+   "icon": "🔳",
+   "logo": "data:image/webp;base64,UklGRmgBAABXRUJQVlA4WAoAAAAQAAAADwAADwAAQUxQSLwAAAABgFzb2rHn+f8YHZgF2BnbZgN2I04XHtu2x3Z++wRPeoiICZgy2Rw204m/8chkc9hM0+hxEeh2hvJbICMZ2vL7sboIF3mnpACTSBBOO/UBsk5XOzsSUI0VeNx9YmyY590H4AZ1bRX1VhJzqvonF+/ulyYHqnKSRCJTirtGF+4fFke7i1Oj5Bx1fR31Ang/eWZ8RMNOS5hs0NOhfbgIF3mltPAfGz0ZtZCZon2ix0dqzJnsLofp3N94avo7D1ZQOCCGAAAAMAIAnQEqEAAQAAIANiWwAnQGLc4FED/TrIAA/CGd6pegnKXXMnvQ+27mjYjf2uDLiEg3wOArsIvyIZ3xFbcVxhmk0xW3oSKMY8vhXAhnt9NYbjbHaNueGeHuoVVoa0QJNZOcry9OxJrXG3sH/oV/7OAHo/rRAKmwB/+jECOnMV35VXA0AAA="
   },
   {
    "id": "cutout",
@@ -6326,7 +6439,8 @@
    "site": "https://www.picwish.cn",
    "siteStatus": "ok",
    "checkedAt": "2026-12-06",
-   "icon": "✂️"
+   "icon": "✂️",
+   "logo": "data:image/webp;base64,UklGRnIDAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSI8BAAABkGttu2k73//P2E5lp8tpY1+Ck862bavdXdLaVmc7rW3vNef/BWvOvc8dRMQEAICi71MzkjR+f7BrcB1AUeIJeqZeGQVIkmA6vUUsBHJ/I7gkxQoGyyPpAy80hCQAgmX0FiOLPFnbSZLDCgZLYMZZ0BSoYhm9JZi9bYZEFVRxWMFgMQbORZWIAHUBxTJ6i2V2topKjqDrkRura2gVrGBi4JPW0P9E614kOR5VFMt/BYt9qYD7T9H5w+/v2W6IOlygzzNm3fJEqhwhORrOYcVvs9jnijwIWhTOjq2qiqVM9HzcHJoTVWxmsAQ7CZGICqoIttIb48YxcEgUhx3MjHGzF42RqoKt9Ey0IkfAJahgBzMmWpE74SQmqFWgZ2IIPNNQBFGRugeYMdd8FkhuqwFBVBQFFpkajg8CFHFF+zc+RF5ePLauN6CCpNYvLC/jqqoA4JCumEdveQtQtYqiZMUKBstZLIoyimIpvf23CGWBOKygWSVAFLMYrBIgDjPIopUPUgVTgmclAA7jf93tUhoAVlA4ILwBAADwCQCdASogACAAPpVCmkolo6IhqAqosBKJbACdMoR1d7Nw5+yRkX7AXYBz63sW/uB6QBgO2VfQE/jP9P3wD9gAwLCu/+1nSlRXHdryEGtKDFQ2iwcYJ3oAAP7nQcmZRzDKxACZQZO4dX8rSXlUL5L0IviNQktct+7cDirTowVAP/X1Ada9xA0h3zbQcP89EQ+PqPfcvy+rb2e+o5Njx/tx24R4l0lIjI9tH64NxuXxyugA9Q15IC44iXJ+zBzhVGUQiNsOQsakSLIDQ8gri6Q/w/SRcf1L/vJvn4vCoPw0Y//3pNeHyxuE96/QxlE+zTd/bXxrUthgToo1z/YScHeTTsVpW5GBvb+EMFUJXbwXKpnpIxI/8rl1e/8emtn+vbOCZ8yugGz1GVrL4O6U4FrPUjSkbf0t1f6q77Cj/2nyrw40oAvToq/nDUM2Xc/k23JtOBT4dJdZ+UVqnJF8+yGCze8o//B6e0iX3iMfy1xwynEa0bycsPos6BkvRCoyDh63wjP1//D1wYLT+/WyV/9YP0lzAbPe977qPk+fHlysXh/06XskZn5aHQO0vd6exdpo3Ko1fP7U6UsAAAA="
   },
   {
    "id": "compress",
@@ -6378,7 +6492,8 @@
    "site": "https://www.picdiet.com",
    "siteStatus": "ok",
    "checkedAt": "2026-12-06",
-   "icon": "🗜️"
+   "icon": "🗜️",
+   "logo": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4WAoAAAAQAAAADwAADwAAQUxQSEoAAAABYNQ2kqTC0DM0lmN/B9RQuBBlz9JCiIgJwE3VfiC3bLqRismuBm0wixwYofSahEda778kgKXmpWJ4KpPRnLqZoTQ6u8jl6FWJC1ZQOCBSAAAA8AIAnQEqEAAQAAIANiWwAnS6AfgB+ADZAL4A6S8JBgAA/u52f/4NcOe+P+f+n/H8rOi3AaZOY7/4/5/6f81j76f8/Vz1zQkSGiVsT8WxHIdAAA=="
   },
   {
    "id": "formula-plot",
@@ -6432,7 +6547,8 @@
    "site": "https://www.geogebra.org",
    "siteStatus": "ok",
    "checkedAt": "2026-12-06",
-   "icon": "📐"
+   "icon": "📐",
+   "logo": "data:image/webp;base64,UklGRpoBAABXRUJQVlA4WAoAAAAQAAAADwAADwAAQUxQSNIAAAABgGvbtrFnx7ZtljbHSGWz/JNKle2kt+0HsG3btlonJ/i+PENETAD+clnn+/Lhv1rzdJNmL8fFolr2TnR/MhvMx2A3vrH6tuPm3HYTI8vNJeq43mGgE2bCDfGm5+UI/56LLgUw8tcS3ZwR1fEx8VUSnd0Q1fIzwWTjOCjyadESrBLDxVzy04lgd70MgkBzMz8Dl3HEZL80wLmIDdUCoDPz+RYOQKrz661XS1Sj4I3eOQCQQfQ2NXh4+UhnDn887mmjojDZxinBheePQHCuJTc3WAFWUDggogAAANACAJ0BKhAAEAACADYlABHgA88TPX4HhB/BRPQ6DowA/vSdRBJbfJt7414qhb1ZuJ/6knr4tFFxjSwaz38BnRbYvOcuGt3bIPrZ1IvBtH7sPjV6/TwvlCtngcU6leqjaZUGhQLrN9t1JFri7W8Wu1CS28ga6L7NwPqde6/Cf8PL/ib/wlbCYDsJDY3Qw3/r9B08Z0wRviGrb7N6ouA5km/wAA=="
   },
   {
    "id": "calculator",
@@ -6485,7 +6601,8 @@
    "site": "https://speedcrunch.org",
    "siteStatus": "ok",
    "checkedAt": "2026-12-06",
-   "icon": "🧮"
+   "icon": "🧮",
+   "logo": null
   },
   {
    "id": "gpa",
@@ -6537,7 +6654,8 @@
    "site": "https://gpacalculator.net",
    "siteStatus": "ok",
    "checkedAt": "2026-12-06",
-   "icon": "📊"
+   "icon": "📊",
+   "logo": "data:image/webp;base64,UklGRiYBAABXRUJQVlA4IBoBAAAQBgCdASogACAAPo0ylkglIqIhN/qoAKARiWwAnQ4iveOSVP+NGp3+pfFatxQKMxl2CRZMKYq4vgAA/ujG1CiH4zLqTmPYrfnJeiJ+xlRHj4a48E39e6h//srH/+lY//0rH3BzgFdj7qzg9/8Wh+7/56AyAK/96eBX64nY1sLFfpK/7qbtVsU2dTRo/wXqHpmn1r/ENY7F8cO84nb4FcceWaagt2N/83vx/vmv/EB+4NjyYU9Z4vPEUjLEs5wujoWT6BrP47kbzWi7Hdfm7MEq1KmPBuu7ngMmqT1AIzoVl99gG+rZr29ZP/xYP/uuFy+EYn03/lCnkYhyzp/DB/JYy+07W16ZJikNqnllSMnEpHqV6SaDZAoAAAA="
   },
   {
    "id": "id-photo",
@@ -6590,7 +6708,8 @@
    "site": "https://www.picwish.cn",
    "siteStatus": "ok",
    "checkedAt": "2026-12-06",
-   "icon": "🪪"
+   "icon": "🪪",
+   "logo": "data:image/webp;base64,UklGRnIDAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSI8BAAABkGttu2k73//P2E5lp8tpY1+Ck862bavdXdLaVmc7rW3vNef/BWvOvc8dRMQEAICi71MzkjR+f7BrcB1AUeIJeqZeGQVIkmA6vUUsBHJ/I7gkxQoGyyPpAy80hCQAgmX0FiOLPFnbSZLDCgZLYMZZ0BSoYhm9JZi9bYZEFVRxWMFgMQbORZWIAHUBxTJ6i2V2topKjqDrkRura2gVrGBi4JPW0P9E614kOR5VFMt/BYt9qYD7T9H5w+/v2W6IOlygzzNm3fJEqhwhORrOYcVvs9jnijwIWhTOjq2qiqVM9HzcHJoTVWxmsAQ7CZGICqoIttIb48YxcEgUhx3MjHGzF42RqoKt9Ey0IkfAJahgBzMmWpE74SQmqFWgZ2IIPNNQBFGRugeYMdd8FkhuqwFBVBQFFpkajg8CFHFF+zc+RF5ePLauN6CCpNYvLC/jqqoA4JCumEdveQtQtYqiZMUKBstZLIoyimIpvf23CGWBOKygWSVAFLMYrBIgDjPIopUPUgVTgmclAA7jf93tUhoAVlA4ILwBAADwCQCdASogACAAPpVCmkolo6IhqAqosBKJbACdMoR1d7Nw5+yRkX7AXYBz63sW/uB6QBgO2VfQE/jP9P3wD9gAwLCu/+1nSlRXHdryEGtKDFQ2iwcYJ3oAAP7nQcmZRzDKxACZQZO4dX8rSXlUL5L0IviNQktct+7cDirTowVAP/X1Ada9xA0h3zbQcP89EQ+PqPfcvy+rb2e+o5Njx/tx24R4l0lIjI9tH64NxuXxyugA9Q15IC44iXJ+zBzhVGUQiNsOQsakSLIDQ8gri6Q/w/SRcf1L/vJvn4vCoPw0Y//3pNeHyxuE96/QxlE+zTd/bXxrUthgToo1z/YScHeTTsVpW5GBvb+EMFUJXbwXKpnpIxI/8rl1e/8emtn+vbOCZ8yugGz1GVrL4O6U4FrPUjSkbf0t1f6q77Cj/2nyrw40oAvToq/nDUM2Xc/k23JtOBT4dJdZ+UVqnJF8+yGCze8o//B6e0iX3iMfy1xwynEa0bycsPos6BkvRCoyDh63wjP1//D1wYLT+/WyV/9YP0lzAbPe977qPk+fHlysXh/06XskZn5aHQO0vd6exdpo3Ko1fP7U6UsAAAA="
   },
   {
    "id": "id-loss",
@@ -6643,7 +6762,8 @@
    "site": "https://ywtb.mps.gov.cn",
    "siteStatus": "ok",
    "checkedAt": "2026-12-06",
-   "icon": "🆔"
+   "icon": "🆔",
+   "logo": "data:image/webp;base64,UklGRjYEAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSE8BAAABkLNtmyHZ+t+qmtndo75OxJ9gG7nDk+6J7UiZbdu2bdtGZvvUV/UGreqImADAaKRW1YmiKKpT0yBvqV636jGL95x6+vbT58+f3r+6dnDT5BF9G9dWABT6rb/zi0H/fZ4FQOMoSbr/VsT5ZCdirXc8k7DR/veeIa0/ASiNTbQMKzyXsD6Y4yUVW1fAdRNbW8ANXdQVFVsdzPN9LSiDlQV8rRNbVtj8gsqYwP+BHB9XxMYXcL8cG0AJJDwOQKMbQ1suhoFCrTd0YYTVKAEaiylBPH80ggIMOjoXRLgOGgA09lICeGdbp6gmv5zPZ7kAGokGQ2lzCZ/W1SpJGazk/xyO39tAI1Xpyu20PovwT28YZFQor6SXNMvPPWCQWQOjheJIekveagWDnEqj+0XSiyVlRgSD/Aaq/y2Ssq09YBDSAKVeq2Y1B7RCWFVCXGtkBgBWUDggwAIAADAMAJ0BKiAAIAA+gTCTSCUioaE36ACgEAlsAJ05QVLeDXF8GU2zvPq6YBz43sU/sz6TlLDfAN9lagsbXmw/6/k1+ZvYE/kv9D/3HA3/rs10dfy7epl5mdp57Dt9RgEOKFkGUPoZldi648AA/vEjeUz4G/0D8Z8f4nlv/pxKuMl9hSdN3GwjNiBd3ONn3ePhgTvHTda/DY2khvkCqf5cn5c3/ExfslhHP/qYtaaATJRpdl6b/+TSvr+AJcA3IZQDrLtYJ+T9TJw1g5a0/9lqOPaoVZnAdewnNtZkfNTCcwfttc3cfT/68Cst/5P/SbfmdYY/LLT/7UR/WK8keimu2xv5IoQ7DK+09CAyn7S52mc7Vca2LfQu8xEK4PrpeS9Y9I+tOGd/NZKkKP5/9rsrNmYR76/H/dsRyMwtvxl/+MT0YPBg2v0P7uPeY7ylfMlkKaxI97p1bPIq1EWH0pc5coN9Bbw1aD19UoABM3r793S+EuGIgN5KHJw9f4XjX/JixkHbsGcNL7GNSj/4tj7ojElaSfRk0/8QMn3JRmA84Idmi4wwfIMI/89KbasABXmxz6aPm26Yv3/0fod0/5O28h2dOV0381l1pKA8dBo51OJNq9Gajj+wd+VO9TWi84v1djs8yGs5B4S6zHDe8Edfr8Locb6qdewwCiIbqysq2gvb0as97kKmO4v+sQo6azbX6aX91XvcteZ4ombVMEzqH5GnT6NOY+BoGPCwPrIqTEax31dN5xZQ5VA5ColjXcWgX+vGhUlnmt8awypppSkv836R1LFYN9NJ/zypeBcShFF4O4qZU27JXcVhagHmhr32oZysTF0yvejX2KlAJ6eXo4P9c+NiLvp1djcwdRSdhGyPUuYv/axoyjo0tRPIZb7BJg+ffdoFAyy3oNiP5l0E++61iZjIgzgnsHLPOdKmoUAA"
   },
   {
    "alias": "KingDraw 化学结构式",
@@ -6698,7 +6818,8 @@
    "siteStatus": "ok",
    "siteNote": "2026-12-07 实测官网 HTTP 200",
    "checkedAt": "2026-12-07",
-   "icon": "⚗️"
+   "icon": "⚗️",
+   "logo": "data:image/webp;base64,UklGRqIBAABXRUJQVlA4IJYBAADQCACdASofAB8APpU+mkiloyKhKA1QsBKJbACdMoR5n7NchIbdkPEp0/3P2Z+z76S9gD9L/8JwJP7MnjJ/O8X4Z/YgeAzUGg5MduaEfrEAAP71bREnemOr0q24m3f8pBtjtjzVC2fSn49n0yKMOmtV2en8syFRrdpqNnkNStllVzZo/iD0Izdq2X5cRcYf8RcR4eiyHv/300NxolYP9hj76HH8jzMSzl+mNvwbZeXN/+m1gOYq/jbRBNsU2vpNHvx1ogrWwszaYDEJkP7reWXzQd8PAw8bidHm7V4FVJ/kLWedwukyK3+FLTSvPfa7Ybmx8F9JbZWNXsB3PLJERMxKg72XZHbLa9/yYyd7Hmj0d/JyZqWi1f922PvancrS9vCFOOKG2wq9J/jj2ek27P7okydW/+VX/9JnVYdjalPKRFOgR78L8gW75iPrCfqm4wRMbCJ5o3e2l+4uf4hAd66BLb+tBoPOwNA+lqIen8/cATiARx1/XtBG9RB1B+f29JG8fu3Rxw2Z8yFXG9q4QcnhPakXAAAA"
   },
   {
    "alias": "HandBrake 视频转码",
@@ -6750,7 +6871,8 @@
    "name": "HandBrake",
    "siteStatus": "ok",
    "site": "https://handbrake.fr",
-   "icon": "🎬"
+   "icon": "🎬",
+   "logo": "data:image/webp;base64,UklGRjgFAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSLACAAABoG3bliHbGhGZx7Zt27Zt27Zt2/a5tm3btu1biJgPpV+IiAkAG1oyNNQoSADWWsAAJoMwT8fJkD0HgDGU6FccC4ENAmvAkK1b1wf6M20GWUuFwEWdgpCkJsCSZdGi2z+c/vxDIzfNLGHhgA4AdNk2a8kgCAxMefxF6d/vf/lxd5tcAcHJW/YcLsdqSX+uy4G14cjvFZOk/9eUhtJHv5U0gdzT35D0fAmy1572o2LOOT0wrhyMk5yuFgMa7tl5971VofXWV+Xk9Msz87NAxZ33/a8VYOnYDAMBeba8FJFz+nlDKcBQ7Rfd3GNAn/57+gLGQKt35Z3+3NKqeoAl67Drbx7ffnj3qbfv39IQQ9Bm2w+KSw+OqwMGu/KJS++98ehzz7z272fPPNIddkhy3um5Rhhgwjdf/ank7ofIL3W6SFEvOWknWEq/Jcl7ee+dJD3wiv6X915xaTyWflLc+ZTOxyQnn6iI9oCdLDklSN7LS84nV1Q3GoJ+kvOp5b3zqSJ6qxhhyQ/0v5REise90nq1MCEzpP+c5OVdRPJeqaJ6szghbJMUjXsXl/Szl/dK9V1VslgY84qSvz9mjRSXT/VKEUICKDhg5xd/fHPnwDJ0Syumw2DBWqDvvTtLA119KnmnFVgDEGbBrJ8O2cj/jGJe3nspok9qEZLUWBbMJUuQldFS1HnJR6QpBCQ1WSyrNuUqWKxo/grHJR+PxZz0UMUgmQnCPNX3HunUrGmjZs07X/xRSW/vVrUAiQZTe9L+M6ePbV0wqNfgwd2nHb77yccvLG1fs1zOBANdjpw7eeT46Su3Hh7SqXWtojkKFiuaK8yVM7QJATlOfv3cmSPHT9zw1E3tK5XNn82QvoHeT/3y7RvPPvHQyS55c+cIrbFBYI0xyTBQeuCCJbNGtC4MlowBVlA4IGICAACQCgCdASogACAAAgA2JbACdLzl67dH2ggzWcA+2bsAbw1z5HsWeVVgAmzvEFxJ2AygjD1qmmb+MT6W9gT9Zt2AMtNymQEJQtkflmNBNmS0jTKq4soL0hkhFk8EIAAA/W9GhBpGf8OKdo9sGyM1DjHKjq964TAxueCW+jHMZ6ITTxPqiJjhZGmTdZIXet4WDgPH/vmUX6tPaC0W1TJ1zp/x/Gi8+IvJiT7BUNCSuaAJEGr20gZKH62fx1C7B0Vk23Pu4+uh+Jdb/CyfZpa+z22wFac3v1bc23/8uRpuPx/z9jI86HP3o790heA/1zy5dyXXXu/8AkNRIjfdET8HVWfOlo0k79ze7Vf4aj0HwJJHbVNnmUBgQdw2YTZuqPKfcgL+L/sXn/raLt+Z4YINzetzdY93VnYUZNODEzARpAr4hmqFy3boj7L0YeqoM8SNhEBUuwjzB9SQuzvk+YDqWjCWgvZpd1u5VxdJTROsx8dpPLacYytwGry3UnagZBz0u3dOBf8R241fXRkDZ+8cEZQRi76LXNmtPLMA3/vei+m69cAuwE5bZ7YLc7imB9lL+G2fGjGwPCsBSH8cXLEdlwirwLtgFcj9Bleo/1MCJL9qu0nH2Dbnbmprx/+5p8vAKQttJh74nH7zvzr4weXLGGabV95nLKab6ueHU94c4475U13u8CK0a3qx7+79CDZsa78qMLpaFTcYUVZ6sYlOHsSCCJEGGfUA4J8Q3wdJzxNqedOfpc03HOz6nibMHEbLuifl8lJrD8MERg74IqJbZHnlYoHdSfBnKQAgLmXI0XMugAAA"
   },
   {
    "alias": "VirtualBox 虚拟机",
@@ -6802,7 +6924,8 @@
    "name": "VirtualBox",
    "siteStatus": "ok",
    "site": "https://www.virtualbox.org",
-   "icon": "💻"
+   "icon": "💻",
+   "logo": "data:image/webp;base64,UklGRsYDAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSCQCAAABoLRtm2HbndBTVd3Htm3bjG3bGdvJWldGtkZOhrZt27Z12Kp6B429ExETEDeNqLVxreN/N+asdu357cOqLIvb57fLZ66Bt9VwQ28M4LhN9Td1PSVPsurU74ADQ5cvsjTNsizLvdrzUoWgcq6LicCxJoSgyuB/du9I2RE7bH/A5qDXDBDRVqpLtt1lxx3elBeXKtUuwAsK6WQMxryo4CcDPKxC7KlM19setqVEJxJZJqRBT9Og/9/Sx7FhVSh0OzbmWKW6c5udd9xxhzflZXhQPsyDHt9JP/bCcbtyNY04TYlOpQt3ZFvyVdDj2yzN8qzeMS94PUjM8ZJugL3VQUP8sfTfEMzQ81utg2FF67x2qymOa5VpbyI6O2IfpbocZ+I4dhgbdxDLkA3S+w5DZxsely/mYMHABU8+/FhziDhNiU4iKvXboI6CY0kodA8WHLuHPG/gi6IAQ5fPpb/7Y4i4Qpm2/FebSwIcNyjT3kSG6COFDVN69+1T+ZSKUsT+SnU5zjLPez1O/aNVlhEbpfedic2pSnSmiY2tfKwKw+PyxSzgYXk/F0f1oypCKeK0kOjM7j3G/CN9FGFsr+7lJ1Wo5FgqH7b88MMfynUdXTjj929++OGHH7YGv6UEXT5SKklFrn1wvKTKkOr+Csu6DarePAhmqv6TyRVY5t/40quvvPLSG9fg2OXNl1555ZVXXn3uwmHUWsAYYyyAtaYSsDVYR2dGBlZQOCB8AQAAkAgAnQEqIAAgAD6VPJxJpaMioTAYCACwEolsAJ0yhHA3lf4m/iTzhm1vYDJ4i8zqAN42K8D2lfSWoALY18i1+GBueUn8D+5I1XjprgAA/vRPAnIhTPekJARDhr838g5U6+mz4Lzp7RMsGD//3eTmAevoSZGCaCNTOj0Wx34ddRvsGKlh/+Hi7fVqXa4Ylg3ujr//WBeRy5/krV25nLw2qBYwsr4b8ST3fSwMjGm+leVS+r8OmdbIcqCCWI5ILgoXmbeeak7h1X5b/cLHhALAk0fxJ4t19zvq8lC3s2OneFt+vMNhhZ/PI5lGGbySsLPBf/W5cau2Pee0tJCG/2U6CqQTJGTHFYkIRpeVMLBiIw97fi8zJ3LIvzuX+qQY0tf+Y9jU3ezrTpDxEZ0lBLpKf8ZYvhePPbxdTWLi0h9hSTc+YQq11qBhnztDeXtz+LynJbAbFIagzibsBjZN6kT6C3d5IQzSI/sl6N2rDfbboPADz/fTGYlzIPqH0AA="
   },
   {
    "id": "boardmix",
@@ -6861,7 +6984,8 @@
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
    "site": "https://boardmix.cn",
-   "icon": "👥"
+   "icon": "👥",
+   "logo": "data:image/webp;base64,UklGRlQCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSBgBAAABgGNt2zHnPbGtzljCnFTpbFVTx0662UEqm9OmMyq7s237n5TfE7zfjx1ExAQQkYfy0hRARrrZACXVCHcFABIMElBcjQFQbti0YceG7XiXju7f3e2PVoXoNJ8Pea+3Lgu5KmCL12MxWw2QbZAA4oyBwKebtiyZwP8WTQv5WMuNjMxdBsQ/+GlZLugkth58mZa9AJKOcxNajkgey53LbMyBCrphPp05V0XbPmNz4+yemHc178yzHUfbDJJlyWC3SWrlbhw4hxvOKktlBNZD/4WuQzCpMrsHCAACGKyrGwQEAIEHOxmZwQqwAqyZ1E4xGqdIteuZtjNXdeSzp2XPh7TaWdVZ7UhH09A39z1kIp0DsiwNDZasAFINVlA4IBYBAADQBwCdASogACAAPpVAnUmlo6MhKAqosBKJbACdMzQ5joM5A5A/xGIA5AD3Lbwf6AH6q9ZsEFDjysTBlWMBZudS7C0nXqOAAAD4pgOheQGdeC0ZJ5210a8RbvLOq6HYUJGiaB/9DwS43+da9fjzk+so1fSWJ/86DJ4/yMeJfgRRL7//ptY92/MOBBi+qf4uG6ZJkPKOoZB8nBqT8RO/9cybdtAhvhaNQJI995N8/v/j/n2yfXMP79vvywQ/OMGfbkKw0sfyCekroToa2zSkxoC8AYqJRbVBXVBdY8spieyLhi6rLW9UZwQO14koupu433YHnKY4cDa5CWkEu3vlKPfqP2Qvj/q4kQfsyMAwFFlPgL+ze+gAAA=="
   },
   {
    "id": "processon",
@@ -6918,7 +7042,8 @@
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
    "site": "https://www.processon.com",
-   "icon": "🔀"
+   "icon": "🔀",
+   "logo": "data:image/webp;base64,UklGRtoBAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSEcAAAABYBvJVps/89tiqIUSbV+QeSMvvVRRRBAIUIQJGcEkdVgfE7QkJpUWkKRItNW/01cT/hxSH+eCMuP6fYN7hXuJe43/AvwrDABWUDggbAEAAJAJAJ0BKiAAIAA+lTyZSCWjoqEwGAwAsBKJbACdMoR5n4B+GfLCwl2g6wFU5dYB6AH6AekP7Kv7O+iqTOJJ+9pOaN5mPELCbKpVUF7GxeaNqTF3JgAA/st44mo4/dzGwB72RUZvAJAv/WucKsbHFjuva9FaW5NK+3bv1du50tAUCBQJUDpYR+zGvX/9WhLDL7FG5RtTdDirm78Rkn/6MKbGTbrGBSzQHL+JZHdZdTG6P3zQ4I/80Vi5tspbEX+tfPZkzC2b24/c5DgL/lmeQ2aw2VU1Es7Ud0fJv5mrf+VKp+aaPEJZeuf1b43yRMP4TfWLOs3UYsibLkU9VWXSsrhTLSrjIiD24ktcNC+RNRrntW/AT2iQ1H2H6VpLmveKZLkdl+uwrxZdyxrBIANUbd5fAnE/ZyoPL9f1Jmzttj4Wqrvmb03d2e4Yz7fWVQZusC6ArBAhvu7pwi/5dQpFIGCPYKKU348IAsiAAAA="
   },
   {
    "id": "gitee",
@@ -6972,7 +7097,8 @@
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
    "site": "https://gitee.com",
-   "icon": "🐒"
+   "icon": "🐒",
+   "logo": "data:image/webp;base64,UklGRt4CAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSNgAAAABgFxbe6Pmk0RuINouINcE1UwJs4JaYD8lOO5gGsj/5yjro4KIUOC2jZLumPER+CUXgMV2V5RNUxa77QIIDjF54DE/MaJT/gj4CAGTrCKt6420vjOyyiYIkfjNgWyNEVlLHm7+RAOenv/E/ok8PyH8iq8+2DJBLT9W8HB+dvxxaXaceReQ/bhUyxDcbdVbKtZXtw45OyarY475mZaO8Tzf/DjFNnu2Ci33BXuFnkVJUWWj0ujoCb2K3pF+Lvq56vdCvlcXuJf6vZbfhfyu5Hcpv+vL/AvyvwJWUDgg4AEAALALAJ0BKiAAIAA+lTyYSCWjIiEwCACwEolsAJ0yg8sRw3gQYDlbvUB5gP1j/TP2dP1A6mbrQPQA/YD0w/1g+ET9iP239qIwAUyz/eeX5CFB2afoXQiqGeCbrifAa3mKkaL0z6gCQAD+7oOJtnyWyXfXus98Ikvmdn1JgMuCyd0Pi/X316Ithd0sXB/WDXL2hieRPT4SZ70joY6GtpvUnUUzODK8MEqptV//0PJ5o3W0jX0X/4IqyeuUH/+h4VF+nbab3kDrxJBlIP5QCR7Ez/AYMo6dtuQLrb/doj/N4QCn16BGl1yMVXreZ39mTg/mD2o6mUhsKveB9/NBRTk0V7fuG0v+Nndo+ASKEbE0wwzoQqiCt5Q4Owt/8H/v8SnIM0WlataTOf2kpL9sNfdzZ4RZnKzG7R+djf4Q9s0KKnLVbpLPZtc9ZtbkqxMhxLIBX3vwn9F3O/CaenHvd/3uJ74+IikniSk2ZfT+E3Vj2vwmNPKVekIPuCE/DF0ngxnevXgus53rvd2xZM/+MSqtWYXIx+LdZY/9Z6i3ksRk40jBKgyR0uuEbXZHhGTUUYot4R7okfm2mL9VgnSCr6HOCpadiBu7hlr1/hy5OdxQ//Elgz7Jao+nQ246e7fkuAAAAA=="
   },
   {
    "id": "qunjielong",
@@ -7026,7 +7152,8 @@
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
    "site": "https://www.jielong.com",
-   "icon": "🙋"
+   "icon": "🙋",
+   "logo": "data:image/webp;base64,UklGRnoCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSF8AAAABcBvJbt08MtKovF99QhWSbBcl5HrES4HUUURMQAPW81GqnzvQ+mwqPKYOE0fWoAyrGEqPV8svqELGz1Xs+vv1Kv8FKxjfRW/kBbXCxJE1KEOfDhXa3Buwn57znCvQAABWUDgg9AEAAPAJAJ0BKiAAIAA+lUKbSaWjoiEoCqiwEolsALsvd/nNuGcA2wF2V+gB+s3WRftlNH9l78A8A7Hr85/zv/0fcH/L5PS/Z6V/cO8o6eV4I9kEqBTc1yWWCgAA/vu6Pc3NPms8Lzd/C/EZPBnB/XzcxwCBwdTOOYv9xqOpi1aUUDCKhwwhHWaYxXlcoyeZU4do351GHztCL3yojZbjgL/7a/u/USOsjVMuXvW/s9M9//5rt/mu39X+g//EfnX0QcH7xvl/jpWz6E//yU+h41BmU4c6L9SqD4la3wdH5Zn9KXXvNYZbQ2r/Nt4jiE7znwzTVkc2tCeDCefl5+Rsv0owIQ5n6sfyw/aH1Xf+qntIT33f/7qNiDQS/8tT8z65maGRKDNuRYfJmIxjRImAqf5j/rs33jiHEgNsfgfvE2dVkZxqKHXJTrVS/ir8fTMFfnU2LxlTf4vtsfEHRlMXf7KFZw7KVL4TXEhTaiyqyGrxKOxumfet7pCwxPh6EdnVGbimDxO2mu2qxxkWszAp9NM/wQW9hwuk/ulf5sl+ID9wzbJjdzYnYCgmJIcXlJwvWTab6Aqq9tuRtZ2zEKwwuJLOKAfOg1oi5XSDd6TG/nTq+M+fwsSHFO48acY9rmsS30Ld/r/z/Tyx+OSXgAWmMa2eg4kf4AAA"
   },
   {
    "id": "flowus",
@@ -7085,7 +7212,8 @@
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
    "site": "https://flowus.cn",
-   "icon": "🌊"
+   "icon": "🌊",
+   "logo": null
   },
   {
    "id": "teambition",
@@ -7144,7 +7272,8 @@
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
    "site": "https://www.teambition.com",
-   "icon": "📌"
+   "icon": "📌",
+   "logo": "data:image/webp;base64,UklGRmACAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSNoAAAABgFZte7PmSfIPBICC3V1FoAYcdFfPigs2Br75Pp1pniqICAVu2yjNjhkfgR+4APTnT/FYVcf4NO8DwSGFB85u90ywvzkDfEIBnWVBWtMaaW1jZLHsICTc+IWsjQmsJl/GCL/c9epX7I/I6vqHeQw2bJhBw80AHs53I2tmUTN2vQtYfLtcWyC4SdFarqwtJg43bJhNwxv0DrR8GQ+92bdTbPbMWlHN58hWUct4pMixUlXp0hN6Fb0j/Vz0c9XvhXyv/uFe6vdafhfyu5LfpfyulX/hNvEvyP8KAFZQOCBgAQAAkAgAnQEqIAAgAD6VRp1LJaOioagIALASiWwAnTKEdXeZ/KB0VThYAGegfsBrAHoAdJ7+1X7MkfaatG3AZr/fevTk2S1sm3D//X9sA8AA6dFIeLE45dPBT0V5g0U7CZ6Gh+usAvLp7f2wP2jttZY8nZ3itIdO6Rzpqzb2GE9NJqMi3/6Hk0QE3iv1xdp7xPbIhfoGh/p38P/+tOxmeyVvOh2B+VKeLATA+kf9bDbm2PXmARw2Ddr/0h6oR8INDgLLIjBt61NL0ekL7OxXCqdt1Y9BtKM/voAu8fcfv2P+eMWz+JRPkQzgcoF+x8ef+K3cvMxMX34/fcorrwNEQclvTr3w+Nfp7fyf/23RzK1GNz0dW6/Fflux89DigDlv8aVW/l9KKWDzDcYPj5NrNBgeVGHT+RuoZqhJ4cDGBJ7aWxonAvzwkw284FlumoFLNw4dcYNpgH07Uv8nf+KGavAAAA=="
   },
   {
    "id": "forest",
@@ -7200,7 +7329,8 @@
    "pitfall": "锁机期间接不到电话，等通知时别开",
    "siteStatus": "ok",
    "site": "https://www.forestapp.cc",
-   "icon": "🌲"
+   "icon": "🌲",
+   "logo": "data:image/webp;base64,UklGRlABAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSHUAAAABcBvbdtS8mV+E1BKiKkR/a04EPawfsdr+L3UUEQrSNmD2HHQiIPBFNR0GT1XhIRCE/jC7D3czPTTZlPTQDG441D56DC4+ZRLbtDPaUzsfpOfj7+OFbsdy0ZUsV6UbD2U6OgSO6wBBzvxCDoHAx9qE31xHDwEAVlA4ILQAAABQBQCdASogACAAPoE0lEglIyIhN+gAoBAJZgCdOUE8YBH8Szlxbzlv7le1w9BOLH4lLzgA/vqlwGl9EJDjD1OsrJAFI/xaHvZ+tDrmHBrAYj9zaGEoNfNtKgGWUXgoVMVovCJq1mcfdlKVz0y2hl+2Dh5DyWicFdZWZP3Fw3ZHpZHUuBZWoedaDrffu2MbZ9ee2DhbXP2AlZEfx9xQbgqePGagL178do+PoV8Qnxs6hh1FQAA="
   },
   {
    "id": "chaoxi",
@@ -7255,7 +7385,8 @@
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
    "site": "https://tide.fm",
-   "icon": "🌊"
+   "icon": "🌊",
+   "logo": "data:image/webp;base64,UklGRt4AAABXRUJQVlA4INIAAABwBgCdASogACAAPpVEmkolo6IhqAqosBKJbACxJUDgLnAV3/krQTQhMUBf3/EEK9WtJng9yoRaati/x/AA/v7sNoIcXXnU1s1OAKx9PCWnnYGBdlmFKryDtMgmrLtAyFQsjESXeKD0dWUFsJ4UOJrNqxbGdh92XliG2AIjm1zTmvTy7bQoSa7ErXnsLlLOlHukU4zL+ioDrQ2zlyh6N0oH8x9ktUCJ7GFAsZVlNDX9mjuaDcGknQVVaP5gD+yrugmcnpb6kBGDv+y/R8OOfT3JgAA="
   },
   {
    "id": "baidupan",
@@ -7314,7 +7445,8 @@
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
    "site": "https://pan.baidu.com",
-   "icon": "☁️"
+   "icon": "☁️",
+   "logo": "data:image/webp;base64,UklGRkYCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSGYAAAABYGPbtovbf4xKZzSZoaktg1DRq3LocrpyGREK2rZh3G0IDggAiuVHWbGbLPJ1BXO0tD+cVAOg9lRUSB2nk4yejBewwoQVF6yiYlX8+P/uv1cxKwlZgc0yBH2X9F2f8Beov+IqAABWUDggugEAAHAKAJ0BKiAAIAA+lTyaSaWjIiEwGAgAsBKJbACxFLNOHEshAbYDzAfrN+x3CAf2PqAPIA6zj9wf2q9lIpifjd0NulLYkNgAI67l073FkRXzmWQKlIhMZe9V68AAAP7+rSr4RKml1v8lAth+YUU84dzrf9qe6H6C+fxXOy1bfkrI/YEhRnBRaz9bpa2YeyDxxu1BzZ1/x/opJjvxDSj3aoUsnTfPnU190Nj7isZn1+e0rEWIETlhN5zKMlHjLVKGOgQadfNyI+3tMlTD7t+KZzETnfDmY/dHMEwhzE6KVzyyQ2bUeL+TZJRvrXBDHWEh7+TAV6/HWJHTmaBeCHnqe723KF8QBd/xQS2WDve93qZdyx7mPuXGa17ZvPf5QMyfi3/WZAq+ntmOcLUXaDil5AoFiu+sAPXNsXyn/LiPYvXpMoc2XUnXl9Gpqdgxcbsr+P+d/8QQc14iEo4Q/1xYMPf7MfaXkBzcymh83sfobxFvztudfI+63CRND5FtzwYxPow/WSWzEEIR0wG+/Tyk14vaEtxaYvgUtNGILltwEPM3Otx3ujU8ZlI5Bo7md9nk/wBuxS44CpYoAAA="
   },
   {
    "id": "syncthing",
@@ -7371,7 +7503,8 @@
    "pitfall": "两边同时改同一文件，会多出一份冲突副本",
    "siteStatus": "ok",
    "site": "https://syncthing.net",
-   "icon": "🔄"
+   "icon": "🔄",
+   "logo": "data:image/webp;base64,UklGRswDAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSFMBAAABkKPtv2k7v/9/nfYydirb5kA8ALe3jK3OScs55Eln27a51/r9ru9aM4iICQDMzLwGDF166Po38vut4yuHA8HQpZk5MH7nQ6rrJ/unAgGAwcwQUNfySVJiByZJ3zY2IxjMzBAw5rwUqW4yShcnoQbAzDH+niqqh6z0ZAYcZgGj7ykqY9TzKXC4111QVNaoq73MA1pUKXOl7XCM+0rmYvozE9ilpOxRhzH4EQskvR6xLKkktfqwUomkU9fFEtSDbyr8i6VY7nupP7fEEtTj40olks6tokpSG4Y/Y8pHvRuLgyqQdNIw+SeZi+n/fDg2qcpV6SDcrPmSYp6ouwPM4Zj0XDFH1Ps5cMAcM5+qYk9Y6e0SOAxADVMuS5HdYZRuz0VAJwjove2XxMQOTJT+HxiIgK4DMPvQS3Xz7clFgKNLA9yBUatPPfhF/n58dv04wB1mgAEAVlA4IFICAADQCwCdASogACAAPoEyk0glIyGhN+gAoBAJbACdMoR1d7N+Kt0Ha5DAbYDcAebN1AHPuew7Zgmy6uCtjlgfR3WBjDGfB6i9gjyAOgAapf+/K+ZiUVEWtlsAy520R/iUzeocs7Q4uUGgAP7+iXhX8dbeN1YAJChfe+J8n2g596VIrQ04rj7g/L4m+lrwFxtudxkrWafP+gbUN+A7XdhpILUBqLK3s/+Kl+ZinWTWkIs9Wqj3Ld8so0LI3d4+Bn4d1v8URRU3+7XpByelxu5X513/9kokIoH27b4pghEqc5U4/+Il//P/sX4xGhoruNO6Nz7yw+hXoOj9z4/p/wle7/P9SQJ7O0VnJjBlEXNQb4zf2/bLhGr/RDm5lmR9d7pY70unPKIbtCSZL71FdR3LZBVXQV44/iOFqV+VFi2RBzuXqwEeRyW5LGMi5MDAyoVHNBTC01BlhH4oR3e/4JRJMwCMZtlr+0v2s+Zogn+fUOkJCmAgEFOmSifmrJLQEchQNM949eJ1YR9axYG2cM9Y7wcnz8CglxcpcbHB9DIKkHC2nyiFjMiSw1EJerSy8eGBGZ6n1bb+QOfukX1VWvS6+RWRehru2xWX4sxlctWfH5Nv39Zf4rBGji5v6N5gI4dvKUoOaj0E4MlCOPODrlYTSh0hG7fS6eJcSFgOXa4M7nKRusXaPpntxstQcpQTVmMkO+JSnmTpV5N+vYWyalh93IG+OL9QTuTbyM/eZEEWZEYlFKfycH+KyV5/alvmcsjQXp44QjBXRSncUv1cNFN6zMzgQAA="
   },
   {
    "id": "baimiao",
@@ -7428,7 +7561,8 @@
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
    "site": "https://baimiao.uzero.cn",
-   "icon": "🏷️"
+   "icon": "🏷️",
+   "logo": "data:image/webp;base64,UklGRhQBAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSBQAAAABINK28S96Ox4+iYgJwBgX+08YA1ZQOCDaAAAAUAYAnQEqIAAgAD6VQJlIJaQioTAYDACwEolkAJ0yhHmfswCIsCO3AtQXcXQ3Z9eJ5MBLG0OG6jKMeAAA/hQZIGiRppJHNDmz2gW3+dYw3yaMC9gQdQOD27QITRZG8/WRGHej1qfXKVROlb76MQO1ytAr43VfoW6LOYnfqlREa0GgG7+76Gf7+MQoKBBqmf16ZqqFNrbvpaA7H/yPIhgleA0Zk2tem9rqyUU+8cIyC/IyDo9NCZPaiJUeSH+sINsEhkHVmA64oisUaSwbJSoZpBTgpuYHlWP3AAA="
   },
   {
    "id": "sharex",
@@ -7482,7 +7616,8 @@
    "pitfall": "自动上传默认开着，截图可能被传到公共图床",
    "siteStatus": "ok",
    "site": "https://getsharex.com",
-   "icon": "📷"
+   "icon": "📷",
+   "logo": "data:image/webp;base64,UklGRtgDAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSNEBAAABkFvbtmo3+7z7QbYFJWAPUgtmtiNHUmq2a9BQaEXMEGFmZmZM2U0I7jlnB+/e/38JETEBSAYBgHoFyX0AEAR5CUDPxbm7r56vjR25MP/g9e2J0+0QyRTA4NIOm/05DEhCUIxskx6jalR6VI3q5Pw+CACR9i1S2bRFbtVEIIJFRmcrI0cRUGCIe86WWtwZkID2325ssXIVgtN0NugazXKkdgPjHhswI0nPOS+iuMuckfyycPMTLRM5g9prasrItYOdQP9/s5TyHsKjjPPvCQDVGo7Rc6+qmEmZv+9GEQQosE7NPK/iPL3kvIoaygEH1bwUuQkcZVK5gGqikK4f1JJyDLhFTf3okqKEKhZS9IPAJmPJTQ8iJGq4Si+5n0b1ObVE5ToKQEKB7vduJeUsqq8ydB5DrQrgxF86U48C7uXM/nQDnQfXSGPmdQ0zjCkaP91c+ELSmI68W+AiPUMnSTPmo48D3coGzaI6G3SehmCVmmvW/Hc7ggzsRGuN73EIBQJGGVvikYsQgUhti9GaU3KrXQSAYN886RpVI6lRNUYnt0cKCMoCDP9ksztLg0CBtAjaT0/cfv1g/vTBsbXnr+7OXewBgiAvAQD2IVmpA4AEJAEAVlA4IOABAABQCwCdASogACAAPo04mEglIyKhMAwAoBGJbACdOUFS3cF8v/B3k3OATDjrs+wbLX1IP0z5gD3AbwB6AHSE/tH+4HtZYAJtXyATMwbJmzMNw1ToCHp5CGdpMJKKaYTbA4/cJHgA/qYJYivaSeAlPH9KGi7HpULVr9GiADhi8BGGrW7j354p6+WILKh87WBVaX5p3+ZuwRvVLcGYc37eF2uf+MhNUi1cQ4PKwSyqdfyZcdUv8cjxyB6QDdOTeoHg7dUzy/XG6TvnT/+aqSsfp/HU34a4NE2cWmPmVIC7uw1xI4LEb3eNZdgUAjj86I9AGSKuScFSw0leetUeYg/WRu2V6MypHh8g889o/k4i//N91s/sXYq1KyzHd4eXIe8XDOB325sGe/Zf9p9MGWrO2vA7jUxZFbfyVXJelJESYQhSEunj2pG8FdQXLpBjOYbz1a2t2jzT/1PhAbJlu98b4NBi7DUoh4EpYMBv69yP6ab938NiX3EByX4CxP7G+bQ+vnznt6YFKYTxNXpu1joIO61XDL/V2CXiUzdu0yr9i+4CoI24mx10Bn8MYx3UyKemqR5jwvtFbLAJlYU1OWLkEQyuY99mn8TOxZcB9NGjaP/+O/5lBIvUUxzTiJKJWusAAAA="
   },
   {
    "id": "wiztree",
@@ -7535,7 +7670,8 @@
    "pitfall": "把不认识的大文件全删了，卸载残留和系统还原点也在里面",
    "siteStatus": "ok",
    "site": "https://wiztree.com",
-   "icon": "🌳"
+   "icon": "🌳",
+   "logo": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAABQBACdASoQABAAAgA2JbACdLoBLfxGFP8B6QWYJUA6JP6zeyAdaBcyp7YAAOJ85fJVoeLe4auZxy8UayqOS+6zsC3Hm8BsSf1w/PJGP6fnjN/32fyQGodzMPpxYMZylvBAqBzcaFv2Sl1s81KPFEyXnECH2UDwpbDYAdBpwITM+LXvfggf64bybPs/n9Q/GML0YoKTCyrB05mYwUB2rVnhvuTjEOa24B7ZpNi34/bXhzvUnPf7cJLKGyYNCxyb636NKUPif2/jH7NTi3m/J4PSWQAAAA=="
   },
   {
    "id": "gaoding",
@@ -7592,7 +7728,8 @@
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
    "site": "https://www.gaoding.com",
-   "icon": "🎨"
+   "icon": "🎨",
+   "logo": "data:image/webp;base64,UklGRg4CAABXRUJQVlA4IAICAACQCgCdASogACAAPpU4m0gloyKhMBgMALASiWwAnTKEfjbAOTNcN42GA2yN2V8+j7IP7e+jA8gP4B3u3GDFvs9btV7g36rkyFKHZFwD1yk//bZJRNGepcUM6sWMoAAA/vuZaMIJhVhjgTyoV6tqguyiOAOFRj8nvtVKPb56F4AzCNO2LSMmUuPibblqO5cNgtqwS6VPQby5l0dcLSQXlgOx4CEHeTFOer//Zh6CHPeybfr8WjSfqhN04km3G5rvXWR1oe7//+UYQ0TUxSv7JUhW0PJZhux1nVjG+VJkjBE+i2jH/u0zjxzV+5IZtBcoc6oSk/K7VRk4zSXY6OX/mbcGt9YH7Bqye2xh2ya0qdn+MJso8tmnAZfFWygqjiRxRGVypKVMQ6+rWRkT3q5B/oJ3ezPpr6pQSMCcjbuCw3/GjGb3fH+CbuQqr1dR7lr/za0ZaDfVLSB7wJuS/+sWj3OzSBqm2wbsFO7Y1wtp1jwHvu3L4wr+N8zvFGquOjyHfwEfJqPEfMMysCBqTswy6o/hmG01o87tt//1Ma/+Ulf8PXobMnOJH/+gNn9de32AG6DsCmqI0THZvQ/k+zTIW8/cWL9OcoDThh6V/emGoRFsPwjJu+UxVcJdY65X14TEMvZ/+vfekK83Uf88P30SYRzxoZQBlj/8G2dM5Dfvs+AzEAAA"
   },
   {
    "id": "edrawmax",
@@ -7650,7 +7787,8 @@
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
    "site": "https://www.edrawsoft.cn",
-   "icon": "📐"
+   "icon": "📐",
+   "logo": "data:image/webp;base64,UklGRrQBAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSGcBAAABkKpte6JH75eMKjMzSlLcqlZzexC1dATM7HiZQfHalQyOmRkn/3wLSSZzBhHBwG0jRZM5WKbOPgIACViRnkA4CYkm8QBA0mpE6UcfPHxkcP/a6ZEaQJBtHdjgMGLnOwFheeHqr++/bfg+M++mQ1pewxyCiqkY36m2ONHQmTNnDc7d+MWs2OcnFRBwwqscfaT5zURLZ9IKgLRNzdchnV4kPGCcVaBUPQm4ITwcY6X4oFkswhIQlPsuiAWfcqEVi5CE1hnm2Vc8qBUTirsG+gf+0z/QoG8UNQaBzwvw/s+h/T3bmIYACOmv+Def/v8SOMe/lIEfcCnEP5P3/tkVUHTTEu9cEhmWBAhFlir9ZpUmo4p7RwvsKx6AjHguOSDHc5X6uR6AiK4LV11tabpaddSVVzX2OEyXJOy6vhmua4kR57iIFFc76ZBR4vJchz0uKf3Io2cm96+dGtbj2k5iaopBXPi9EPleAQBWUDggJgAAANACAJ0BKiAAIAA+lUaeSyWjoqGoCACwEolpAAA9o6AA/vh5AAAA"
   },
   {
    "id": "datawrapper",
@@ -7703,7 +7841,8 @@
    "pitfall": "中文标签挤在一起，导出前逐张看清楚",
    "siteStatus": "ok",
    "site": "https://www.datawrapper.de",
-   "icon": "📊"
+   "icon": "📊",
+   "logo": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAADQBACdASogACAAPpVEmkolo6IhqAqosBKJaQAD4/Zl/CC2+WrJiG7OcVcEaic3gAD+/uw5/tZP3Duj/9QP//COP/ZcNfoU/4m6vb+o0N4GbjNTb/yCN+v47lP8iNL19qlCo67o9RVNUJKt+QyWUJsO2Tv/uzG+FYFue/m8XQ7FfsiuxH+99BHkVEzT/vWa/8dLkP4Nf31L94Su0TLsth1g7DIy3jZvA4qq8J3u1EnOC8+7CXf4DW3AAAA="
   },
   {
    "id": "evcapture",
@@ -7759,7 +7898,8 @@
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
    "site": "https://www.ieway.cn/evcapture.html",
-   "icon": "🎥"
+   "icon": "🎥",
+   "logo": null
   },
   {
    "id": "chaoxingkcb",
@@ -7814,7 +7954,8 @@
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
    "site": "https://www.super.cn",
-   "icon": "📅"
+   "icon": "📅",
+   "logo": "data:image/webp;base64,UklGRiABAABXRUJQVlA4WAoAAAAQAAAADwAADwAAQUxQSDQAAAABYNs2kqNt62zn/r4kNxNtdLfR5xExAZIv6BZXlkQ9ZrrUeMFC/X1YMCwj8IxBXLl3d3ECVlA4IMYAAADQAgCdASoQABAAAgA2JbACdDiAN4ZIiosWCkOKoz3gAP5nQ9aeBVT0ZjeNFjqKJLetIKqvy4aefzKqpMqbfyfYQSOvM2EDFD69JYiER4qw2fSR/YyLewGf/367zSphVMvTJZ7GYZX9ARwsfG/603/SMk317ucLl9OiJ/Hx47llQ0b8XVMGo/LNScg+f9f/8prDCh/DfDjMBw3r6/Sn3jSGpWuw+qoy7fafznkqzgI3dj+L9tWUc7Hp+n13csmb9MNfmelCEAA="
   },
   {
    "id": "rail12306",
@@ -7871,7 +8012,8 @@
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
    "site": "https://www.12306.cn",
-   "icon": "🚄"
+   "icon": "🚄",
+   "logo": "data:image/webp;base64,UklGRmIDAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSBYBAAABkGttmyIp3//Xum/k7rvRno32Ttzx2CF1d8gcrsZdbsIduur/gp6pLjSOiAlAeSeIFIfCIkBrJCBSQIGpq1++lv1ydQpwUQ41O98w+s3OGmiEQ8c90lukJ+9OQ8s4zL6mBUYH44c1uBKCrlfMWDjjyy5ITpse0DNh4IMmBeCwxMCkgUtwEGl7HHwaHx61iSi20CyNGbdAFcfNM7G347lDTMdDucO/4vB/z8FfdjI389YsjfmfO6DiKm7Rpwl8VA+BYtIzbfZ9CxwA1QOZtwQZb0GRV9yityKW8f6wKyUydIcMcSHwcR8UkXtI85FGXh+BorwKll4w+vkSoIhWNGy7cu58yXNXtjXACQoqCiqKi6uIdILfF1ZQOCAmAgAAkAoAnQEqIAAgAD6BMJNIJSKhoTfoAKAQCWwAnTM0QrEALsg3kTyALtxxKcf9gMqKxbxGaQKZ/4+tQf9Xv9nwCf67FZRLx2nH8GzD0Z9EqdcI46LuhXv4U9Ukt4AAAP7zgZb7eOzcxLyWfx/5B+v+Q2+Tu7hvxddRtyjVVdfHL0d52Wlc4bHofv6hSeADiKAwbVcqos8rZ0+fCPWnXoW9E9TQI8OsHm5sr8n57VECG9pfj+m7OelnKS6lwNnqh+LsaOR9osKedAmmg0ijT9DXGlFz1jF8N8b/rzCF4/sGpp9hpCkkj3Fk7sPxLnxKTs7wkUM2R507VgszXPzFfcq26Cu5xQz556DCD3bERbLCh625PtkZCuPremeZPkBeaI39vZ/Wk/9V2xyGUBRy8abdPV+BqWVSgseUY4OuYbDiCo92wsjA9e8gVWRo9I+n/Py0vuAIV+3+5YooDi9xbJX3OHGM3iRAqUcl+ksaux3ih7mfHR0U58flREfFR1NJnPWdpjrdW87VbQ6UKbdZwY92mf/uymphCsxS54SpV+2pPprIihMIccETa2zOx2ta1S+YuP+aTkqcrELoxiIuO9zzZCJo/bA1cuoBvXp2v0GCM0EOv2TcHVT54PCTTcxY80V2I1NowspkGooSqlSiq2P2Q2lCslEPk2OijOaRwwmebZyjjg412wFEYaBXgzvcluJkf9p6RqRUH2HUaZ58/OwFpnBV+SQAAA=="
   },
   {
    "id": "fanzha",
@@ -7922,7 +8064,8 @@
    "pitfall": "只装软件不授权限，预警等于没开",
    "siteStatus": "ok",
    "site": "https://www.fanzha.com",
-   "icon": "🛡️"
+   "icon": "🛡️",
+   "logo": null
   },
   {
    "id": "quark",
@@ -7980,7 +8123,8 @@
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
    "site": "https://www.quark.cn",
-   "icon": "🐟"
+   "icon": "🐟",
+   "logo": "data:image/webp;base64,UklGRngDAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSP0BAAABkGRbexo5n+QwMzMzZw2c7h71KsKcEdMCGLfCaajOkKkhQ6ZGW/rfoGRnCxExAUo6L81pvN7xNc+/dlxvnCN5p6pOWnj9HRXfXV8ouQqZxp3/BTGYgVmI8Ov8OGUlXgsfQYhUjAEeLZRPeG14T278p+W83yAvyWleJwWlZiko6JwnJ+fHP6EgGSJADAkKnoz3zussBckAYWAgQEhQcFZeC35HqzOondk+a9b2MzWwOou/F0jXiQBGfnyMkmOO5xhA5LrmfCIAZv0N0jDnnBsmNfSbAYFPcxpCBIgc1TCnpBumo0SAGBquE4BIbUzmVeqzMTUiELhewxInNEwVh+lEwqh9TRC2Ol/Fu22BxNchAKN/hlwFl2XT+zGAobxkegUvSQuGSr5hAGGzfIncmj0HXmCA8bUjETmiYQmnFU+HjLTx8hYBCLSMynxiWDuGxUTgVlOMAJH9GuYkpw1EymNsmttJAMx6d8hlLnONRnmgc65uJTD69w+XpP3EKrekxX+jARg8O7x+wsIXFSz+XSyvSxR1WIT83yAVCy7K+2xCC6EOggFWFmiZkHl5LfpCkQDMKC34skheUqZtneSWKreczm3KVO+1rAVCrBIDtCyTVzrTpGu9EKLVWQzQe22SMpU7afn9Tip23l8uOVV1XlrU/PBVL/S+eti8SPJOSQBWUDggVAEAAFAJAJ0BKiAAIAA+kTqVSCWjoiEwDACwEglsAJ0yhHmfptuH0rfwD/b+hn/QPYA53z9kPgU/Zj9nfZ1M4Ax3v4B6AH6gC6JTfTiJSAVwgZtt1smAAP7lC2JFDncigJgYZJYtV2Z/QREychFsa7Lbd9TUp0Ya/+cxfgNfO0ox/yDP1Bnshlk8fxBR//RgYkefZwVF+Rt9PT4LyubzLMsLUZc89guQ+ov61iwrl1ePWyHAM7Wghrgfrc5gRbA8ZcaTM9UtVYuY1+RCqjXx/T/nFtODOuLWseDgBNbjwYd0vRa2ul79NGDzNYOy9JHCpt6+0Emn9fpzY70129R5Oxzx7xls42C2W9dmOV+7qhwWj/knwBsnhp8BK0t5wSfE+qEnj/aabsYXcP42eBn8WUFwbVQVQ6SJp4BaxeAeYkl/6KDsDg78XhwV87KWuENqgHymuVCe0AA="
   },
   {
    "id": "zhipu",
@@ -8037,7 +8181,8 @@
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
    "site": "https://chatglm.cn",
-   "icon": "💡"
+   "icon": "💡",
+   "logo": "data:image/webp;base64,UklGRvwCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSOkAAAABgFtbe6Po09DB9ADxmIxOoB+IoQKmGmwNbjcU+dpP/7dW6O8gIhi4baSosMy7d4/AH4YKmMxWu0jG7Wo2AaqAHCugG87K8LxpgSrrevkqiWaSGSW9LuuMRuiPEpP9jy1ROvYY/fP0STQ9oFFP0z8KaJ9FFZB6bhEQQn36dZlOdQgBi1+XaoGA5sWsFGYvLTCUxxI1YHxRKkfSZTynyUHjfC16QK138gXa3b2ISU6SXqTozdz9TfwD+e/Ff6/+d4HW964a+N+l/127vwv3d+X+Lt3fdf6/0G7y/4Whwz8/+K9sIxl3+f8KAABWUDgg7AEAANAJAJ0BKiAAIAA+lUKaSKWkIqEwGAgAsBKJQBiclWHspVzhma7wfbRhxxqC2BTNPHj9O+wH+svRAK8jd2LJoYX3QaRSgmTM92Egy4/9gzfgmxsw06EsQAD+/xK5rzR0eCB9OYugZ6l4jm38tQtUzX2skzz4uLeDbDeFOOV89pbp2x9/179ld3iMgdGo4enq8TshFUyaVcBofofWR9Lv+nBJWMkTXXP575N1IfYgHCc5svIMzxGl7gEx8yzFOVk7Zw/EXz+P68CbPuOlym2iu34ykeRH1UZfLGril0U4yEr7GAwHGZPhhlc05WKzXXbvG6bQScPeFtNJQdV11lIdfOUKHAYSmykRKtQbyEmBW7rBFd3sVxur66qeZIumdGnnE9/gb0oC7H0PNPPbufP2Eyumwc9HCbbR+B3ExA66Une9bg538v1Lk1tsUDZ4td8l62y59combH2Q9dMvbaUPfrn6Xc9oy8THtzdXB/op4Xf9vfrOeaqbaqrpL1JrcPAn4/GxvP/iaKOqnHbcBdioji1ip8fyd+OBc2bqITzyFblBJW2DCJnaR8oYK2B+1mWdIsUu/Nv6aPyh8zVzn4z0pEh+LHo/enojqk45tarqqCdWyvBwcl80n57QN/djHvrllOZtcta9a/zMdoAAAA=="
   },
   {
    "id": "cursor",
@@ -8093,7 +8238,8 @@
    "pitfall": "整段接受建议后，原本能跑的代码被改坏且不报错",
    "siteStatus": "ok",
    "site": "https://cursor.com",
-   "icon": "⌨️"
+   "icon": "⌨️",
+   "logo": "data:image/webp;base64,UklGRhwCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSJYAAAABcFvbtpTc/ylj6hCJhT6wG6AVf0RE5ux711lvZhgRCtq2Ydo9AM1AABFVO6S986N9n4Z1hQiEiNXMHz03iCHDhryaf5fbleyRoebZ+KP9zBrFYs6f7bYUHY2Cjd3kmnxKdEXOtKPo3cutnX+/XW49V3Iut3quZS5amatc4tLOrJGhF7kOEY32F17/ypi+AeS7NLYVIgBWUDggYAEAAHAHAJ0BKiAAIAA+jTqZSCUjoqEwDACgEYlnAMcxvmvPQz+agH6gIYx66fZ8tz3bq4LUbFUOEMOQBFKy9ZPl264t4xc0AP76WRotKXrXQwQi6IOeP4aYrejz9taTZRWUu5stGwWDRUm7wYfouA2nLr7iR8vo28sOe5Ei//qDE5NUtog3Zs1zEkwIgDHVff0cpR/rkeYxweGyIvbjiODtOya4s6rlpgKNy5RgYP5CscXiefo96/tPZzMZew4qSD4K4CUiNbC6dkYUD2yf8cC6PmVQz5ZOAtATDnPwv5lEbku29pvpu3VkVOQUPRRmVxaTZcyO/W7j/tzxIruNHWu1v4B8pX36y8v+wHF8r0MkPFMLF/7zfeWagka8E8Z5slQNMY9LZKdwa/bqR1PPClJwmYzsqedH85svXOixZNjW/n2WkhijeB4256Ua9jX8/F/k5hiC0b5EdQ6C5dE/buSwAAA="
   },
   {
    "id": "xinghuo",
@@ -8151,7 +8297,8 @@
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
    "site": "https://xinghuo.xfyun.cn",
-   "icon": "🔥"
+   "icon": "🔥",
+   "logo": "data:image/webp;base64,UklGRkQDAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSOYBAAABkLNt2/HI4u9obNtTrW1XduXdzrZt27Zt27ZtG9/kvYvnzZtMREwAvE0fEYH8TX84PSQfXA6kPXNPC/VZRKswpD2jNS3UR6GzDgYKWtNCfRK/hMd0tBbE+CBxo+KteMTfIkn32nivopaR/FIazrWCXBTpRfIaN0n2AZr+1+StSDKK20rtmViEb9eQW2INnOOVLq8bUOiSTo11eqr9lR4fFAQK7/wv+KWmh7B9NNwaBUS0PvRZkdwTqqv3W/z6LtzTQwCElGy79E7e73oa+zLK6cPcJGlNDQXgH2JL6PlyqV3E3RQvC0TsELTmRwMZm8cWsVXYGC9KfBYbnCh4SVANB1yb+bpfSI1cUeW3GACg2BXBG3HAYNKaEOxv0g4Aip8Sz9KAdiS/N4BJb4GMcyTvJQJ9SXKzS5T+KlbahX05yZl2OFaLW3Ei6b54mAkgvt17qkMZQNYjcSVauDYJ1R9ATMf1azslAuivxDqnQIv/JPm2LgA4HABQ7y1J/m8GbcxZwReNndA6m7ygPB2tQ5t/gp/nVIoODIyuPO8L5d/W8BiySkN+u3rkyNXv1K8I9oT0Ezrzo2kwLXzESJFUhwrCPHnuDwOSP2YnwduA2ts+K536tK22P3wYXHXcyaeW9fTkuCrBMARWUDggOAEAAJAIAJ0BKiAAIAA+lT6aSSWjIiEwGAgAsBKJbACdMuz1d7Nbh2u8P/oA2wGiAfqr1jHoAfpn1kH7dekkFMq2u7d3U0TTD6mr6nwWSnMAAP7qeyBd694CPwbb79i8LUgNRGb0K7AFw2LGRKwdr7+uaxzsv9E1v+MWo2wBIl+Q3e/xz9yrcbTCt/2iRJ4mvhxeAhoF1hKxZVV8nf4VRztuNbXIGGnb8M9OrhJV59sCacVkNr6X55/kcBMaWcxuc6H+z9pyP40vKLqPFG82tPvl8Jf8TIQUCItXr9avAP/tGPEN3e5GbD8qP/wYT+Hwpb+dZ286c+R7gEZzqa2vCDMILvA4EEeL6cNS8YEB4i4FLBgbzj2xvftbC8WpD3bg5JyL7VV/9/rhVBQE9w7QjEl2wzuzOociZSAAAA=="
   },
   {
    "id": "zhihuishu",
@@ -8208,7 +8355,8 @@
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
    "site": "https://www.zhihuishu.com",
-   "icon": "🌱"
+   "icon": "🌱",
+   "logo": "data:image/webp;base64,UklGRt4AAABXRUJQVlA4WAoAAAAQAAAADwAADwAAQUxQSC8AAAABUBtJakMxtvmvDaMCiCQi5RExAcSouRaYNOY5FLNEbc58vzYHG3i8hZPi3A6UAABWUDggiAAAANACAJ0BKhAAEAACADYliAJ0fwPZOIiUwDfKfOrxEgAA/v4xz5DMqvL36EmQE/lsnolm+mDcKg+gKdlVOV+CoqP/1jXQcrw3FMs9IY72B4/5cClm/LiH1VvS3+Ww37YrSZol+JC9+JN9z/loGSvTeCfHKLMYiPWCAyUP42TgEUX4CvqUq0swAAA="
   },
   {
    "id": "desmos",
@@ -8265,7 +8413,8 @@
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
    "site": "https://www.desmos.com",
-   "icon": "📈"
+   "icon": "📈",
+   "logo": "data:image/webp;base64,UklGRngBAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSDsAAAABYNpIkiN0l/L7D9ebDK6b7tJHETEBdd3AYLj70imGo/NHMxEO08nC3zdZmH5ARuOdlTi0q8MNUbCtFQBWUDggFgEAAHAHAJ0BKiAAIAA+lTybSSWjIqEwGAgAsBKJbACdMoR6fszjC22AuwDeJiI3SjrPAvdlA7VjU9Ypbp6nzaRqLQyv7TyAAP7KzOJQBVMQoaisv7yxaySd+gLhyZv95KOXtW7bCsnxsDA2hT/7Kx9Kx9Kx5Oja7GGf9X9Mfv/nYNx5L0nTeOz+05PlGt4uu/8V/ZGWRAW1PR9CNgqEw+xKeGr8dcsdvMr0Y6wjUW8jr9hcuPArG3GyUGWBn3vz/UA9YnH2LfKOIZkneXFeVTnwNxOloS+h266oQlmHzvG91pRDeNv0m/LTbbvZQs+ytzyCY2E5FCd7BzC3S2PuYSXDN32OG4cViCqXpaIoX3G3Ff6VY93av1AA"
   },
   {
    "id": "wolframalpha",
@@ -8321,7 +8470,8 @@
    "pitfall": "它给的形式和你手算的不同，误判自己算错",
    "siteStatus": "ok",
    "site": "https://www.wolframalpha.com",
-   "icon": "∑"
+   "icon": "∑",
+   "logo": "data:image/webp;base64,UklGRooDAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSLgBAAABkLxt+1m5Q/q+X3LOmZnatrkyVvbaxta2bdtul7btdmfbbib55XuLJL+0jQgGbhspmizTUXuPIBPM9NfETooD6yoMIxW6DTM2k0UrUJkUWSrGw1TLT5TgWg52U4KJKucxPKBNs14ML0F0DB7aEDfa/rE4KUP0AT7NGgXRcrP7CeBVuqGwqL24AAQBtL5uRwarlN0Q8LUPAOJrjf0qYRkOqeRBwsDDeooikarYedZpQRSC56v71MtmExEpqvLAAQDI509/+PzJCR7xaWpgg1Kj4bq+4HOJ3Hly585dIPc0uOJl4kmlQDDTXPgQfKQQA+FC8LZa6NWzxVvld+FMHPWHMaOOQIv/oSnZEW897wcRRONhDiWJQoUVp5DXDUIFMy2GxBl+XjYkMWsSXM+8TTu4VZI58N7vfI/33sWZEqzsROm2U4+bvtvLTYMb5UlRFFW04buvNqhWJe3mkLButK+x649uOFJ3XfzMaN1dUAZdJmgQ8G7KGIjG1d4XgUcpo24XPOxfmOgsPDQlq82ez/mNBqyaiyjJDVzsDHzPGrlj+Y4t2oIyrMji+L6tPjDs23/m+//w3zAFAVZQOCCsAQAAMAoAnQEqIAAgAD6ROJdIJaMiITf1WACwEglsAJ0yhHA3oH4O/jBWUcADbAeYD9RuoB5GfWNegB5mv+y9hH9ov2y9p7//p8FdhZAe0XcIsn5/SRh5zWOw6SogAPnXqknj0fMPa7e/T+wKQZqzWfHnAWZYzgFynmKCuQsGbvfLD5ud/mGMkfcmyuyxu2b8cdRIy4KL39Rfvm9c5E+8umi8ztUVZ3RC/OH/Vtv03+L/Zv7fXNWMTJvDhrOlv78gJqGT6Jc38rr3/4JDmswv/AKC5vn2QaW8IpfN13dHmnIExZ9UIjRYfV1ELpUWCg5GvDndmWiMtrX5EH+o1Mn/H4Zg6a0Wn/zRnIwSY32AV2IkeYuS9Biu6AbQsnjAwwnpgTyifHSacfUjAxeVAwljxe0KOxG3i1zmULNMbUwpcHgFLGo/caUXwvjGmgn5Gxv5ntE9YH6uQ9U6BC/Um9PZPieIqeDhMhM6nmsQ2vPyPojtQiVV5y1xSziE2KgMSqmxi0zR9l90zxutin0QZ/RTHXvpVq4poqf/ESl7lYq5Dod5hEYQrnZqRsZsSi8AAAA="
   },
   {
    "id": "khanacademy",
@@ -8377,7 +8527,8 @@
    "pitfall": "按它的顺序整门学，考试范围外内容占掉大半时间",
    "siteStatus": "ok",
    "site": "https://www.khanacademy.org",
-   "icon": "🏛️"
+   "icon": "🏛️",
+   "logo": "data:image/webp;base64,UklGRiwCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSI4AAAABYFtte404J116A2QFM2QKZmAKprADSxhBGRW98i735P9LXUQgaNs2MYNtPwgSR2spa0rgxKyUUrOAxgcVGDgk1h4q4mhZsnJVCWsZr5gUwFSE5f2rQN4+96e1K7BduBaFsLgUyv8Jf1f4u0TfNfpdxGTVlmqrsuS77OLvsmOgdz2GjRz9L8DRRsqGkmgEVlA4IHgBAADwCACdASogACAAPpE4l0gloyIhN/VYALASCWwAnTKEfifTOk7wD+gf1XgAPLB9iX9qv2A9rcmcVaYkMN4T8FRft5fHHK0hYyUkWOLSqyJxQAD+EKM6Du90ScDzcHoYtYLs9oCsLzv9wE2r+nr07zX49d9fYNvAloFMSwEpGpNqtMSqqoQ1kCW8XoBiFv/4xdk7cYJF47mRn/7pLzP8dOEBR0//9fjef2Cg0yiL/wzf+87jfrKtlxu75yXsZ8KQ8IhAuZ4EIXTQOYUvL2vsKR7ThqeIPAwqfAKsSxAcqNQMiKdtkp5HUQj+L/kp2JescdQpucFyMfw3XLM39BJItFA/3Vy9K1guLZv9+yksjEMxyWGZy8v4nEvKKPxAxnfr2AIxbQEh+M8gBiuyJqkffd9dB4QZEu3tLMj+Od5g6ti9KsJOqfOEFfXdrq2Ay2TRhDDowGubZDDhEMEczIqEfRsiyrgo+Ls7BpCFwdex+UsxiCD+pAAT4GAA"
   },
   {
    "id": "duolingo",
@@ -8433,7 +8584,8 @@
    "pitfall": "只刷它不做真题，考场上阅读速度明显不够",
    "siteStatus": "ok",
    "site": "https://www.duolingo.com",
-   "icon": "🦉"
+   "icon": "🦉",
+   "logo": "data:image/webp;base64,UklGRhoCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSHQAAAABcFzbttLctX4P0JX188tDypDk04LDxeVmlllEKEjbgNlxsE4EDHybuIbLg9m4xPowMIiL5bWLGAbBsowz34jzuCwBvHqZlteeltqzR5XYnLOimblbqIiLaxbRDVVx+ftMufou9V3rXOhc6VzKXP/gF+RfAVZQOCCAAQAA8AgAnQEqIAAgAD6VPplIJaOioTAIALASiWwAnTLjdeCt5uPJnkM7sA58f2GP1p9LFogVQF8AWH/5rksNNUoFrjZSMppnOUyDWCbB7NYwAAAA/siVVPP6GYJkxMCkhfqgZvaUw8gykX3xq6iP1D0fnFI+qZ17/kT/UULPH+Gt/ALy5qhj/3Pne+P3okxTmZOzpf/DtzOO3//DlP+Hm+ef/O62v/2ORUkO/5n5kv3vJ81AAAx/xbnZH4UtLoxerCdls++BVTsuIXA0xL6ivySJguv72Rqmvvtga0S6Xl1bP/Iozo99Hu7z7p11P/+bjEC/y2fimpTIh1XQ/40VFriQBycx8PmsnxPalUftrAOn/XiXPv/HNxS0bmyLwgigTFyCfqF3IkgZo8dW8HC6+23aE6aK+zctFoCOTVKXAuvPCBrU6VKCvRdCd7L+IOphisr31FIigvbeKC8aPuNLfAAAyZsPJpyp8mof/YCdiai2UBEg5CDrGLBfq03J3E48CQAA"
   },
   {
    "id": "tingclass",
@@ -8488,7 +8640,8 @@
    "pitfall": "只泛听不复读，句子结构一直没进脑子",
    "siteStatus": "ok",
    "site": "https://tingroom.com",
-   "icon": "🎧"
+   "icon": "🎧",
+   "logo": "data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAADQAgCdASoQABAAAgA2JbACdLoAfhqRD5ecSBkaWKoAAP7+MifAzzZhP/U1sZw3IefgOpnVFVyotAJe7uTNHuq3xl1UD1SPTLAt28GujCDdgEu3pV3iiqsoTBt+5ZZxkVxsyazXS3er3Ai12vg/E7fN9lvAO8/aoaHmQdGSFPvdv4U8I/vf6GRBNnzLGExkywe/iWleyrOtY9gbflJZ4jhCnc+mGuP+UoN4nwQNSdVXHoFfL+YkAA=="
   },
   {
    "id": "leetcode",
@@ -8545,7 +8698,8 @@
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
    "site": "https://leetcode.cn",
-   "icon": "💻"
+   "icon": "💻",
+   "logo": "data:image/webp;base64,UklGRpYDAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSOcBAAABAQZtIzlSJnPtC3/A/yAi+h+AJgHVBJU26/esxAfImxZ4ZlvVD5UhEEjaH3yFiEgdQBD+xy1ETEDKuW3b2F7565z7vG/slLbtynbSOulS2bZVuUxl225t2zaee8/7+UlETIDM+WYTrq/6g5F40XYLF440IXFx/KIWyXvF8XjTf4hRoiJYUhJh9smjJCwelYbt8UlJBNjKH8db4ZLxmAmGtKhMkqIg/A2F+UdaEzDDeD29zd92E6qDOkK+BFGMX6ev3IJq24HwB8mHQUBwgZSai6sJ3qavfi95CEExvGHBwPnYU/h3ijzVXv9EcIIhamKK3Dm1GxdygzMYcQAkGIDnySDwIIBYnYEh/U4AgpYOAIpJQMUApW2xwBoEsaZLCgchT9OjjRGgIuovBmci8ylg51nkDIY4cwa/ihSAX4DixbTbCfFiNf6e/Sc5RAIWvbhLzvufJYw6jWDcGxoA1FsUEMBAXm9WXzwOGKLkFEsV+QqoGaAsup76h4CAAS5uvKbswq1qntytfDEAxTAzwyo02nK3rAl5CsQYBERV0IjfNY+WyA+CKIKkiWPSAaVyM4T8+xjDdezdrW9JBK8UXBxKsdHAP5yhBSN8IfIBc3zxGAU33px8iIOXB56T9Me1kyfrk0u3sfwAAFZQOCCIAQAAEAkAnQEqIAAgAD6RPplIJaOioTAYDACwEglsAL9grmQDbAbgDeAN41lqFSBLOPHXqAfplvl/6ctebF1P0qrffInYlOVbHyWL6JsGxia0C8AAAP7/fIDLgxs1fRN79GevTOaGR8bd/28ULbV+Ys7Mz1HcwRcfJKBz/zXq8f+0Rb3v1+WO1HG/jpXoOGPQnRbsYBghCfO4WPYkGKmwUE3CTiqoP16hnWJd5yKVjvpLnMf3MDpxDf7KGEkt19HSbF7KX+cPllvP3NVJ2EteX6Hnf839vyQbIXESV9mn/439F3cxJPCi/FB6yusNx4Qg7i4749czaqyISGiLWQ9iifpAxn1QeSq8dZvHkN//2g20e6Yt0OFksaJDt4nj/a7hqn68HbUMSeVktYN//t1NdtHN/+GvDnvuvaStecwI5XsjErkjZa+FTWC9JDl3uGZ42QRSKl7F2sy92kzvXLArWtI69hieMUav+J4egc7Tp6eO80GYL2f3HPMf4M6PYvQQU4yupH/jb5VxAAA="
   },
   {
    "id": "nowcoder",
@@ -8602,7 +8756,8 @@
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
    "site": "https://www.nowcoder.com",
-   "icon": "🐮"
+   "icon": "🐮",
+   "logo": "data:image/webp;base64,UklGRtwBAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSD0AAAABUBvZNvU+rdGL9qiK9Cngpk4qigiCSZrJTtiOsGzr6tFdLS3GEXBG9C1k9yloFk3p+ypcvku+a/4L+FcMAFZQOCB4AQAAEAgAnQEqIAAgAD6VPppJJaMiITAYCACwEolsAMovsJQIMB+AJkA3gBv3fIDN2/OqVtgVYRhPwv2WJhn2CMH1tETxkHVgM0AJ4AD+/xIv+r/7tu/16fR9jX2Xv/K9z6Y9/5keY+tgrE3+l+cwOv/ybf/k+eoIcB/Hz0NoLXPzmAiNqMCEn4ATA1ry+8P6i9/99E/ciDH6Zz+0U/KG7S84q0T/mI9+ZaVveuCiuR68iP9tFP6e//Z1HCYEW3/wr745ztVa6vBv8FGHvlTMFZcQV/oJkvxB1j26wlE085PIZKf1ffoU7fuU3P/KmgXKd4H5voiJYAaIhlgi77TkC+oG3NbwDKUY/Do17QzSiTrBL70HSiNwRjP6I2d6LO07Y4e+hjrz3jq7kvj/J1lMWoE+/BFCY/l9xv34d5jaoRSPkVPdtjfUK9pJPiwJOyKOaLjWdx8il8Ts9mRQG8OrVi7GEyEhFn+in5eV2I7lYmtQxPyjJCekiLcAAA=="
   },
   {
    "id": "phet",
@@ -8660,7 +8815,8 @@
    "pitfall": "把仿真结果当实验数据写进报告，答辩会被问穿",
    "siteStatus": "ok",
    "site": "https://phet.colorado.edu",
-   "icon": "⚛️"
+   "icon": "⚛️",
+   "logo": "data:image/webp;base64,UklGRvoBAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSCMAAAABUNJGEmRn/UsYSffgw4OPRMQEhFIJJ7PWllX/Ya3FIpRKAABWUDggsAEAANAIAJ0BKiAAIAA+jTqWSCUjoiEwDACgEYlsALs5QQoMIDgAbca7YPQA6Urydl5VxyMzR+YnUDXDQoGuAN3B0uzfSWWhyQDfFs4QehUKm4AA/v98JXK5xTySiutub1wf9nX/kS//R5WKL17QEkfMufpy5PU368E7oGUC38r/6XRbk9qIBXHyE86Qj/D/8dvXxPqw/6YQLFZjTJ/P081xJobLGaR7Kvt5o9b2B3vMJf3PqGH9lRON90PvQcrmuxR/VTFffiPdnEU41UWsvVXd8wWbgHV4pKSII6/0gewBP2P9nE0ZKzh8/F/xdv4nZwK03fQW1S/JUiQ2x2owQWehM2oSE6hgFlGnqZM9+/W9++QxVn/n8WD8jkIly/Y6zx/ztf826yamIUVrJ2tqNFjZnxH5eNL9urDQFqqcp26cLJP9My6hoDvvn7w7dyOxqXPXSB2ixrlSa0s4vU+lyRzrcgh7MuyY6eatYzJ2OVUXgNXbMMj44NHpmXAsrHbXYF9uH18rlI/W+Gq19bvWAMz8Vq97WWS6nK9u+hpGMKMPD/RWgHt3A/3O+9GBXOsnnhAAAA=="
   },
   {
    "id": "circuitjs",
@@ -8717,7 +8873,8 @@
    "pitfall": "仿真能跑不等于实物能跑，元件容差与接线没算进去",
    "siteStatus": "ok",
    "site": "https://www.falstad.com/circuit",
-   "icon": "🔌"
+   "icon": "🔌",
+   "logo": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAADwAgCdASoQABAAAgA2JbACdDBQPJAJlgsYNlVzbRzLUAD+99Wy7dMfkQx1RKK3Ai0HyEG0eqeOfdpMuv091Zw6TNeqX8jgIwzYBnIpEqznPKlOwgecJA7z39K1qbb5x2/BQtKwiPEoOc7kcbT7StshvpQsQIaof/pD0FvQP+cEgUi/KIC4EWAQXoNq76IT/vI09Maand/lCf94U5nqNbfWJ+4b7zjh2bn7Q9boAAA="
   },
   {
    "id": "jasp",
@@ -8773,7 +8930,8 @@
    "pitfall": "用旧教程的菜单找新版本功能，其实位置换了",
    "siteStatus": "ok",
    "site": "https://jasp-stats.org",
-   "icon": "📉"
+   "icon": "📉",
+   "logo": "data:image/webp;base64,UklGRqQCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSE4BAAABkGRbu2k73977IbZqto1GZKRqNsO2nZKTdthOqrbt5N/7+4KLvXsQEROAii4A3aYfuPzi27cXlw5M6woEh1o9MGDrY9X4eEs/wNcQ0Grdd4kxUWKKlL6tbolQJWDoVcmoGmnS5UEIFQImv5JRddL0YjwCAI/Br2TKaHoxEB7Ot7mlqKymG629C9gsU2bTBgQ3+GdkLsYfgxz2Kyp71F70eEPmI193XyCqIDXvOGOJyKO3lUok3fygwu9Sqd/Ffr0v9famUomk60cZS0QeniuWoGZ1e0XmI190xS7FfFE74Pp/T8zF9K2fC1gjy2VaieB8yyuyPKZLLbyDR9+nshymJ73hAXiMfiJjPTQ9HAmP/wP6nZUs1ZJMOtkHAZUDmpZ8khgTSaZI6ePCBgRU90CvtXdV453VPQGPWl0AOk7dfeLe27f3Tuya0gEIDhUBVlA4IDABAADwBgCdASogACAAPpVCmkolo6IhqAqosBKJbACpLUE4BlaumS7yIV4HuTzMCYTY9Z/z6rlC44HP18EHrlB24hIAAP7qe9mom/JoEvZ9v7hfk338xt7AcN9CDsQjkv+VfZ8aq8rN/+mkf+mke+SLa5CdnvfGSbXZOr171jP6fzMzw5SzidNB9WJXzsy8Rkq1TAmALFhMfpOwEMYjqiDzjvyMbDY/BkCG46o0EeHLuDp//lBfzT08Nl2jG9IG+JDfU6Ie6ubjUoM5RWm0j4ndClI79Ve0A9MIoM21i5ZJHpePPln2W8JILMTR68gXJiswsapnHDVL4GSMlvQYeVI3yqrgKd7yESlZLMaHZiakSKKX0GWsxkwu/5u5KdDouBd2ojqRS0+xOBMzmkmYHisnFAAA"
   },
   {
    "id": "anaconda",
@@ -8829,7 +8987,8 @@
    "pitfall": "装完不改镜像源，pip 装包等到下课",
    "siteStatus": "ok",
    "site": "https://www.anaconda.com",
-   "icon": "🐍"
+   "icon": "🐍",
+   "logo": "data:image/webp;base64,UklGRsoDAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSFECAAABoCzZtmnb6nPMdW3btm3btm3btm3bNmr3Fv1sG8cT/WHrEyJiAhBhVgEafM8/35wdUxTQChGLrnhkDi6PRvlXJPnrsZqARKAUyr1Myded3IhcPznjSLsrG3QYAfKkR3ZsYmJnOWhSjPeWfFcTOoRCplTPPzxVAGjYFpv4f0sa/tkCGoCg+Ik0H5I5Ft0KkLpqhSbjrsSRnpZ/14BAqUxffIdnXx7CtJZpA4QsvZd0tPw0hyhRHbbURJogQEgRHWigw090NDwCDaQpPjDr5PM5oAVhJUDVn7z3lnWhur0nq++eC42IU6GVsbS8CLRgkp+fSSHaVNhB6xlXanjNS0weDh2VqAJ/0DvOfHKlwYMalQMVFTRO0lh/+2MWzfJgG4LoAjWQxvNr27de/k9HxUJQw9HTtW7uNheqDYlFsQR6sj+TOQQasWvxnj+3qiAqFtUdPd2GiucnrTyKILpA9aP1/OrNpy3w/LsMSkWlcYTG+ltzOXdkx55FoxOV+zd6x2m1P62exEP5IdEE2EDr+XeJDE2W08WNHAuJLEDDZEfDc1C4msivxnJoqlQSTqVCmW/pvPW1IFJ50KjB1desSAtoLSKiNdD0azoaHoAWFP/oxZYy8xYcWl8UYQtuSKGj5UfZREHQlj93JsnfTwyqWaxYjQFHfyYdDf+oCgGgMeCXjr8bY0gyIYEkrafh702h8X+N1s3jaLy3liSt9d6Sb6pBI7QGViaTzjrvvXfWkXZnVmiEF4VK+39ihL8eqwkIItZAwZFn3vztGff2/NiigFYICQBWUDggUgEAADAHAJ0BKiAAIAA+lUCXSCWkIiEwGAwAsBKJbACdMoRwN5XxQGQG2A3AG8Z7xb5QBMr/snqDoSaJ85aytmqOC0AcQADav5o/W1eC1t0SBEz9kvezKdBkt2soHEIFN9lZRwn1rGP0nriRncd+mXjdl++E5vAsx+0A8f+ALU6jPzG+N/zdgTYymGKrkJPV5EWwT/r94fbuFBZIR1XMdfSp4roQeJI/JIbo1JTt5fUrHwaUBlDWLAhfNV+j7NpghOox70Uwp7YfsK5a+gs/C8tsYbzlzJ/MIxaZ9rfGfJyJjIYDtRUYnjAUuNiYkSFNbvBDJOA9hMnbrw7jIW43md56+4PZ9CpSfjAB+SzfzKA4u2uACuQ8wcffLFC4RHFesszfW19U5KKSy5pdEs9ORg/3bsTb0al275WBqeLXsFmMGvUYAZwlPcWFgV6nyO47p9eAAAAA"
   },
   {
    "id": "siyuan",
@@ -8887,7 +9046,8 @@
    "pitfall": "同步没配好，换电脑发现笔记只在旧机器上",
    "siteStatus": "ok",
    "site": "https://b3log.org/siyuan",
-   "icon": "🪨"
+   "icon": "🪨",
+   "logo": "data:image/webp;base64,UklGRkYCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSCoAAAABUBoAUdTP8XHSPwFVsiUiJqAw5ecaveAwDpUQj7/PSyXEA4dRWAqs3gBWUDgg9gEAABAJAJ0BKiAAIAA+gTCTSCUioaE36ACgEAlsAJ0yhHAwgbRjbAbhjeGt4RrnCuCAAlQPbd9GEk9wDGj+sffhm+MHUorOWmlZsPd0sr1aCrLgAAD9/Tv5fHfa9RKT2nuwTa1KZPsyQgE9+9kweqRWj2peGjsXyK0vnxrp34pZlfSQZjsQScqg7YS0m6T+4lqbgTneRIIKcO9NCp9UFgH9t7eW+Km93h/oGBWUTnN+fBDM//jpp6/GHCTH+M9GspLBx6lgLzKBmlAaF/p/x/ub99VnXHXZs/O5uFCfYkL/NeNu5VL3rP/Eg+SNH6PKRPR7rKwvKThZpl01dbI6h9nze/afp3eL+Iu3l9fv/YBTcn+O2wu+ZlcHufRgqCfBzptpfOzp4eazBcJTcY7u8BPPz75i/pH1Hvunv/6zLNo0PG421fE/5bo/uh1uLv6bw2wgxeIiwfNPTsuSuZbLrKe+GLxV7KbLRzZlT7qegX4RfT+C1xnwN/oB/SVTsFB/XGYJ5wos6RDKwG24hUnUuTgsZznNnTV+Ht9nYuq+WCGK/GKgoY/EozKx2AOtaZWJi+dKXC3Sk375alldLdPrX9Ue5RsrIgvE29G5/L94L5V6iosisVFJI79HhywPCX824Nds4lPiZZOkVjxvO9A4R99hyQZ9iLSaAAA="
   },
   {
    "id": "typora",
@@ -8943,7 +9103,8 @@
    "pitfall": "试用期过了没买，导出直接带水印",
    "siteStatus": "ok",
    "site": "https://typora.io",
-   "icon": "✍️"
+   "icon": "✍️",
+   "logo": "data:image/webp;base64,UklGRsQCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSDQBAAABkKPtv2k7v/9a1yxttr5j8I0rs7OTyumSKgOwk97m3ju2rQE4WfgHG2vNICImAImUGekpRyCzyKEUBAAkUhMAUIIApu4/fzUIwjCKoigMg+Dq+QPTCRQjUXGGnZ6vBgEg1ASstDYZtVZ8qYAIAh3PWbHT3zwLElRwkxW7VfYoBDCFNTs2HEkQtlvl7mE+CPtZu3v0305WnrZ5W+ttLmtPQ+w8odey9VP73VfpZ1+5d9j4wTHWXiR2sPKSgy0eHsYsZO0slCCJSWwdKXsYAgKdmq0jngUJQtFLYzJZa7XiS4VEgMB6/m1jrDVGK20s/3+1HgSAqPwys9HacNpfH04vLQHhf0LF3t/8v/ny9sbxXVtXzRjorMsDBOIJ6Fuwbs38cf0tVSUSiZKQTIS0QkopBBHiAVZQOCBqAQAAUAgAnQEqIAAgAD6VQphJpaOiISgNULASiWkAFG41QWwB/M/+By4vnr2BP5H/R/9nwDH7AHfnk65WGLacZMU5/vkd2fxdCXs1GX4AAP7+YWusKmFlEk2b/lQyGfyJjMDg5zw+8hy52cDspP1K6dHerF0X+6f2TH+OmFyot0Eu2thDYu5J9nNLqxCKmEjdJCHyt9raitxf0ohnNK2cin5/EOuHiYLhtxOPdMMql3+xQZa2YqzQADeW7LP+U1TD3k4xHdmgnyFBTxuecAV9Lks8jrbQZQi/bEbx5OYsaurKKmsE0/fzDkZoqCjKyUdP//T0h/2UqDv0DjXqxi91eqfH8elbrD0/WMWWYaa0UfyHC89ogCgkS7fZr+6ZefasAwDYM/x5oj9gWru75tMlWQGXmzcQUSVngkjH5u1e3OC5GZHTW3vn/0jOfsv+0aKPdBVEvwJqHrCFf3NmxYfm+GCU1IKo/dF5eyZgAAA="
   },
   {
    "id": "remnote",
@@ -9001,7 +9162,8 @@
    "pitfall": "卡片生成太多，复习队列堆到看不完",
    "siteStatus": "ok",
    "site": "https://www.remnote.com",
-   "icon": "🧩"
+   "icon": "🧩",
+   "logo": "data:image/webp;base64,UklGRvABAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSIgAAAABcCNJkuJMaL9w8CF8lFivk8fM4Mo+GGhLEbuurIiYAHIU9effphM1/DSVrv7OBzE5cpQfAYNHA44Z9ShrwQavxmhzSl5geGe8ohkEAQXTjWkItU2DwDX+PuswhmZjGkJtM4GEEMziD8SPAWC8EyoVrD4AZWhBjsorvN8qcuQonS4aH/VikpIjVlA4IEIBAADQBwCdASogACAAPpVEnUslo6KhqAgAsBKJbACdMzOKq0H6GGl2yl2c7yYV4HuZqSDjB3KIi159OP41KG9+xsUdvsPlSduEAAD+/pOrMQbUH9kDxmPjtzCrTY+dt9EtX17EcsY5F1Axb4u+BTI0U1Ki7VmvWy9VQexi4vIfLynLm6L9koiLOpzJ2XfDbK6YXn8zIbgD/OGcdsm+1w1lfmnpbGJNpvGfeWnZ/swPsD3r7AL13aMBNJ4/12sH5OTjV5QXF7SUAEWxoQozENPI38ky/eH6/IcJEQaA+tkKfhR/08lfqskqgQL0bzXgDfssesRAYxW2E8439bQDfyk8/p/z84q2gDgfxQm+7F862LZxPhsKaYDoCOQojTvyGMfK5qve4PfNsQqI9+/uGQbhqCfngSrI5lOfXbV6057e87xaAAAA"
   },
   {
    "id": "cajviewer",
@@ -9057,7 +9219,8 @@
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
    "site": "https://cajviewer.cnki.net",
-   "icon": "📄"
+   "icon": "📄",
+   "logo": null
   },
   {
    "id": "noteexpress",
@@ -9112,7 +9275,8 @@
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
    "site": "https://www.inoteexpress.com",
-   "icon": "📒"
+   "icon": "📒",
+   "logo": "data:image/webp;base64,UklGRhACAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSGgAAAABcBtJkiK1uDGmHBmEBvKJfPdG0MSJG+vHM7T4WkRMAACTFkf7w2ORGjwH/fXnfQDA0ytRPch8pc4SX8lxw2qUpY7laNb+vRzL7SztWE3OiuXAmQXBzlAPQDT+rg/wLHl1tj88FqkBAFZQOCCCAQAAEAgAnQEqIAAgAD6RPJZIJaOiITAMALASCWwAnTKEdeeq3U7aWKGt5Rb7pV/dBeoAMlDH+rUZGIHfbxYdRkyl59+3Q/pfKM5UgAD+bdnuFKlG3WxuCA2NFfIAxkdt9JQw+7uHdgGzi4JHuRcOMYQU1xp9GFUIU578wncNWfsHqlr2vfab/iUq9VRk63l2e+mWwyJC2el11I7kFc369vR9kfo7TMwB5nf6gU8g/f+09MWi7eyLjjmoC9nzsJW8EteXw8EEgN5QYr0v8VPZgj/d/QZ8//VhTHv/mM+K+Zf1tHw5tZRMnaZWm3Eqx7j6vU6OoR+/+T2+ndibY2v9AUc7hf07d6w5zFV3T86vL1RYUjTU5yZYL2VN6jGGCrfq/YBr/ro9/d7/cLu43OqP6rv2mfx0pC1nzvPyxVAAfCN1uYkJ/5rM0lVgiD6tT+zoArhQudkpmpPlqv1e/bvJkqEFEhafLgRZtJ4mjU28oEPOWbuWZVEDnjbKzFjJ3ioZuzncAAA="
   },
   {
    "id": "elicit",
@@ -9166,7 +9330,8 @@
    "pitfall": "抽取结果有错行，关键数据回原文核",
    "siteStatus": "ok",
    "site": "https://elicit.com",
-   "icon": "🔬"
+   "icon": "🔬",
+   "logo": "data:image/webp;base64,UklGRkgBAABXRUJQVlA4IDwBAABwBwCdASogACAAPpVCnUmlo6MhKAqosBKJbACdMsu/F67EgNtmf1r0+szb0h7ACcz1V10kU88yt+sXNDIKt8EMkBlgAAD++b8P3fTvZpsmiO8TZ/qs2PoiZSz8yPMvU7/fi0n/GPLsFQe2vAOR/Nu52cOwSYjwv+YiukPqz//NgZSNljhwLtb0z6S+Z6Naa+f5PbChc/XgAgakwtSfHJK99VVTLf+rkfZ2X/jg55i9c0u1IuWYRP0jbxoGWgqSNws5iLVNEtTEzzEeVTv6bydC9pqjcwkMZ0DPWQ/9qJGUpbG/GSn9Tu53Obx67/sy897Sf3Nk3us3UJ1xYjRPS2rynEA0uctn0DdbBadxTu+zvIHj8rbSQZYm94gOcs6qTF8O3P6CQ/yeCIc/V+7pAEyiABinXFSOrkIrAAAA"
   },
   {
    "id": "consensus",
@@ -9220,7 +9385,8 @@
    "pitfall": "把它的是非结论当定论写进综述，忽略样本与领域差异",
    "siteStatus": "ok",
    "site": "https://consensus.app",
-   "icon": "🤝"
+   "icon": "🤝",
+   "logo": "data:image/webp;base64,UklGRiwBAABXRUJQVlA4ICABAACQBwCdASogACAAPpU4mkgloyKhMBgMALASiWwAtvCBXANEB+wHrq9GrpWXsuFeB7pWXfw9T5ym/l2evVHQx/RF6HdsqAAA/v4u23bBweuCtfVNZhNa1Su93K3V2QO1BblsbdX3U+MoWW2ol3a+u6qTRMKsmPik/92ZioZC8dOPaLfs7i3FMuofyXtcLSnC+XsNstay4Ir+iP4FMU6AYYzlO2pxuf+NdRLU61ffJ4mA/p4yDGPOBlnoK3qSYmORUB3dlfE7u3fixu7Rsa8Q3rskhPSkhHorUX0XR7urM+OtNZYONMf9ONmd/1mI5/KiQSqk9Yy22yql4J6lfhatuPogc2knItXSIzSWHnSwWhFT7B061uzy+uSDiLW3OUWpgAA="
   },
   {
    "id": "rstudio",
@@ -9276,7 +9442,8 @@
    "pitfall": "包版本升级后旧脚本报错，锁定版本再跑",
    "siteStatus": "ok",
    "site": "https://posit.co/products/open-source/rstudio",
-   "icon": "📈"
+   "icon": "📈",
+   "logo": "data:image/webp;base64,UklGRgwCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSEAAAAABYBrZtppqgoorj2TsADWpD6ngvWvzbFRETEBUP+f1+fkUzgLhEsSSRC9DlKEgpf9vLKVAYEl6Dwh3+fxqQVuFVlA4IKYBAABQCgCdASogACAAPpE6mEgloyKhN/VYALASCWgAnTKEgr7W8QehrC7WK4+cz6H7JOCf5d/htIQx9nOL9GewL/If6mGWQsxVK+g99E7T2grpi9ZXv4vHmWPoBkoAAP5uCMXjNN1n51fPppt0bdE4+puFmUl97/zc9ah4NzAc0NGE+gd5vNKFOYI/p12fa483YYBhryAwmT78eLQtgRH9DeMeuU8MLCo/u5vzIhmu8lGYI7bgk/yZpuXMMLBPSu7m0MYO0/+IdtvZcEjLBZ4jtN23u+oPL9Zat1HsIg5aYgGv7te3zE3z3FLwmiyV3/+NJ/8WiM2BZiwhr4ePH3fcFQG4ja1RTDTrGczX7QCXoBw7LREqBcynVRel7ZQjovnze2ssRI7qfwioOiKZ9udaoob4wItypEE8M+jdR4rklzD3H7stft3LKWQy/10oEZ8tA2VavPrLjRY1RcB5mHeyA1VsgLz7xvr2pKVFDL6Kkxm4zg8nYu3og0YdPYHThAbCmsz5uAwqXgomv0miWBmU1YqIQmAGDdQ+OI905MuIQIDqt5uhjpKAAA=="
   },
   {
    "id": "imagej",
@@ -9332,7 +9499,8 @@
    "pitfall": "没先定标尺就测量，数据全废",
    "siteStatus": "ok",
    "site": "https://imagej.net",
-   "icon": "🔬"
+   "icon": "🔬",
+   "logo": null
   },
   {
    "id": "unipus",
@@ -9389,7 +9557,8 @@
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
    "site": "https://www.unipus.cn",
-   "icon": "🎓"
+   "icon": "🎓",
+   "logo": "data:image/webp;base64,UklGRlQEAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSGECAAABoGtt27E9Ou/7fn5bVWzb6cxB5cq2bds2tsA24qS0bfvL917Fh/lnDyJiAihqAU1nvfrzqh07Vv/y+rktEEa5Dj2eXKUy1zzTC7wMJ+47IEl7lv7885LdknTooQqiRND9V0mbX5zWGhAtU57bKOnPXkSRYPA66cB9rQBmAC137ZM2DccBp+t6aeFgiDAzzCJgwN/Spl44FpV/St83UBHuFHWPCmq/lBbUhAUPSovqCP5jUP2P9ARhvY7kD/Ql0TZq2PDaguphw0e2k+i5N3+8v/GSdAcpcWXuxOlxuDPk6KncjaTEDdLbtG7JNtS5Ja5RpvEFQ09Lt5DMa1ZnuzvOl54ikbg6y2XFTuazm0kkHpQufFfZZIsCnVGxU5kKwsadzt75RzuasM4xajZrwSbN984C/tL2/foeo5OcL3Xs/9uk+Y51Evyt7f9oZ1ORa3RGE83dRufzuoWEUbtZ899RNtmCxMU6pQuorORcndalJMLGn87ePk96moQzMJfL5jdD459ZLhuGEzwsnd+yOdtY74bzpU5q/Qfvr9Up/WBm5jVrsl0dvCjdRcKt53qV3NwXJ3GT9DbW63D+YF8Co9un+wsOftEDI+i5L3+snwX3S0vqCBy6z7rk0tk9wAlq/pUeJywq/pC+b6TCPCjqbom6r6T51WE4XdZKi4dBRKSUUkTA4H+ljT1wIBi4Rjr4YDtltt57QNowFKcw6PqTpK2vzGxLkNqmv7hZ0m89CYo7fvd+Sdq7/Pffl++RpIMPJJzSDt0fX5mpZLbqqZ7glB3QOPelH1Zs3brix1fOaoIwigIAVlA4IMwBAACQCwCdASogACAAPoEylEglIyIhN+gAoBAJbACdMoR1B5f+HPIGbE9t8lrgAeI7uAP2H/VXsAegB/Y/7B1ifoAfoB1jv7b+kangZYGkpZS0gAr38sdlgBovHMY5P3AtLTNNvReYAAD+8qXn1sOqzbSWoV702iDebeBzwHvX4ICiPczMRGYrka24TijwKHiOz//HYN6pzknhCJwxMnhTzch/EyK1R/9Xa01Gu2ZRJvciRjVBSR8//CSmfyRDzOAr0Y85i3XD/NyE7eYLYQLXXbCMkxDB3m017Hf2kwO1YyGqnEjNtUXKC9/ebmpzggOxuui/JMMLs1pKXcNpTIJX6VGJsX/5C87Rp7rS5Kv7ZomddH2Z5RRkql1Za4IVFz2h9iElXdFlBdqALCBXorT+Tqtkf6jFG1kv2c59NRf0NlAkBCnsf5SNKSL+2ZpDsqwriwJjbzp8XaT8PySs5cn+10H+R90LhEuPnKXzLmGz3iKrf+fPoLuUpFi+SWnuSF/W3btX/PbjuonP7uXjLBwwr18Bw1BfigdZl36ZozpXjvm5WtKlGrfAbt82PJ60uMWFkk3ITKjg5101Z6PkEm0W/8U9MB+SJrWocZhmBQAA"
   },
   {
    "id": "ucdrs",
@@ -9444,7 +9613,8 @@
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
    "site": "https://www.ucdrs.superlib.net",
-   "icon": "📚"
+   "icon": "📚",
+   "logo": null
   },
   {
    "id": "grammarly",
@@ -9502,7 +9672,8 @@
    "pitfall": "把学术被动语态全改成主动，反而不像论文",
    "siteStatus": "ok",
    "site": "https://www.grammarly.com",
-   "icon": "✍️"
+   "icon": "✍️",
+   "logo": "data:image/webp;base64,UklGRn4CAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSMcAAAABgNwAbhuJfLAF+2l3YEAvP3f3GtlQTSrAwKZyLt9911dAIuAGErl5d3ANRMQE0GVJhtsPNdOX5SQVulnCUmu/WH8XuVzH0bQyv9p0EfMVHB5bv7l7yvgC90rzO9qux2c42/mdy8An8aPdy54iIpJF53dvp0KUqwOrQFIYwpaSfjtUk0mNqYdLB29fUJ+KUkOZ/zeFvcKWqHqC+k5BVghIc8J0C8HYU0yYMmOIfT0wIdqnwASwahox3a/WZRA6f5vp53aYCF0GAFZQOCCQAQAAMAcAnQEqIAAgAD6VOJpIJaMioTAYDACwEolsAJ0zZRRkSqLyKpkBbALsot1y6D7tuCAFN+VQomPKTqeqHYaP/6AAAP7ysy6PJN9JTHqHgoUsAvp2BI744qPAAh6DJ97Lt3wkXZ+peUAht5np5UpjrZ63Ii9KYtpqWxDvt9Nnu0zvgLUtBRQwk3/3ve7MkrMf2tmlRka/8UtUoBZH7kADL7HSFtYQ3EbSMyz+0gngP5jG9lkYnZoyRlk6zkEJzSzJWKo+0BHYNRj6Fqv9n/gxbgSZezIRlWw8u8QyPbYiglLYp6oeD3+b5dHSMgo5d3a+1rhNCW5n8Nt/YaDvnzzbM4qUsk45pAPpWH6wCHNe6hidyx6I6d6Edu36Cze1rxE/5oTCZd/TxFGICIGV/V2X5j9Nj2b5409nPK0IB6O3nsyi7uvFc5JcTiHvvq918Fu0tnI0RL/CJ9peivRUTFmutJrPZ3dBwl1T+wEOvapE1guikuixL/PFlPSz4xJ4lyPlrfrX3zoiKf/N9ZvuggAAAA=="
   },
   {
    "id": "symbolab",
@@ -9558,7 +9729,8 @@
    "pitfall": "照着步骤抄一遍，考试换个形式还是不会",
    "siteStatus": "ok",
    "site": "https://www.symbolab.com",
-   "icon": "➗"
+   "icon": "➗",
+   "logo": "data:image/webp;base64,UklGRqIBAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSDsAAAABYBtJUqNLChH+62zA1ozLum9FxARYPAvbyxktZKTZfzRF420L6ar8/tvSrPrSFJ3bJ6TJWTjrvnoEAwBWUDggQAEAAJAHAJ0BKiAAIAA+kTiXSCWjIiE39VgAsBIJbACxHzQklxoLsA9ADpG/25cYDHkPMhh9Vb9Z+JH4o97JdHvLx6yVAFEQAAD+2JjNNz658fMXGw3v3eE0ZZK6ZHiv4BH5RPE/QHXf3jfk6maXbrsIwYjBJ9v/l1JntC8DqFQ7/FX/+4OP9tD/5GmkD/duPopz5c3lxM1crf/BA/430qxOjei1WREkvp/s68OGbub+OX/Bm9Kn9/o7sqlUXmoChkf/xKkT0/5rwf6tfymtl/7f8+z9cEEtXJYeuwlm3r9BvbE7ZtDUOCDNmAnajNGvqbzzRQPPkMOqf9UExHAUHlp/NoDB1cf9OF9y7UuKeq006jcacT1J9mDPHfbE2aWkait0B6/PkBl8O5GtBV1eySE+kA5sc4IYKkFj5ZNgZsG1QAAA"
   }
  ],
  "links": {

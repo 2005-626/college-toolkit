@@ -1245,3 +1245,8 @@ body{
 }
 .card .tool-icon{width:30px;height:30px;font-size:17px}
 #dicon{width:38px;height:38px;font-size:22px;vertical-align:middle;margin-right:10px}
+
+/* 真实品牌 logo（内嵌 WebP） */
+.tool-icon.has-logo{overflow:hidden;background:var(--surface);padding:2px}
+.tool-icon.has-logo img{width:100%;height:100%;object-fit:contain;border-radius:6px}
+#dicon.has-logo{padding:4px}

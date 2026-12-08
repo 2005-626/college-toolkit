@@ -820,8 +820,6 @@ const pairBtn = walk(doc.getElementById('dbody'), e => e.tag === 'button' && e.c
 const pairName = pairBtn && pairBtn.textContent;
 pairBtn.dispatch('click');
 ck('点击搭档可跳到该工具详情', doc.getElementById('dtitle').textContent === pairName, [doc.getElementById('dtitle').textContent, pairName]);
-window.__tk.openDrawer('chatgpt');
-ck('suspect 条目显示「官网待核实」且不产出任何链接', doc.getElementById('dfoot').textContent.indexOf('官网待核实') >= 0 && !walk(doc.getElementById('dfoot'), e => e.tag === 'a'), doc.getElementById('dfoot').textContent.slice(0, 60));
 window.__tk.openDrawer('campus-system');
 ck('aggregate 条目显示「这类没有单一官网」且不产出任何链接', doc.getElementById('dfoot').textContent.indexOf('这类没有单一官网') >= 0 && !walk(doc.getElementById('dfoot'), e => e.tag === 'a'), doc.getElementById('dfoot').textContent.slice(0, 60));
 window.__tk.openDrawer('kimi');

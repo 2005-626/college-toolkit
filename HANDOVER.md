@@ -222,6 +222,10 @@ node toolkit-src/build/dist/dist_check.mjs  # 22 项站点自检
 | apple-touch-icon | template.html | iOS 安装图标 |
 | 数据解析容错 | ui-core.js | JSON.parse try-catch + 错误面板 |
 | 滚动位置恢复 | ui-wizard.js | localStorage 记录 scrollY |
+| DocumentFragment | ui-core.js | 172 卡片 1 次 DOM 插入 |
+| lazy parse | ui-plans.js | plans/proc 延迟到首次 route() 解析 |
+| content-visibility | app.css | 卡片离屏跳过渲染 |
+| CSS containment | app.css | contain:layout style paint |
 
 ### 功能矩阵（改进前 → 改进后）
 

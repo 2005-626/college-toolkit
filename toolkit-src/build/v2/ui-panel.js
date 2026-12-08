@@ -169,10 +169,14 @@ function closeDrawer() {
   if (back && back.focus) { try { back.focus(); } catch (e2) {} }
   updateURL();
 }
+function anyModalOpen() { return !!(openId || cmpOpen || boxOpen || stdsOpen || keysOpen); }
 function updateModalState() {
-  var any = openId || cmpOpen || boxOpen || stdsOpen || keysOpen;
+  var any = anyModalOpen();
   if (any) document.body.classList.add('modal-open');
   else document.body.classList.remove('modal-open');
+  // 遮罩状态跟随：任一弹层打开就显示，全关才隐藏
+  var sc = document.getElementById('scrim');
+  if (sc) sc.className = any ? 'scrim on' : 'scrim';
 }
 
 // ---------- 收藏 ----------
@@ -716,7 +720,7 @@ function renderStds() {
 }
 function openStds() {
   renderStds();
-  stdsOpen = true;
+  stdsOpen = true; updateModalState();
   var s = document.getElementById('stdssheet'); if (s) s.className = 'sheet open';
   var sc = document.getElementById('scrim'); if (sc) sc.className = 'scrim on';
 }
@@ -847,6 +851,9 @@ function bindUI() {
   var kb = document.getElementById('keysbtn');
   if (kb) kb.addEventListener('click', openKeys);
   bindTabs();
+  // 点遮罩关闭当前弹层
+  var scrimEl = document.getElementById('scrim');
+  if (scrimEl) scrimEl.addEventListener('click', function () { closeAll(); });
   document.addEventListener('keydown', onKey);
   // 密度切换
   var dt = document.getElementById('density-toggle');

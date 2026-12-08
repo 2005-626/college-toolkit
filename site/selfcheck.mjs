@@ -906,6 +906,15 @@ ck('Esc 关闭快捷键面板', keysSheetEl.className.indexOf('open') < 0 && doc
 window.__tk.openDrawer('obsidian');
 doc.dispatch('keydown', key('Escape'));
 ck('Esc 关闭抽屉并复位遮罩', drawerEl.className === 'drawer' && doc.getElementById('scrim').className === 'scrim', drawerEl.className);
+// 点遮罩关闭弹层 + body.modal-open 同步
+window.__tk.openDrawer('obsidian');
+ck('打开抽屉：遮罩 on + body.modal-open', doc.getElementById('scrim').className.indexOf('on') >= 0 && doc.body.className.indexOf('modal-open') >= 0, [doc.getElementById('scrim').className, doc.body.className]);
+doc.getElementById('scrim').dispatch('click');
+ck('点遮罩关闭抽屉并复位 body', drawerEl.className === 'drawer' && doc.getElementById('scrim').className === 'scrim' && doc.body.className.indexOf('modal-open') < 0, [drawerEl.className, doc.body.className]);
+window.__tk.openStds && window.__tk.openStds();
+ck('打开口径面板同步 body.modal-open', doc.body.className.indexOf('modal-open') >= 0, doc.body.className);
+doc.getElementById('scrim').dispatch('click');
+ck('关闭口径面板后 body 复位', doc.body.className.indexOf('modal-open') < 0, doc.body.className);
 ck('URL 同步写入（可分享/回放）', typeof hist.last === 'string' && /^\/toolkit\.html(\?|$)/.test(hist.last), hist.last);
 ck('深色主题走 CSS 变量（含 data-theme=dark 规则）', html.indexOf(':root[data-theme="dark"]') >= 0);
 // 移动 tab

@@ -320,7 +320,7 @@ var LV_NOTE = { '首选': '首选', '备选': '备选', '特定场景': '特定�
 var DIFF_DOTS = { '低': ['on', 'off', 'off'], '中': ['on', 'on', 'off'], '高': ['on', 'on', 'on'] };
 
 var S = { cat: 'all', q: '', tq: '', f: { p: [], fp: [], fe: [], d: [], m: [], l: [] }, fav: [], cmp: [], wiz: { dev: '', major: '', pref: '', budget: '', ask5: '' }, fold: true, theme: 'auto', combo: '', intent: null, trouble: false };
-var openId = null, boxOpen = false, cmpOpen = false, stdsOpen = false;
+var openId = null, boxOpen = false, cmpOpen = false, stdsOpen = false, keysOpen = false;
 
 // ---------- 首屏意图入口（t38）：三个大按钮 ----------
 var INTENTS = [

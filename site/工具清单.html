@@ -17,6 +17,8 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="工具清单 · 挑工具，不是逛工具">
 <meta name="twitter:description" content="172 件工具、9 大场景，按设备、专业与笔记习惯三步选出你的工具箱。">
+<meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='630'%3E%3Crect width='1200' height='630' fill='%23FAF7F0'/%3E%3Ctext x='60' y='280' font-family='sans-serif' font-size='48' font-weight='bold' fill='%231C1B1A'%3E工具清单%3C/text%3E%3Ctext x='60' y='340' font-family='sans-serif' font-size='28' fill='%233F5B3B'%3E挑工具，不是逛工具%3C/text%3E%3Ctext x='60' y='400' font-family='sans-serif' font-size='20' fill='%235C5651'%3E172 件工具 · 9 大场景%3C/text%3E%3C/svg%3E">
+<meta name="twitter:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='630'%3E%3Crect width='1200' height='630' fill='%23FAF7F0'/%3E%3Ctext x='60' y='280' font-family='sans-serif' font-size='48' font-weight='bold' fill='%231C1B1A'%3E工具清单%3C/text%3E%3Ctext x='60' y='340' font-family='sans-serif' font-size='28' fill='%233F5B3B'%3E挑工具，不是逛工具%3C/text%3E%3C/svg%3E">
 <link rel="canonical" href="">
 <meta name="description" content="工具清单：9 大场景 172 件工具，按设备、专业、笔记习惯与预算帮你挑出 6 件；支持搜索、筛选、收藏、分享图与并排对比，单文件离线可用。">
 <title>工具清单 · 挑工具，不是逛工具</title>
@@ -1101,6 +1103,22 @@ body{-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain}
 @media (prefers-reduced-data:reduce){
   .splash,.skeleton,.card.ready{animation:none!important;transition:none!important}
 }
+
+/* ===== Focus Trap (modal/drawer 打开时背景 inert) ===== */
+body.modal-open .shell{visibility:hidden}
+body.modal-open{overflow:hidden}
+
+/* ===== aria-describedby ===== */
+.qcount{font-size:12px;color:var(--ink2);margin-left:8px;white-space:nowrap}
+
+/* ===== 键盘快捷键参考 ===== */
+.keysheet{width:100%;border-collapse:collapse;font-size:13px}
+.keysheet th,.keysheet td{padding:6px 12px;border-bottom:1px solid var(--line2);text-align:left}
+.keysheet th{color:var(--ink2);font-weight:600;white-space:nowrap;width:120px}
+.keysheet kbd{display:inline-block;padding:2px 8px;border-radius:4px;background:var(--surface2);border:1px solid var(--line);font-family:monospace;font-size:12px}
+
+/* ===== 渐进渲染骨架 ===== */
+.progressive-skeleton{height:60px;border-radius:var(--r-sm);margin:6px 0;background:var(--surface2);animation:skel 1.2s ease infinite}
 </style>
 </head>
 <body>
@@ -1129,7 +1147,7 @@ body{-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain}
         <div class="herobar">
           <label class="search">
             <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8.6" cy="8.6" r="5.6" stroke="currentColor" stroke-width="1.6"/><path d="M13 13l4.2 4.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-            <input id="q" type="search" autocomplete="off" placeholder="搜工具名、用途或场景（按 / 聚焦）" aria-label="搜索工具">
+            <input id="q" type="search" autocomplete="off" aria-label="搜索工具" aria-describedby="qcount" placeholder="搜工具名、用途或场景（按 / 聚焦）">
             <span class="qcount" id="qcount" aria-live="polite" aria-atomic="true"></span>
             <button class="x" id="qclear" type="button" aria-label="清空搜索">×</button>
             <div class="autocomplete" id="autocomplete"></div>
@@ -1602,7 +1620,7 @@ var LV_NOTE = { '首选': '首选', '备选': '备选', '特定场景': '特定�
 var DIFF_DOTS = { '低': ['on', 'off', 'off'], '中': ['on', 'on', 'off'], '高': ['on', 'on', 'on'] };
 
 var S = { cat: 'all', q: '', tq: '', f: { p: [], fp: [], fe: [], d: [], m: [], l: [] }, fav: [], cmp: [], wiz: { dev: '', major: '', pref: '', budget: '', ask5: '' }, fold: true, theme: 'auto', combo: '', intent: null, trouble: false };
-var openId = null, boxOpen = false, cmpOpen = false, stdsOpen = false;
+var openId = null, boxOpen = false, cmpOpen = false, stdsOpen = false, keysOpen = false;
 
 // ---------- 首屏意图入口（t38）：三个大按钮 ----------
 var INTENTS = [
@@ -2203,6 +2221,8 @@ function openDrawer(id, keepFocus) {
   if (!it) return;
   pushRecent(id);
   if (!keepFocus) { try { focusBack = document.activeElement; } catch (e0) { focusBack = null; } }
+  document.body.classList.add('modal-open');
+  if (!keepFocus) { try { focusBack = document.activeElement; } catch (e0) { focusBack = null; } }
   openId = id;
   var dr = document.getElementById('drawer');
   var sc = document.getElementById('scrim');
@@ -2333,8 +2353,14 @@ function closeDrawer() {
   var dr = document.getElementById('drawer'); if (dr) dr.className = 'drawer';
   var sc = document.getElementById('scrim'); if (sc) sc.className = 'scrim';
   focusBack = null;
+  updateModalState();
   if (back && back.focus) { try { back.focus(); } catch (e2) {} }
   updateURL();
+}
+function updateModalState() {
+  var any = openId || cmpOpen || boxOpen || stdsOpen || keysOpen;
+  if (any) document.body.classList.add('modal-open');
+  else document.body.classList.remove('modal-open');
 }
 
 // ---------- 收藏 ----------
@@ -2670,26 +2696,27 @@ function openCompare() {
   renderCompare();
   var s = document.getElementById('cmpsheet'); if (s) s.className = 'sheet open';
   var sc = document.getElementById('scrim'); if (sc) sc.className = 'scrim on';
-  cmpOpen = true;
-  updateURL();
+  cmpOpen = true; updateModalState(); updateURL();
 }
 function closeCompare() {
   cmpOpen = false;
   var s = document.getElementById('cmpsheet'); if (s) s.className = 'sheet';
   var sc = document.getElementById('scrim');
   if (sc && !openId && !boxOpen) sc.className = 'scrim';
+  updateModalState();
 }
 function openBox() {
   renderBox();
   var s = document.getElementById('boxsheet'); if (s) s.className = 'sheet open';
   var sc = document.getElementById('scrim'); if (sc) sc.className = 'scrim on';
-  boxOpen = true;
+  boxOpen = true; updateModalState();
 }
 function closeBox() {
   boxOpen = false;
   var s = document.getElementById('boxsheet'); if (s) s.className = 'sheet';
   var sc = document.getElementById('scrim');
   if (sc && !openId && !cmpOpen) sc.className = 'scrim';
+  updateModalState();
 }
 function closeAll() { closeDrawer(); closeCompare(); closeBox(); closeKeys(); closeStds(); }
 function applyTheme() {
@@ -2731,6 +2758,13 @@ function onKey(ev) {
     if (ev.key === 'ArrowDown') { kbdFocus(1); if (ev.preventDefault) ev.preventDefault(); return; }
     if (ev.key === 'ArrowUp') { kbdFocus(-1); if (ev.preventDefault) ev.preventDefault(); return; }
     if (ev.key === 'Enter') { kbdOpen(); return; }
+    // 单键快捷
+    if (ev.ctrlKey || ev.metaKey || ev.altKey) return;
+    if (ev.key === 'g' || ev.key === 'G') { if (typeof navTo === 'function') navTo('#/tools'); return; }
+    if (ev.key === 'f' || ev.key === 'F') { openBox(); return; }
+    if (ev.key === 'c' || ev.key === 'C') { openCompare(); return; }
+    if (ev.key === 'd' || ev.key === 'D') { S_density = S_density === 'standard' ? 'compact' : 'standard'; renderDensity(); return; }
+    if (ev.key === 't' || ev.key === 'T') { cycleTheme(); return; }
   }
   if (ev.key === 'Escape') closeAll();
 }
@@ -2812,20 +2846,40 @@ function openShare() {
 }
 
 // ---------- 快捷键面板 ----------
-var KEYS = [['/', '聚焦搜索框'], ['?', '打开 / 收起这个面板'], ['Esc', '关闭抽屉、对比与面板'], ['Enter', '打开当前聚焦的卡片'], ['Tab', '在卡片之间移动焦点']];
+var KEYS = [
+  ['/', '聚焦搜索框'],
+  ['?', '打开 / 收起快捷键面板'],
+  ['Esc', '关闭抽屉、对比与面板'],
+  ['Enter', '打开当前聚焦的卡片 / 确认自动补全'],
+  ['Tab', '在卡片之间移动焦点'],
+  ['↑ / ↓', '在卡片间移动焦点（高亮描边）'],
+  ['↑ / ↓ (搜索时)', '在自动补全列表中选择'],
+  ['Space', '展开 / 收起筛选条'],
+  ['G', '回到工具清单'],
+  ['F', '打开我的工具箱'],
+  ['C', '打开并排对比'],
+  ['D', '切换标准 / 紧凑密度'],
+  ['T', '切换主题（浅色 / 深色 / 跟随系统）'],
+  ['/', '搜索（再次按下聚焦搜索框）']
+];
 function renderKeys() {
   var box = document.getElementById('keysbody');
   if (!box) return;
   clear(box);
-  var dl = E('dl', 'keylist');
+  var table = E('table', 'keysheet');
+  var thead = E('thead'); var hr = E('tr');
+  add(hr, E('th', null, '按键')); add(hr, E('th', null, '做什么'));
+  add(thead, hr); add(table, thead);
+  var tb = E('tbody');
   KEYS.forEach(function (p) {
-    var row = E('div', 'keyrow');
-    add(row, E('kbd', null, p[0]));
-    add(row, E('span', null, p[1]));
-    add(dl, row);
+    var tr = E('tr');
+    var td1 = E('td'); add(td1, E('kbd', null, p[0])); add(tr, td1);
+    add(tr, E('td', null, p[1]));
+    add(tb, tr);
   });
-  add(box, dl);
-  add(box, E('p', 'boxempty', '清单里的每个工具都能用键盘走完：Tab 到卡片、Enter 展开、Esc 关闭。'));
+  add(table, tb);
+  add(box, table);
+  add(box, E('p', 'boxempty', '清单里的每个工具都能用键盘走完：Tab 到卡片、↑↓ 移动焦点、Enter 展开、Esc 关闭。'));
 }
 // ---------- 口径抽屉（t94）：左栏版本行点开 ----------
 function renderStds() {
@@ -2859,16 +2913,20 @@ function closeStds() {
   var s = document.getElementById('stdssheet'); if (s) s.className = 'sheet';
   var sc = document.getElementById('scrim');
   if (sc && !openId && !cmpOpen && !boxOpen) sc.className = 'scrim';
+  updateModalState();
 }
 function openKeys() {
   renderKeys();
   var s = document.getElementById('keyssheet'); if (s) s.className = 'sheet open';
   var sc = document.getElementById('scrim'); if (sc) sc.className = 'scrim on';
+  keysOpen = true; updateModalState();
 }
 function closeKeys() {
+  keysOpen = false;
   var s = document.getElementById('keyssheet'); if (s) s.className = 'sheet';
   var sc = document.getElementById('scrim');
   if (sc && !openId && !cmpOpen && !boxOpen) sc.className = 'scrim';
+  updateModalState();
 }
 
 // ---------- 移动端底部 tab ----------

@@ -1078,3 +1078,19 @@ body{-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain}
 @media (prefers-reduced-data:reduce){
   .splash,.skeleton,.card.ready{animation:none!important;transition:none!important}
 }
+
+/* ===== Focus Trap (modal/drawer 打开时背景 inert) ===== */
+body.modal-open .shell{visibility:hidden}
+body.modal-open{overflow:hidden}
+
+/* ===== aria-describedby ===== */
+.qcount{font-size:12px;color:var(--ink2);margin-left:8px;white-space:nowrap}
+
+/* ===== 键盘快捷键参考 ===== */
+.keysheet{width:100%;border-collapse:collapse;font-size:13px}
+.keysheet th,.keysheet td{padding:6px 12px;border-bottom:1px solid var(--line2);text-align:left}
+.keysheet th{color:var(--ink2);font-weight:600;white-space:nowrap;width:120px}
+.keysheet kbd{display:inline-block;padding:2px 8px;border-radius:4px;background:var(--surface2);border:1px solid var(--line);font-family:monospace;font-size:12px}
+
+/* ===== 渐进渲染骨架 ===== */
+.progressive-skeleton{height:60px;border-radius:var(--r-sm);margin:6px 0;background:var(--surface2);animation:skel 1.2s ease infinite}

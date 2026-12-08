@@ -33,6 +33,8 @@ function openDrawer(id, keepFocus) {
   if (!it) return;
   pushRecent(id);
   if (!keepFocus) { try { focusBack = document.activeElement; } catch (e0) { focusBack = null; } }
+  document.body.classList.add('modal-open');
+  if (!keepFocus) { try { focusBack = document.activeElement; } catch (e0) { focusBack = null; } }
   openId = id;
   var dr = document.getElementById('drawer');
   var sc = document.getElementById('scrim');
@@ -163,8 +165,14 @@ function closeDrawer() {
   var dr = document.getElementById('drawer'); if (dr) dr.className = 'drawer';
   var sc = document.getElementById('scrim'); if (sc) sc.className = 'scrim';
   focusBack = null;
+  updateModalState();
   if (back && back.focus) { try { back.focus(); } catch (e2) {} }
   updateURL();
+}
+function updateModalState() {
+  var any = openId || cmpOpen || boxOpen || stdsOpen || keysOpen;
+  if (any) document.body.classList.add('modal-open');
+  else document.body.classList.remove('modal-open');
 }
 
 // ---------- 收藏 ----------
@@ -500,26 +508,27 @@ function openCompare() {
   renderCompare();
   var s = document.getElementById('cmpsheet'); if (s) s.className = 'sheet open';
   var sc = document.getElementById('scrim'); if (sc) sc.className = 'scrim on';
-  cmpOpen = true;
-  updateURL();
+  cmpOpen = true; updateModalState(); updateURL();
 }
 function closeCompare() {
   cmpOpen = false;
   var s = document.getElementById('cmpsheet'); if (s) s.className = 'sheet';
   var sc = document.getElementById('scrim');
   if (sc && !openId && !boxOpen) sc.className = 'scrim';
+  updateModalState();
 }
 function openBox() {
   renderBox();
   var s = document.getElementById('boxsheet'); if (s) s.className = 'sheet open';
   var sc = document.getElementById('scrim'); if (sc) sc.className = 'scrim on';
-  boxOpen = true;
+  boxOpen = true; updateModalState();
 }
 function closeBox() {
   boxOpen = false;
   var s = document.getElementById('boxsheet'); if (s) s.className = 'sheet';
   var sc = document.getElementById('scrim');
   if (sc && !openId && !cmpOpen) sc.className = 'scrim';
+  updateModalState();
 }
 function closeAll() { closeDrawer(); closeCompare(); closeBox(); closeKeys(); closeStds(); }
 function applyTheme() {
@@ -561,6 +570,13 @@ function onKey(ev) {
     if (ev.key === 'ArrowDown') { kbdFocus(1); if (ev.preventDefault) ev.preventDefault(); return; }
     if (ev.key === 'ArrowUp') { kbdFocus(-1); if (ev.preventDefault) ev.preventDefault(); return; }
     if (ev.key === 'Enter') { kbdOpen(); return; }
+    // 单键快捷
+    if (ev.ctrlKey || ev.metaKey || ev.altKey) return;
+    if (ev.key === 'g' || ev.key === 'G') { if (typeof navTo === 'function') navTo('#/tools'); return; }
+    if (ev.key === 'f' || ev.key === 'F') { openBox(); return; }
+    if (ev.key === 'c' || ev.key === 'C') { openCompare(); return; }
+    if (ev.key === 'd' || ev.key === 'D') { S_density = S_density === 'standard' ? 'compact' : 'standard'; renderDensity(); return; }
+    if (ev.key === 't' || ev.key === 'T') { cycleTheme(); return; }
   }
   if (ev.key === 'Escape') closeAll();
 }
@@ -642,20 +658,40 @@ function openShare() {
 }
 
 // ---------- 快捷键面板 ----------
-var KEYS = [['/', '聚焦搜索框'], ['?', '打开 / 收起这个面板'], ['Esc', '关闭抽屉、对比与面板'], ['Enter', '打开当前聚焦的卡片'], ['Tab', '在卡片之间移动焦点']];
+var KEYS = [
+  ['/', '聚焦搜索框'],
+  ['?', '打开 / 收起快捷键面板'],
+  ['Esc', '关闭抽屉、对比与面板'],
+  ['Enter', '打开当前聚焦的卡片 / 确认自动补全'],
+  ['Tab', '在卡片之间移动焦点'],
+  ['↑ / ↓', '在卡片间移动焦点（高亮描边）'],
+  ['↑ / ↓ (搜索时)', '在自动补全列表中选择'],
+  ['Space', '展开 / 收起筛选条'],
+  ['G', '回到工具清单'],
+  ['F', '打开我的工具箱'],
+  ['C', '打开并排对比'],
+  ['D', '切换标准 / 紧凑密度'],
+  ['T', '切换主题（浅色 / 深色 / 跟随系统）'],
+  ['/', '搜索（再次按下聚焦搜索框）']
+];
 function renderKeys() {
   var box = document.getElementById('keysbody');
   if (!box) return;
   clear(box);
-  var dl = E('dl', 'keylist');
+  var table = E('table', 'keysheet');
+  var thead = E('thead'); var hr = E('tr');
+  add(hr, E('th', null, '按键')); add(hr, E('th', null, '做什么'));
+  add(thead, hr); add(table, thead);
+  var tb = E('tbody');
   KEYS.forEach(function (p) {
-    var row = E('div', 'keyrow');
-    add(row, E('kbd', null, p[0]));
-    add(row, E('span', null, p[1]));
-    add(dl, row);
+    var tr = E('tr');
+    var td1 = E('td'); add(td1, E('kbd', null, p[0])); add(tr, td1);
+    add(tr, E('td', null, p[1]));
+    add(tb, tr);
   });
-  add(box, dl);
-  add(box, E('p', 'boxempty', '清单里的每个工具都能用键盘走完：Tab 到卡片、Enter 展开、Esc 关闭。'));
+  add(table, tb);
+  add(box, table);
+  add(box, E('p', 'boxempty', '清单里的每个工具都能用键盘走完：Tab 到卡片、↑↓ 移动焦点、Enter 展开、Esc 关闭。'));
 }
 // ---------- 口径抽屉（t94）：左栏版本行点开 ----------
 function renderStds() {
@@ -689,16 +725,20 @@ function closeStds() {
   var s = document.getElementById('stdssheet'); if (s) s.className = 'sheet';
   var sc = document.getElementById('scrim');
   if (sc && !openId && !cmpOpen && !boxOpen) sc.className = 'scrim';
+  updateModalState();
 }
 function openKeys() {
   renderKeys();
   var s = document.getElementById('keyssheet'); if (s) s.className = 'sheet open';
   var sc = document.getElementById('scrim'); if (sc) sc.className = 'scrim on';
+  keysOpen = true; updateModalState();
 }
 function closeKeys() {
+  keysOpen = false;
   var s = document.getElementById('keyssheet'); if (s) s.className = 'sheet';
   var sc = document.getElementById('scrim');
   if (sc && !openId && !cmpOpen && !boxOpen) sc.className = 'scrim';
+  updateModalState();
 }
 
 // ---------- 移动端底部 tab ----------

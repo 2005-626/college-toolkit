@@ -202,6 +202,15 @@ node toolkit-src/build/dist/dist_check.mjs  # 22 项站点自检
 | 空状态智能建议 | ui-core.js | 无结果时显示 6 个常见需求入口 |
 | 打印增强 | app.css | 隐藏交互元素, 卡片双列, 避免分页断裂 |
 | 筛选计数 badge | app.css | chip 显示命中数 |
+| JSON-LD 结构化数据 | template.html | schema.org WebApplication |
+| Open Graph + Twitter | template.html | 单文件内 OG/Twitter meta |
+| 密度切换 | ui-core.js + template.html | 标准/紧凑两种卡片密度 |
+| Toast 堆叠 | ui-panel.js | 多条 toast 同时显示 |
+| Swipe 手势 | ui-core.js | 移动端左滑打开详情 |
+| 列数自适应 | app.css | auto-fill minmax(280px,1fr) |
+| 数据导出 | ui-core.js + ui-panel.js | JSON/CSV 导出筛选结果 |
+| localStorage 容错 | ui-core.js | safeLS 统一入口 |
+| prefers-reduced-data | app.css | 低流量模式禁用动画 |
 
 ### 功能矩阵（改进前 → 改进后）
 

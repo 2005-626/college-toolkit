@@ -1097,8 +1097,6 @@ body{-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain}
 .export-bar button{padding:6px 14px;border-radius:var(--r-sm);border:1px solid var(--line);background:var(--surface);color:var(--ink2);font-size:12px;cursor:pointer}
 .export-bar button:hover{border-color:var(--accent);color:var(--accent)}
 
-/* ===== 焦点陷阱遮罩 ===== */
-.scrim.on ~ .drawer,.scrim.on ~ .sheet{box-shadow:0 0 0 9999px rgba(0,0,0,.3)}
 
 /* ===== prefers-reduced-data ===== */
 @media (prefers-reduced-data:reduce){
@@ -1106,7 +1104,6 @@ body{-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain}
 }
 
 /* ===== Focus Trap (modal/drawer 打开时背景 inert) ===== */
-body.modal-open .shell{visibility:hidden}
 body.modal-open{overflow:hidden}
 
 /* ===== aria-describedby ===== */

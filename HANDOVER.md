@@ -1,6 +1,6 @@
 # 接手报告 · college-toolkit (src 分支)
 
-> 接手时间：2026-12-08 18:15 · 修复时间：2026-12-08 18:17 · 基线版本 v15 · 172 件工具 · 367/367 自检全绿 · dist 22/22 全绿
+> 接手时间：2026-12-08 18:15 · 修复时间：2026-12-08 18:55 · 基线版本 v15 · 172 件工具 · 367/367 自检全绿 · dist 23/23 全绿
 
 ---
 
@@ -174,7 +174,42 @@ node toolkit-src/build/dist/dist_check.mjs  # 22 项站点自检
 
 ---
 
-## 八、数据规模
+## 八、网站质量提升（对标最佳实践）
+
+### 本次新增功能
+
+| 功能 | 文件 | 说明 |
+|---|---|---|
+| PWA manifest | template.html | inline data URI，声明名称/图标/主题色/display |
+| Service Worker | dist/sw.js | 离线优先缓存策略，dist 版自动注册 |
+| 触摸优化 | app.css | touch-action / -webkit-tap-highlight / user-select / overscroll |
+| prefers-reduced-motion | app.css | 禁用动画与过渡（无障碍） |
+| 错误边界 | ui-core.js | window.onerror + unhandledrejection 全局捕获 |
+| 离线检测 | ui-core.js | navigator.onLine + 离线提示条 |
+| 骨架屏 | template.html + ui-wizard.js | 首次加载过渡动画，boot 后移除 |
+| PWA 安装提示 | ui-core.js | beforeinstallprompt 自定义 UI |
+
+### 功能矩阵（改进前 → 改进后）
+
+| 功能 | 改进前 | 改进后 |
+|---|---|---|
+| PWA manifest | ❌ | ✅ inline data URI |
+| Service Worker | ❌ | ✅ sw.js 离线优先 |
+| 触摸优化 | ❌ | ✅ touch-action + tap-highlight |
+| prefers-reduced-motion | ❌ | ✅ 禁用动画 |
+| 错误边界 | ❌ | ✅ 全局捕获 |
+| 离线检测 | ❌ | ✅ 提示条 |
+| 骨架屏 | ❌ | ✅ 首次加载过渡 |
+| PWA 安装 | ❌ | ✅ 自定义 UI |
+| 响应式断点 | ✅ | ✅ 719/899/1023/1099 |
+| 无障碍 skip-link | ✅ | ✅ |
+| aria-live | ✅ | ✅ |
+| prefers-color-scheme | ✅ | ✅ |
+| 搜索/筛选/收藏/对比 | ✅ | ✅ |
+| 五问向导 | ✅ | ✅ |
+| 深链路由 | ✅ | ✅ |
+| 快捷键 | ✅ | ✅ |
+| 分享图 | ✅ | ✅ |
 
 | 数据 | 数量 | 大小 |
 |---|---|---|

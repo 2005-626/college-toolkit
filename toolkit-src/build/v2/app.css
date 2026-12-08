@@ -927,3 +927,40 @@ body{-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain}
 .pwa-install{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);z-index:150;display:flex;gap:12px;align-items:center;padding:12px 18px;border-radius:var(--radius);background:var(--surface);box-shadow:0 8px 32px rgba(0,0,0,.18);font-size:14px}
 .pwa-install button{padding:6px 16px;border-radius:var(--r-sm);border:0;background:var(--accent);color:#fff;font:inherit;font-size:13px;cursor:pointer}
 .pwa-install .dismiss{border:1px solid var(--line);background:var(--surface2);color:var(--ink2)}
+
+/* ===== 启动特效 ===== */
+/* 品牌闪屏 */
+.splash{position:fixed;inset:0;z-index:999;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .5s ease,visibility .5s}
+.splash.hide{opacity:0;visibility:hidden;pointer-events:none}
+.splash-logo{width:56px;height:56px;border-radius:14px;background:var(--accent);display:flex;align-items:center;justify-content:center;font-size:28px;color:#fff;animation:splash-pulse 1s ease infinite}
+.splash-title{margin-top:18px;font:600 20px/1 Georgia,"Songti SC",serif;color:var(--ink);letter-spacing:.04em}
+.splash-sub{margin-top:6px;font-size:13px;color:var(--ink2)}
+.splash-bar{margin-top:20px;width:120px;height:3px;border-radius:2px;background:var(--line);overflow:hidden}
+.splash-bar::after{content:'';display:block;height:100%;width:40%;background:var(--accent);border-radius:2px;animation:splash-bar 1s ease infinite}
+@keyframes splash-pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.08);opacity:.85}}
+@keyframes splash-bar{0%{transform:translateX(-100%)}100%{transform:translateX(350%)}}
+
+/* Hero 交错入场 */
+.hero{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.hero.ready{opacity:1;transform:none}
+.hero .herobar{opacity:0;transform:translateY(12px);transition:opacity .5s ease .15s,transform .5s ease .15s}
+.hero.ready .herobar{opacity:1;transform:none}
+.hero .intents{opacity:0;transform:translateY(12px);transition:opacity .5s ease .3s,transform .5s ease .3s}
+.hero.ready .intents{opacity:1;transform:none}
+
+/* 卡片瀑布入场 */
+.card{opacity:0;transform:translateY(14px);transition:opacity .4s ease,transform .4s ease}
+.card.ready{opacity:1;transform:none}
+/* 卡片 hover 微浮 */
+.card.ready:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(28,27,26,.12);transition:transform .2s ease,box-shadow .2s ease}
+@media (prefers-color-scheme: dark){
+  .card.ready:hover{box-shadow:0 10px 28px rgba(0,0,0,.4)}
+}
+
+/* 视图切换过渡 */
+.view-fade{animation:viewIn .35s ease}
+@keyframes viewIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* 滚动揭示 */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .5s ease,transform .5s ease}
+.reveal.in{opacity:1;transform:none}

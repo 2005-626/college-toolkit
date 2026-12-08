@@ -941,9 +941,52 @@ body{-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain}
 .pwa-install{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);z-index:150;display:flex;gap:12px;align-items:center;padding:12px 18px;border-radius:var(--radius);background:var(--surface);box-shadow:0 8px 32px rgba(0,0,0,.18);font-size:14px}
 .pwa-install button{padding:6px 16px;border-radius:var(--r-sm);border:0;background:var(--accent);color:#fff;font:inherit;font-size:13px;cursor:pointer}
 .pwa-install .dismiss{border:1px solid var(--line);background:var(--surface2);color:var(--ink2)}
+
+/* ===== 启动特效 ===== */
+/* 品牌闪屏 */
+.splash{position:fixed;inset:0;z-index:999;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .5s ease,visibility .5s}
+.splash.hide{opacity:0;visibility:hidden;pointer-events:none}
+.splash-logo{width:56px;height:56px;border-radius:14px;background:var(--accent);display:flex;align-items:center;justify-content:center;font-size:28px;color:#fff;animation:splash-pulse 1s ease infinite}
+.splash-title{margin-top:18px;font:600 20px/1 Georgia,"Songti SC",serif;color:var(--ink);letter-spacing:.04em}
+.splash-sub{margin-top:6px;font-size:13px;color:var(--ink2)}
+.splash-bar{margin-top:20px;width:120px;height:3px;border-radius:2px;background:var(--line);overflow:hidden}
+.splash-bar::after{content:'';display:block;height:100%;width:40%;background:var(--accent);border-radius:2px;animation:splash-bar 1s ease infinite}
+@keyframes splash-pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.08);opacity:.85}}
+@keyframes splash-bar{0%{transform:translateX(-100%)}100%{transform:translateX(350%)}}
+
+/* Hero 交错入场 */
+.hero{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.hero.ready{opacity:1;transform:none}
+.hero .herobar{opacity:0;transform:translateY(12px);transition:opacity .5s ease .15s,transform .5s ease .15s}
+.hero.ready .herobar{opacity:1;transform:none}
+.hero .intents{opacity:0;transform:translateY(12px);transition:opacity .5s ease .3s,transform .5s ease .3s}
+.hero.ready .intents{opacity:1;transform:none}
+
+/* 卡片瀑布入场 */
+.card{opacity:0;transform:translateY(14px);transition:opacity .4s ease,transform .4s ease}
+.card.ready{opacity:1;transform:none}
+/* 卡片 hover 微浮 */
+.card.ready:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(28,27,26,.12);transition:transform .2s ease,box-shadow .2s ease}
+@media (prefers-color-scheme: dark){
+  .card.ready:hover{box-shadow:0 10px 28px rgba(0,0,0,.4)}
+}
+
+/* 视图切换过渡 */
+.view-fade{animation:viewIn .35s ease}
+@keyframes viewIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* 滚动揭示 */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .5s ease,transform .5s ease}
+.reveal.in{opacity:1;transform:none}
 </style>
 </head>
 <body>
+<div class="splash" id="splash">
+  <div class="splash-logo">📋</div>
+  <div class="splash-title">工具清单</div>
+  <div class="splash-sub">挑工具，不是逛工具</div>
+  <div class="splash-bar"></div>
+</div>
 <a class="skip" href="#main">跳到工具列表</a>
 <div class="sr-only" id="liveroute" aria-live="polite" aria-atomic="true"></div>
 <div class="shell">
@@ -1139,6 +1182,50 @@ function setupOffline() {
   update();
 }
 setupOffline();
+
+// ---------- 启动特效 ----------
+function setupEntrance() {
+  // 1. 品牌闪屏：600ms 后淡出
+  var splash = document.getElementById('splash');
+  if (splash) {
+    setTimeout(function () {
+      splash.classList.add('hide');
+      setTimeout(function () { if (splash.parentNode) splash.parentNode.removeChild(splash); }, 600);
+    }, 600);
+  }
+  // 2. Hero 交错入场
+  try {
+    var hero = document.querySelector ? document.querySelector('.hero') : null;
+    if (hero) setTimeout(function () { hero.classList.add('ready'); }, 200);
+  } catch (e) {}
+  // 3. 卡片瀑布入场（首次渲染后 stagger）
+  var firstRender = true;
+  var _renderGrid = renderGrid;
+  renderGrid = function () {
+    _renderGrid();
+    try {
+      var cards = document.querySelectorAll ? document.querySelectorAll('#grid .card') : [];
+      if (firstRender) {
+        firstRender = false;
+        for (var i = 0; i < cards.length; i++) {
+          (function (c, idx) { setTimeout(function () { c.classList.add('ready'); }, idx * 30); })(cards[i], i);
+        }
+      } else {
+        for (var j = 0; j < cards.length; j++) { cards[j].classList.add('ready'); }
+      }
+    } catch (e) {}
+  };
+  // 4. 滚动揭示
+  try {
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+      }, { threshold: 0.15 });
+      var reveals = document.querySelectorAll ? document.querySelectorAll('.reveal') : [];
+      for (var k = 0; k < reveals.length; k++) { io.observe(reveals[k]); }
+    }
+  } catch (e) {}
+}
 
 // ---------- PWA 安装提示 ----------
 var pwaDeferred = null;
@@ -3232,6 +3319,7 @@ function bindWizard() {
 
 // ---------- 启动 ----------
 function boot() {
+  if (typeof setupEntrance === 'function') setupEntrance();
   readFav();
   if (typeof readPlanFav === 'function') readPlanFav();
   readURL();
@@ -3401,10 +3489,11 @@ function navTo(h) {
 }
 function showView(v) {
   var map = { tools: 'main', handbook: 'view-handbook', majors: 'view-majors', tasks: 'view-tasks', process: 'view-process', free: 'view-free', box: 'view-box' };
+  var shownId = map[v] || 'main';
   Object.keys(map).forEach(function (k) {
     var n = document.getElementById(map[k]);
     if (!n) return;
-    if (k === v) { n.removeAttribute('hidden'); if (n.style) n.style.display = ''; }
+    if (k === v) { n.removeAttribute('hidden'); if (n.style) n.style.display = ''; n.classList.remove('view-fade'); void n.offsetWidth; n.classList.add('view-fade'); }
     else { n.setAttribute('hidden', ''); if (n.style) n.style.display = 'none'; }
   });
 }

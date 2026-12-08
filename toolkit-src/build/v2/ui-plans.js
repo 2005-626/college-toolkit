@@ -110,10 +110,11 @@ function navTo(h) {
 }
 function showView(v) {
   var map = { tools: 'main', handbook: 'view-handbook', majors: 'view-majors', tasks: 'view-tasks', process: 'view-process', free: 'view-free', box: 'view-box' };
+  var shownId = map[v] || 'main';
   Object.keys(map).forEach(function (k) {
     var n = document.getElementById(map[k]);
     if (!n) return;
-    if (k === v) { n.removeAttribute('hidden'); if (n.style) n.style.display = ''; }
+    if (k === v) { n.removeAttribute('hidden'); if (n.style) n.style.display = ''; n.classList.remove('view-fade'); void n.offsetWidth; n.classList.add('view-fade'); }
     else { n.setAttribute('hidden', ''); if (n.style) n.style.display = 'none'; }
   });
 }

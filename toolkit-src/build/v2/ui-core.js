@@ -31,6 +31,50 @@ function setupOffline() {
 }
 setupOffline();
 
+// ---------- 启动特效 ----------
+function setupEntrance() {
+  // 1. 品牌闪屏：600ms 后淡出
+  var splash = document.getElementById('splash');
+  if (splash) {
+    setTimeout(function () {
+      splash.classList.add('hide');
+      setTimeout(function () { if (splash.parentNode) splash.parentNode.removeChild(splash); }, 600);
+    }, 600);
+  }
+  // 2. Hero 交错入场
+  try {
+    var hero = document.querySelector ? document.querySelector('.hero') : null;
+    if (hero) setTimeout(function () { hero.classList.add('ready'); }, 200);
+  } catch (e) {}
+  // 3. 卡片瀑布入场（首次渲染后 stagger）
+  var firstRender = true;
+  var _renderGrid = renderGrid;
+  renderGrid = function () {
+    _renderGrid();
+    try {
+      var cards = document.querySelectorAll ? document.querySelectorAll('#grid .card') : [];
+      if (firstRender) {
+        firstRender = false;
+        for (var i = 0; i < cards.length; i++) {
+          (function (c, idx) { setTimeout(function () { c.classList.add('ready'); }, idx * 30); })(cards[i], i);
+        }
+      } else {
+        for (var j = 0; j < cards.length; j++) { cards[j].classList.add('ready'); }
+      }
+    } catch (e) {}
+  };
+  // 4. 滚动揭示
+  try {
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+      }, { threshold: 0.15 });
+      var reveals = document.querySelectorAll ? document.querySelectorAll('.reveal') : [];
+      for (var k = 0; k < reveals.length; k++) { io.observe(reveals[k]); }
+    }
+  } catch (e) {}
+}
+
 // ---------- PWA 安装提示 ----------
 var pwaDeferred = null;
 function setupPWAInstall() {

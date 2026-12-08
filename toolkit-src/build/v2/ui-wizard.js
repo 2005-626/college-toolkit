@@ -744,6 +744,7 @@ function bindWizard() {
 
 // ---------- 启动 ----------
 function boot() {
+  if (typeof setupEntrance === 'function') setupEntrance();
   readFav();
   if (typeof readPlanFav === 'function') readPlanFav();
   readURL();

@@ -2,7 +2,7 @@ import fs from 'node:fs';
 const SITE = process.env.SITE_URL || 'https://toolkit.example.com';
 
 const svg = [
-  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="site">',
+  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="工具清单">',
   '  <rect width="64" height="64" rx="14" fill="#FAF7F0"/>',
   '  <rect x="11" y="13" width="19" height="38" rx="4" fill="#E4682A"/>',
   '  <rect x="34" y="13" width="19" height="38" rx="4" fill="#3F5B3B"/>',
@@ -63,7 +63,7 @@ const nf = [
   '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">',
   '<meta name="viewport" content="width=device-width, initial-scale=1">',
   '<meta name="robots" content="noindex">',
-  '<title>页面没找到 · site</title>',
+  '<title>页面没找到 · 工具清单</title>',
   '<link rel="icon" href="favicon.svg" type="image/svg+xml">',
   '<style>',
   ':root{color-scheme:light dark}',

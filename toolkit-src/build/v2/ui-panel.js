@@ -174,7 +174,7 @@ function boxMarkdown() {
     if (it.pairing && it.pairing.length) lines.push('   - 搭档：' + pairNames(it));
     if (it.site) lines.push('   - 官网：' + it.site);
   });
-  lines.push('', '> 来自《site》单文件网页版。免费口径：个人版／教育版分开，价格与额度以官网为准。');
+  lines.push('', '> 来自《工具清单》单文件网页版。免费口径：个人版／教育版分开，价格与额度以官网为准。');
   return lines.join('\n');
 }
 function renderBox() {
@@ -299,7 +299,7 @@ function boxPlainText() {
     var it = BYID[id];
     out.push((i + 1) + '. ' + it.name + ' — ' + (it.positioning || '') + '（' + freeLine(it) + '）');
   });
-  out.push('', '来自《site》单文件网页版 · 免费口径与价格以官网为准');
+  out.push('', '来自《工具清单》单文件网页版 · 免费口径与价格以官网为准');
   return out.join('\n');
 }
 function parseShareIds(str) {
@@ -555,7 +555,7 @@ function shareData() {
     title: '我的大学生工具组合',
     sub: items.length + ' 件 · 从 8 大场景里挑出来的',
     items: items,
-    foot: 'site · 单文件网页版 · 免费口径与价格以官网为准'
+    foot: '工具清单 · 单文件网页版 · 免费口径与价格以官网为准'
   };
 }
 function drawShare(cv, d) {

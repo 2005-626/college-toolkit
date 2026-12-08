@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  push:
+    branches: [src]
+  pull_request:
+    branches: [src]
+
+jobs:
+  build-and-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Python deps
+        run: pip install -r requirements.txt
+
+      - name: Build
+        run: node toolkit-src/build/v2/build.mjs
+
+      - name: Selfcheck (367 items)
+        run: node site/selfcheck.mjs
+
+      - name: Dist (4 steps)
+        run: |
+          node toolkit-src/build/dist/dist.mjs
+          python toolkit-src/build/dist/og.py
+          node toolkit-src/build/dist/extras.mjs
+          node toolkit-src/build/dist/dist_check.mjs
+
+      - name: Upload artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-dist
+          path: |
+            site/工具清单.html
+            site/tools.json
+            site/dist/
+          retention-days: 7

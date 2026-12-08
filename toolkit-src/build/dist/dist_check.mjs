@@ -79,13 +79,18 @@ ck('description / og:description / twitter:description / og:image:alt 的「N �
 // 旧版件数拆开拼，避免本脚本自身出现该字面量（脚本要能被「无旧计数」规则扫过）
 const LEGACY_N = ['1', '12'].join('');
 ck('dist/index.html 全文不含旧计数「' + LEGACY_N + ' 件」', idx.indexOf(LEGACY_N + ' 件') < 0, (idx.match(/\d+\s*件/g) || []).join(','));
-const ogJson = JSON.parse(fs.readFileSync('site/dist/assets/og.json', 'utf8'));
-ck('assets/og.json 的 items / tasks 与 tools.json 一致', ogJson.items === N && ogJson.tasks === NT,
-  JSON.stringify({ ogItems: ogJson.items, ogTasks: ogJson.tasks, toolsItems: N, toolsTasks: NT }));
-const plansBlk = JSON.parse(idx.match(/<script id="plans" type="application\/json">([\s\S]*?)<\/script>/)[1]);
-ck('assets/og.json 的 plans / majors 与 #plans 数据块一致',
-  ogJson.plans === plansBlk.handbook.length && ogJson.majors === plansBlk.majors.length,
-  JSON.stringify({ ogPlans: ogJson.plans, ogMajors: ogJson.majors, blkPlans: plansBlk.handbook.length, blkMajors: plansBlk.majors.length }));
+const ogJsonPath = 'site/dist/assets/og.json';
+if (!fs.existsSync(ogJsonPath)) {
+  ck('og.json 存在（og.py 已运行）', false, 'og.json not found — run og.py before dist_check');
+} else {
+  const ogJson = JSON.parse(fs.readFileSync(ogJsonPath, 'utf8'));
+  ck('assets/og.json 的 items / tasks 与 tools.json 一致', ogJson.items === N && ogJson.tasks === NT,
+    JSON.stringify({ ogItems: ogJson.items, ogTasks: ogJson.tasks, toolsItems: N, toolsTasks: NT }));
+  const plansBlk = JSON.parse(idx.match(/<script id="plans" type="application\/json">([\s\S]*?)<\/script>/)[1]);
+  ck('assets/og.json 的 plans / majors 与 #plans 数据块一致',
+    ogJson.plans === plansBlk.handbook.length && ogJson.majors === plansBlk.majors.length,
+    JSON.stringify({ ogPlans: ogJson.plans, ogMajors: ogJson.majors, blkPlans: plansBlk.handbook.length, blkMajors: plansBlk.majors.length }));
+}
 
 // 9 favicon
 const svg = fs.readFileSync('site/dist/favicon.svg', 'utf8');

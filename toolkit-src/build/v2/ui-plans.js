@@ -1296,7 +1296,7 @@ function taskMarkdown(t) {
   }
   if ((t.pitfalls || []).length) { out.push(''); out.push('## 坑'); t.pitfalls.forEach(function (x) { out.push('- ' + x); }); }
   out.push('');
-  out.push('> 来自《site》网页版 · ' + (t.group === 'life' ? '生活手册' : '作战手册') + ' · 免费口径与价格以官网为准');
+  out.push('> 来自《工具清单》网页版 · ' + (t.group === 'life' ? '生活手册' : '作战手册') + ' · 免费口径与价格以官网为准');
   return out.join('\n');
 }
 function exportPlanMd(t) {

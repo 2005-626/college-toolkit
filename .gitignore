@@ -1,3 +1,5 @@
 toolkit-src/maker/
 toolkit-src/shots/
+site/dist/
+toolkit-src/build/dist/dist-check.json
 *.zip

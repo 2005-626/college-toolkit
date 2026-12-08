@@ -1,0 +1,378 @@
+{
+  "version": 8,
+  "updated": "2026-12-07",
+  "items": [
+    {
+      "id": "kimi",
+      "url": "https://www.kimi.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "doubao",
+      "url": "https://www.doubao.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "qwen",
+      "url": "https://www.tongyi.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "yuanbao",
+      "url": "https://yuanbao.tencent.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "ima",
+      "url": "https://ima.qq.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "deepseek",
+      "url": "https://www.deepseek.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "feishu-minutes",
+      "url": "https://www.feishu.cn/product/minutes",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "icourse163",
+      "url": "https://www.icourse163.org",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "maimemo",
+      "url": "https://www.maimemo.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "mubu",
+      "url": "https://mubu.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "eudic",
+      "url": "https://www.eudic.net",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "bilibili-study",
+      "url": "https://www.bilibili.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "xuetangx",
+      "url": "https://www.xuetangx.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "netease-open",
+      "url": "https://open.163.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "tingwu",
+      "url": "https://tingwu.aliyun.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "chaoxing",
+      "url": "https://www.chaoxing.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "yuketang",
+      "url": "https://www.yuketang.cn",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "onenote",
+      "url": "https://onenote.cloud.microsoft",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "yuque",
+      "url": "https://www.yuque.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "flomo",
+      "url": "https://flomoapp.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "xmind",
+      "url": "https://xmind.cn",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "koodo-reader",
+      "url": "https://koodoreader.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "marginnote",
+      "url": "https://www.marginnote.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "zotero",
+      "url": "https://www.zotero.org",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "cnki",
+      "url": "https://www.cnki.net",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "carsi",
+      "url": "https://www.carsi.edu.cn",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "metaso",
+      "url": "https://metaso.cn",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "zhiyun",
+      "url": "https://www.zhiyunwenxian.cn",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "ncpssd",
+      "url": "https://www.ncpssd.org",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "tencent-docs",
+      "url": "https://docs.qq.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "kdocs",
+      "url": "https://www.kdocs.cn",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "feishu-docs",
+      "url": "https://www.feishu.cn",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "m365-web",
+      "url": "https://m365.cloud.microsoft",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "tencent-meeting",
+      "url": "https://meeting.tencent.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "wjx",
+      "url": "https://www.wjx.cn",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "feishu-bitable",
+      "url": "https://base.feishu.cn",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "dingtalk-docs",
+      "url": "https://www.dingtalk.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "ms-todo",
+      "url": "https://todo.microsoft.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "feishu-calendar",
+      "url": "https://www.feishu.cn/product/calendar",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "nutstore",
+      "url": "https://www.jianguoyun.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "wps-pdf",
+      "url": "https://pdf.wps.cn",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "quark-scanner",
+      "url": "https://quark.cn",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "aliyunpan",
+      "url": "https://www.alipan.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "pixpin",
+      "url": "https://pixpin.cn",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "powertoys",
+      "url": "https://learn.microsoft.com/zh-cn/windows/powertoys",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "powerpoint",
+      "url": "https://www.microsoft.com/zh-cn/microsoft-365/powerpoint",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "wps-presentation",
+      "url": "https://www.wps.cn",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "islide",
+      "url": "https://www.islide.cc",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "xfyun-zhiwen",
+      "url": "https://zhiwen.xfyun.cn",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "mindshow",
+      "url": "https://www.mindshow.fun",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "keynote",
+      "url": "https://www.apple.com/keynote",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "wakeup",
+      "url": "https://www.wakeup.fun",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "xianyu",
+      "url": "https://www.goofish.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "shayu-jizhang",
+      "url": "https://www.shayujizhang.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "cainiao",
+      "url": "https://www.cainiao.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "weread",
+      "url": "https://weread.qq.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "duozhuayu",
+      "url": "https://www.duozhuayu.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "keep",
+      "url": "https://www.gotokeep.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "fenbi",
+      "url": "https://www.fenbi.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "lepao",
+      "url": "https://www.lptiyu.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "vp",
+      "url": "https://www.cqvip.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "kongfz",
+      "url": "https://www.kongfz.com",
+      "verdict": "ok",
+      "checkedAt": "2026-12-07"
+    }
+  ]
+}

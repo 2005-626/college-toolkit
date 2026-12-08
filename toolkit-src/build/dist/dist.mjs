@@ -32,20 +32,20 @@ if (i1 < 0 || i2 < 9) throw new Error('no main script tag');
 const js = html.slice(i1 + '<script>'.length, i2 - '</script>'.length);
 if (js.indexOf('</scr' + 'ipt>') >= 0) throw new Error('main js contains a closing script tag');
 
-const ogTitle = 'site · 挑工具，不是逛工具';
+const ogTitle = '工具清单 · 挑工具，不是逛工具';
 const ogDesc = COUNTS.items + ' 件工具、' + COUNTS.tasks + ' 件小事、' + COUNTS.cats + ' 个场景：按设备、专业与笔记习惯三步选出你的工具箱，支持搜索、筛选、收藏与并排对比。';
 const head = [
   '  <meta name="description" content="' + ogDesc + '">',
   '  <link rel="canonical" href="' + SITE + '/">',
   '  <meta property="og:type" content="website">',
-  '  <meta property="og:site_name" content="site">',
+  '  <meta property="og:site_name" content="工具清单">',
   '  <meta property="og:locale" content="zh_CN">',
   '  <meta property="og:title" content="' + ogTitle + '">',
   '  <meta property="og:description" content="' + ogDesc + '">',
   '  <meta property="og:image" content="' + SITE + '/assets/og.png">',
   '  <meta property="og:image:width" content="1200">',
   '  <meta property="og:image:height" content="630">',
-  '  <meta property="og:image:alt" content="site：' + COUNTS.items + ' 件工具，' + COUNTS.cats + ' 个场景">',
+  '  <meta property="og:image:alt" content="工具清单：' + COUNTS.items + ' 件工具，' + COUNTS.cats + ' 个场景">',
   '  <meta property="og:url" content="' + SITE + '/">',
   '  <meta name="twitter:card" content="summary_large_image">',
   '  <meta name="twitter:title" content="' + ogTitle + '">',

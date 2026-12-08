@@ -1,6 +1,8 @@
 import datetime
 import json
+import os
 import re
+import sys
 
 from PIL import Image, ImageDraw, ImageFont
 
@@ -31,9 +33,44 @@ img = Image.new("RGB", (W, H), "#FAF7F0")
 d = ImageDraw.Draw(img)
 
 
+def _find_font(bold=False):
+    """跨平台查找中文字体：Windows → macOS → Linux → Pillow 内置兜底"""
+    candidates = []
+    if sys.platform == 'win32' or os.name == 'nt':
+        candidates = [
+            ("C:/Windows/Fonts/msyhbd.ttc" if bold else "C:/Windows/Fonts/msyh.ttc"),
+            "C:/Windows/Fonts/simhei.ttf",
+            "C:/Windows/Fonts/simsun.ttc",
+        ]
+    elif sys.platform == 'darwin':
+        candidates = [
+            "/System/Library/Fonts/PingFang.ttc",
+            "/System/Library/Fonts/STHeiti Medium.ttc" if bold else "/System/Library/Fonts/STHeiti Light.ttc",
+            "/Library/Fonts/Arial Unicode.ttf",
+        ]
+    else:
+        candidates = [
+            "/usr/share/fonts/truetype/wqy/wqy-microhei.ttc",
+            "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+            "/usr/share/fonts/truetype/noto/NotoSansCJK-Regular.ttc",
+            "/usr/share/fonts/truetype/droid/DroidSansFallbackFull.ttf",
+        ]
+    for p in candidates:
+        if os.path.isfile(p):
+            return p
+    # 兜底：Pillow 内置默认字体（不支持中文但至少不崩）
+    return None
+
+
 def F(size, bold=False):
-    p = "C:/Windows/Fonts/msyhbd.ttc" if bold else "C:/Windows/Fonts/msyh.ttc"
-    return ImageFont.truetype(p, size, index=0)
+    p = _find_font(bold)
+    if p:
+        return ImageFont.truetype(p, size, index=0)
+    # Pillow 默认字体兜底
+    try:
+        return ImageFont.load_default(size=size)
+    except TypeError:
+        return ImageFont.load_default()
 
 
 d.rounded_rectangle([64, 64, 64 + 236, 64 + 46], 12, fill="#FBEEE3")
@@ -65,7 +102,7 @@ for r in range(3):
         d.rounded_rectangle([x1 + 16, y1 + 50, x1 + cw - 46, y1 + 56], 3, fill="#EFE9DC")
 
 d.rectangle([0, H - 10, W, H], fill="#E4682A")
-d.text((64, 522), "site · %d 件 · %d 条手册 · %d 个专业包" % (N_ITEMS, N_PLANS, N_MAJORS), font=F(19), fill="#8A8078")
+d.text((64, 522), "工具清单 · %d 件 · %d 条手册 · %d 个专业包" % (N_ITEMS, N_PLANS, N_MAJORS), font=F(19), fill="#8A8078")
 img.save("site/dist/assets/og.png", "PNG", optimize=True)
 
 sidecar = {

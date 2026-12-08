@@ -1,0 +1,15 @@
+{
+  "name": "college-toolkit",
+  "version": "15.0.0",
+  "description": "大学生工具清单 · 单文件离线网页 + 数据源 + 构建链",
+  "type": "module",
+  "scripts": {
+    "build": "node toolkit-src/build/v2/build.mjs",
+    "selfcheck": "node site/selfcheck.mjs",
+    "dist": "node toolkit-src/build/dist/dist.mjs && python toolkit-src/build/dist/og.py && node toolkit-src/build/dist/extras.mjs && node toolkit-src/build/dist/dist_check.mjs",
+    "all": "npm run build && npm run selfcheck && npm run dist"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

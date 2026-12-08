@@ -1,0 +1,2779 @@
+[
+ {
+  "id": "doc-pdf-to-word",
+  "title": "把 PDF 转成 Word 改一下",
+  "kw": [
+   "PDF 转 Word",
+   "PDF 变成可编辑",
+   "转换文档"
+  ],
+  "steps": "PDFgear 打开选转 Word，另存后核对表格",
+  "toolIds": [
+   "pdfgear"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "doc-pdf-merge",
+  "title": "几份 PDF 合成一份",
+  "kw": [
+   "合并 PDF",
+   "拼成一个文件",
+   "按顺序合"
+  ],
+  "steps": "PDF24 选合并，按顺序拖入后导出",
+  "toolIds": [
+   "pdf24"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "doc-pdf-split",
+  "title": "把 PDF 按页拆开",
+  "kw": [
+   "拆分 PDF",
+   "只要其中几页",
+   "分页导出"
+  ],
+  "steps": "PDF24 填页区间，只勾需要的页",
+  "toolIds": [
+   "pdf24"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "doc-pdf-compress",
+  "title": "PDF 太大提交不上去",
+  "kw": [
+   "压缩 PDF",
+   "减小体积",
+   "附件超限"
+  ],
+  "steps": "WPS PDF 压缩选高清档，仍超限再去图片",
+  "toolIds": [
+   "wps-pdf"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "doc-pdf-watermark",
+  "title": "给 PDF 加水印防止被抄",
+  "kw": [
+   "加水印",
+   "版权页",
+   "防拷贝"
+  ],
+  "steps": "PDF24 加水印，写姓名学号并调透明度",
+  "toolIds": [
+   "pdf24"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "doc-scan-to-pdf",
+  "title": "把纸质资料扫成 PDF",
+  "kw": [
+   "扫描成 PDF",
+   "手机扫描",
+   "纸变电子"
+  ],
+  "steps": "夸克扫描王连拍，自动裁边后导出 PDF",
+  "toolIds": [
+   "quark-scanner"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "doc-excel-to-image",
+  "title": "把 Excel 表格转成图片发群里",
+  "kw": [
+   "表格转图片",
+   "表格截图",
+   "发图"
+  ],
+  "steps": "WPS 复制为图片，或打印成 PDF 再转图",
+  "toolIds": [
+   "wps-pdf"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "doc-word-to-pdf",
+  "title": "Word 转 PDF 防止排版乱",
+  "kw": [
+   "转 PDF",
+   "固定版式",
+   "交作业格式"
+  ],
+  "steps": "另存为 PDF，检查字体与分页",
+  "toolIds": [
+   "m365-web",
+   "wps-pdf"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "doc-pdf-to-excel",
+  "title": "PDF 里的表格要转成 Excel",
+  "kw": [
+   "表格提取",
+   "PDF 转表格",
+   "数据录入"
+  ],
+  "steps": "夸克扫描王表格识别，导出后校对数字",
+  "toolIds": [
+   "quark-scanner"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "doc-format-convert",
+  "title": "doc 和 docx 互转打不开",
+  "kw": [
+   "格式转换",
+   "老版本 Word",
+   "兼容模式"
+  ],
+  "steps": "WPS 打开另存为 docx，检查批注是否保留",
+  "toolIds": [
+   "kdocs"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "doc-merge-chapters",
+  "title": "几个人写的章节合成一份",
+  "kw": [
+   "合并文档",
+   "拼稿",
+   "章节汇总"
+  ],
+  "steps": "在腾讯文档一处粘贴，标题样式统一后导出",
+  "toolIds": [
+   "tencent-docs",
+   "m365-web"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "doc-track-changes",
+  "title": "老师要我留修改痕迹",
+  "kw": [
+   "修订模式",
+   "批注",
+   "改稿留痕"
+  ],
+  "steps": "Word 开修订，改完逐条接受或拒绝",
+  "toolIds": [
+   "m365-web"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "doc-school-template",
+  "title": "课程论文要按学校模板排版",
+  "kw": [
+   "论文模板",
+   "格式要求",
+   "页边距字号",
+   "论文格式"
+  ],
+  "steps": "套用模板后只改内容，样式刷统一标题",
+  "toolIds": [
+   "m365-web"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "doc-references",
+  "title": "参考文献格式老是不对",
+  "kw": [
+   "引用格式",
+   "GB/T 7714",
+   "文献表",
+   "论文格式"
+  ],
+  "steps": "Zotero 选样式后一键插引文与文献表",
+  "toolIds": [
+   "zotero"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "doc-collab-edit",
+  "title": "小组一起改同一份文档",
+  "kw": [
+   "多人编辑",
+   "同时改",
+   "协作文档"
+  ],
+  "steps": "腾讯文档建在线文档，分段落认领并开评论",
+  "toolIds": [
+   "tencent-docs"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "doc-version-history",
+  "title": "改了好几版不知道哪个最新",
+  "kw": [
+   "版本管理",
+   "历史记录",
+   "回滚"
+  ],
+  "steps": "飞书文档看历史版本，定稿另存标日期",
+  "toolIds": [
+   "feishu-docs"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "doc-pdf-sign",
+  "title": "PDF 要签名后交回",
+  "kw": [
+   "电子签名",
+   "签章",
+   "手写签名"
+  ],
+  "steps": "白纸签名拍照，PDF24 插到签名位",
+  "toolIds": [
+   "pdf24",
+   "quark-scanner"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "doc-pdf-annotate",
+  "title": "PDF 上做笔记和高亮",
+  "kw": [
+   "PDF 批注",
+   "高亮",
+   "看文献"
+  ],
+  "steps": "Marginnote 导入后框选摘录，自动成卡片",
+  "toolIds": [
+   "marginnote"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "doc-ocr-text",
+  "title": "扫描件复制不出文字",
+  "kw": [
+   "OCR",
+   "图片转文字",
+   "提取文字"
+  ],
+  "steps": "夸克扫描王识别，导出文本逐行校对",
+  "toolIds": [
+   "quark-scanner"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "doc-page-number",
+  "title": "论文要加页码和目录",
+  "kw": [
+   "页码",
+   "页眉",
+   "自动目录"
+  ],
+  "steps": "Word 分节后插页码，目录用自动生成",
+  "toolIds": [
+   "m365-web"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "doc-formula",
+  "title": "文档里要写数学公式",
+  "kw": [
+   "公式编辑",
+   "LaTeX",
+   "上下标"
+  ],
+  "steps": "Overleaf 或 Word 公式编辑器写，导出 PDF 核",
+  "toolIds": [
+   "overleaf",
+   "m365-web"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "img-collage",
+  "title": "几张图拼成一张",
+  "kw": [
+   "拼图",
+   "九宫格",
+   "长图"
+  ],
+  "steps": "Canva 选网格模板放图，导出 PNG",
+  "toolIds": [
+   "canva"
+  ],
+  "kind": "图片",
+  "covered": true
+ },
+ {
+  "id": "img-long-screenshot",
+  "title": "把很长的聊天记录截成一张图",
+  "kw": [
+   "长截图",
+   "滚动截图",
+   "拼接"
+  ],
+  "steps": "PixPin 滚动截图，或分段截后竖排拼",
+  "toolIds": [
+   "pixpin",
+   "canva"
+  ],
+  "kind": "图片",
+  "covered": true
+ },
+ {
+  "id": "img-qr-make",
+  "title": "要生成一个二维码放海报上",
+  "kw": [
+   "二维码",
+   "扫码跳转",
+   "QR"
+  ],
+  "steps": "草料填链接选静态码，下 PNG 贴海报角",
+  "toolIds": [
+   "qr-code"
+  ],
+  "kind": "图片",
+  "covered": true
+ },
+ {
+  "id": "img-qr-scan",
+  "title": "扫别人发的二维码打不开",
+  "kw": [
+   "扫码",
+   "识别二维码",
+   "链接失效"
+  ],
+  "steps": "微信扫一扫或长按识别，看跳转域名再开",
+  "toolIds": [
+   "qr-code"
+  ],
+  "kind": "图片",
+  "covered": true
+ },
+ {
+  "id": "img-cutout",
+  "title": "把人从照片里抠出来做海报",
+  "kw": [
+   "抠图",
+   "去背景",
+   "透明底"
+  ],
+  "steps": "佐糖打开图，一键去背景，下透明 PNG",
+  "toolIds": [
+   "cutout"
+  ],
+  "kind": "图片",
+  "covered": true
+ },
+ {
+  "id": "img-annotate",
+  "title": "截图后要标红圈重点",
+  "kw": [
+   "截图标注",
+   "圈重点",
+   "打码"
+  ],
+  "steps": "Snipaste 截图后加箭头与马赛克",
+  "toolIds": [
+   "snipaste"
+  ],
+  "kind": "图片",
+  "covered": true
+ },
+ {
+  "id": "img-table-photo",
+  "title": "拍的表格要变成 Excel",
+  "kw": [
+   "表格识别",
+   "拍照转表格",
+   "试卷录入"
+  ],
+  "steps": "夸克扫描王表格识别，导出后核对合并格",
+  "toolIds": [
+   "quark-scanner"
+  ],
+  "kind": "图片",
+  "covered": true
+ },
+ {
+  "id": "img-to-pdf",
+  "title": "好多张照片要合成一个 PDF",
+  "kw": [
+   "图片转 PDF",
+   "照片合并",
+   "交材料"
+  ],
+  "steps": "PDF24 图片转 PDF，调顺序与页边距",
+  "toolIds": [
+   "pdf24"
+  ],
+  "kind": "图片",
+  "covered": true
+ },
+ {
+  "id": "img-resize",
+  "title": "照片要改成规定的像素尺寸",
+  "kw": [
+   "裁剪",
+   "改尺寸",
+   "像素要求"
+  ],
+  "steps": "Snipaste 固定尺寸截图，或 Canva 自定义画布",
+  "toolIds": [
+   "snipaste",
+   "canva"
+  ],
+  "kind": "图片",
+  "covered": true
+ },
+ {
+  "id": "img-watermark",
+  "title": "给作品图加水印",
+  "kw": [
+   "水印",
+   "署名",
+   "防盗图"
+  ],
+  "steps": "Canva 加文字水印，调透明度后导出",
+  "toolIds": [
+   "canva"
+  ],
+  "kind": "图片",
+  "covered": true
+ },
+ {
+  "id": "img-web-fullshot",
+  "title": "网页整页要存下来做证据",
+  "kw": [
+   "网页长图",
+   "整页截图",
+   "存证"
+  ],
+  "steps": "PixPin 滚动截整页，另存原图别压缩",
+  "toolIds": [
+   "pixpin"
+  ],
+  "kind": "图片",
+  "covered": true
+ },
+ {
+  "id": "img-compress",
+  "title": "图片太大上传不了",
+  "kw": [
+   "压缩图片",
+   "减小体积",
+   "超过限制"
+  ],
+  "steps": "Picdiet 拖图进去，设目标体积，下压缩图",
+  "toolIds": [
+   "compress"
+  ],
+  "kind": "图片",
+  "covered": true
+ },
+ {
+  "id": "img-batch-compress",
+  "title": "一批图都要压到指定大小",
+  "kw": [
+   "批量压缩",
+   "多张图",
+   "图片瘦身"
+  ],
+  "steps": "Picdiet 选批量，统一设体积，一次导出",
+  "toolIds": [
+   "compress"
+  ],
+  "kind": "图片",
+  "covered": true
+ },
+ {
+  "id": "img-heic",
+  "title": "HEIC 图片打不开要转 JPG",
+  "kw": [
+   "格式转换",
+   "heic 转 jpg",
+   "苹果照片"
+  ],
+  "steps": "Canva 导入后导出 JPG，或装系统扩展",
+  "toolIds": [
+   "canva"
+  ],
+  "kind": "图片",
+  "covered": true
+ },
+ {
+  "id": "img-note-clean",
+  "title": "拍的黑板笔记要调亮裁正",
+  "kw": [
+   "文档矫正",
+   "去阴影",
+   "调亮"
+  ],
+  "steps": "夸克扫描王拍后自动去底修边",
+  "toolIds": [
+   "quark-scanner"
+  ],
+  "kind": "图片",
+  "covered": true
+ },
+ {
+  "id": "img-split",
+  "title": "一张图切成两张发",
+  "kw": [
+   "切图",
+   "分割图片",
+   "拆图"
+  ],
+  "steps": "Snipaste 分区截取，或 Canva 裁切导出",
+  "toolIds": [
+   "snipaste"
+  ],
+  "kind": "图片",
+  "covered": true
+ },
+ {
+  "id": "img-poster",
+  "title": "做一张活动海报",
+  "kw": [
+   "海报",
+   "宣传图",
+   "招新"
+  ],
+  "steps": "Canva 选模板改字与主色，导出 PNG",
+  "toolIds": [
+   "canva"
+  ],
+  "kind": "图片",
+  "covered": true
+ },
+ {
+  "id": "img-second-hand-shot",
+  "title": "卖闲置的图要标出瑕疵",
+  "kw": [
+   "拍图",
+   "闲置照片",
+   "标注瑕疵"
+  ],
+  "steps": "拍正面与瑕疵特写，用 Snipaste 圈出磨损",
+  "toolIds": [
+   "snipaste"
+  ],
+  "kind": "图片",
+  "covered": true
+ },
+ {
+  "id": "img-scan-book",
+  "title": "把书页拍成能看的 PDF",
+  "kw": [
+   "拍书",
+   "书页扫描",
+   "电子书"
+  ],
+  "steps": "夸克扫描王拍双页，裁边后导出 PDF",
+  "toolIds": [
+   "quark-scanner"
+  ],
+  "kind": "图片",
+  "covered": true
+ },
+ {
+  "id": "av-screen-record",
+  "title": "把操作过程录下来交作业",
+  "kw": [
+   "录屏",
+   "屏幕录制",
+   "演示视频"
+  ],
+  "steps": "OBS 设窗口捕获，先试录半分钟",
+  "toolIds": [
+   "obs-jianying"
+  ],
+  "kind": "音视频",
+  "covered": true
+ },
+ {
+  "id": "av-lecture-record",
+  "title": "录一节课回去听",
+  "kw": [
+   "课堂录音",
+   "录课",
+   "回听"
+  ],
+  "steps": "手机录音后传通义听悟转写",
+  "toolIds": [
+   "tingwu"
+  ],
+  "kind": "音视频",
+  "covered": true
+ },
+ {
+  "id": "av-speech-to-text",
+  "title": "录音转成文字稿",
+  "kw": [
+   "语音转文字",
+   "转写",
+   "听写",
+   "录音转文字"
+  ],
+  "steps": "通义听悟上传后开区分说话人",
+  "toolIds": [
+   "tingwu"
+  ],
+  "kind": "音视频",
+  "covered": true
+ },
+ {
+  "id": "av-meeting-minutes",
+  "title": "开会内容整理成纪要",
+  "kw": [
+   "会议纪要",
+   "录音总结",
+   "要点"
+  ],
+  "steps": "飞书妙记录完自动出纪要，再改人名",
+  "toolIds": [
+   "feishu-minutes"
+  ],
+  "kind": "音视频",
+  "covered": true
+ },
+ {
+  "id": "av-subtitle",
+  "title": "视频要加字幕",
+  "kw": [
+   "字幕",
+   "自动字幕",
+   "打轴"
+  ],
+  "steps": "剪映识别字幕，逐句改错别字",
+  "toolIds": [
+   "obs-jianying"
+  ],
+  "kind": "音视频",
+  "covered": true
+ },
+ {
+  "id": "av-video-cut",
+  "title": "视频剪掉多余开头",
+  "kw": [
+   "剪辑",
+   "剪切",
+   "去片头"
+  ],
+  "steps": "剪映拖时间轴切掉，导出前看一遍",
+  "toolIds": [
+   "obs-jianying"
+  ],
+  "kind": "音视频",
+  "covered": true
+ },
+ {
+  "id": "av-audio-cut",
+  "title": "音频剪一段当铃声",
+  "kw": [
+   "音频剪切",
+   "截取",
+   "铃声"
+  ],
+  "steps": "剪映导入音频切段，导出 mp3",
+  "toolIds": [
+   "obs-jianying"
+  ],
+  "kind": "音视频",
+  "covered": true
+ },
+ {
+  "id": "av-video-compress",
+  "title": "视频太大发不出去",
+  "kw": [
+   "压缩视频",
+   "减小体积",
+   "传输限制"
+  ],
+  "steps": "剪映导出降分辨率与码率，先导片段试",
+  "toolIds": [
+   "obs-jianying"
+  ],
+  "kind": "音视频",
+  "covered": true
+ },
+ {
+  "id": "av-video-format",
+  "title": "mov 转 mp4 播放器不认",
+  "kw": [
+   "格式转换",
+   "mov 转 mp4",
+   "编码"
+  ],
+  "steps": "剪映导入后直接导出 mp4",
+  "toolIds": [
+   "obs-jianying"
+  ],
+  "kind": "音视频",
+  "covered": true
+ },
+ {
+  "id": "av-gif",
+  "title": "做一张操作动图",
+  "kw": [
+   "GIF",
+   "动图",
+   "录屏转 gif"
+  ],
+  "steps": "ScreenToGif 录帧后编辑，导出 gif",
+  "toolIds": [
+   "screentogif"
+  ],
+  "kind": "音视频",
+  "covered": true
+ },
+ {
+  "id": "av-online-class-record",
+  "title": "网课要录下来复习",
+  "kw": [
+   "录网课",
+   "课程回放",
+   "录直播"
+  ],
+  "steps": "OBS 捕获浏览器窗口，注意别录进隐私",
+  "toolIds": [
+   "obs-jianying"
+  ],
+  "kind": "音视频",
+  "covered": true
+ },
+ {
+  "id": "av-ppt-narration",
+  "title": "PPT 讲解录成视频",
+  "kw": [
+   "录 PPT",
+   "旁白",
+   "微课",
+   "配音"
+  ],
+  "steps": "PowerPoint 录制旁白并导出视频",
+  "toolIds": [
+   "powerpoint"
+  ],
+  "kind": "音视频",
+  "covered": true
+ },
+ {
+  "id": "av-cover",
+  "title": "视频要加封面标题",
+  "kw": [
+   "封面",
+   "标题字",
+   "片头"
+  ],
+  "steps": "Canva 做封面图，导出 16:9，剪映放片头",
+  "toolIds": [
+   "canva"
+  ],
+  "kind": "音视频",
+  "covered": true
+ },
+ {
+  "id": "av-merge",
+  "title": "几段视频合成一个",
+  "kw": [
+   "合并视频",
+   "拼接",
+   "接片"
+  ],
+  "steps": "剪映按顺序拖入，统一转场与音量",
+  "toolIds": [
+   "obs-jianying"
+  ],
+  "kind": "音视频",
+  "covered": true
+ },
+ {
+  "id": "av-speed",
+  "title": "视频要加速或慢放",
+  "kw": [
+   "变速",
+   "倍速",
+   "慢动作"
+  ],
+  "steps": "剪映调速度，声音变调用变声修正",
+  "toolIds": [
+   "obs-jianying"
+  ],
+  "kind": "音视频",
+  "covered": true
+ },
+ {
+  "id": "av-meeting-record",
+  "title": "线上会议要录下来留档",
+  "kw": [
+   "会议录制",
+   "云录制",
+   "留档"
+  ],
+  "steps": "腾讯会议开本地录制，结束前确认保存",
+  "toolIds": [
+   "tencent-meeting"
+  ],
+  "kind": "音视频",
+  "covered": true
+ },
+ {
+  "id": "av-noise-remove",
+  "title": "录音口误和噪音太多",
+  "kw": [
+   "降噪",
+   "去口误",
+   "播客"
+  ],
+  "steps": "剪映降噪后按波形切掉停顿",
+  "toolIds": [
+   "obs-jianying"
+  ],
+  "kind": "音视频",
+  "covered": true
+ },
+ {
+  "id": "av-bgm",
+  "title": "视频要配背景音乐",
+  "kw": [
+   "配乐",
+   "BGM",
+   "加音乐",
+   "配音"
+  ],
+  "steps": "剪映音乐库选曲，音量压到人声下",
+  "toolIds": [
+   "obs-jianying"
+  ],
+  "kind": "音视频",
+  "covered": true
+ },
+ {
+  "id": "st-ref-manage",
+  "title": "文献太多找不到",
+  "kw": [
+   "文献管理",
+   "参考文献库",
+   "整理 PDF"
+  ],
+  "steps": "Zotero 建分类，Connector 一键抓题录",
+  "toolIds": [
+   "zotero"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-plagiarism",
+  "title": "论文要查重",
+  "kw": [
+   "查重",
+   "重复率",
+   "降重",
+   "查重率"
+  ],
+  "steps": "按学校指定入口自查，报告逐句改",
+  "toolIds": [
+   "cnki",
+   "vp"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-lit-search",
+  "title": "不知道这个方向有哪些论文",
+  "kw": [
+   "文献检索",
+   "找论文",
+   "综述",
+   "下论文"
+  ],
+  "steps": "知网主题检索，按被引筛，导 Connected Papers",
+  "toolIds": [
+   "cnki",
+   "connected-papers"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-paper-translate",
+  "title": "英文文献读不懂",
+  "kw": [
+   "文献翻译",
+   "外文看不懂",
+   "对照读"
+  ],
+  "steps": "知云或沉浸式翻译开双语对照，存术语表",
+  "toolIds": [
+   "zhiyun",
+   "immersive-translate"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-formula-plot",
+  "title": "函数图像画不出来",
+  "kw": [
+   "函数图像",
+   "画曲线",
+   "公式绘图"
+  ],
+  "steps": "GeoGebra 输表达式，设范围，截图进作业",
+  "toolIds": [
+   "formula-plot"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-calculator",
+  "title": "要算积分和大数，还要换单位",
+  "kw": [
+   "计算器",
+   "科学计算",
+   "单位换算"
+  ],
+  "steps": "SpeedCrunch 按表达式输，结果带单位核对",
+  "toolIds": [
+   "calculator"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-gpa",
+  "title": "算一下我的 GPA 和加权均分",
+  "kw": [
+   "绩点",
+   "均分",
+   "学分加权",
+   "绩点计算",
+   "加权平均"
+  ],
+  "steps": "导成绩单，选绩点制式录学分，出加权均分",
+  "toolIds": [
+   "gpa"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-words",
+  "title": "背单词坚持不下来",
+  "kw": [
+   "背单词",
+   "词表",
+   "每天打卡"
+  ],
+  "steps": "墨墨选词表设上限，固定时段只做当日",
+  "toolIds": [
+   "maimemo"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-flashcard",
+  "title": "做记忆卡片复习",
+  "kw": [
+   "记忆卡",
+   "抽认卡",
+   "自测"
+  ],
+  "steps": "Anki 建卡，正面挖空背面答案，每天刷到期",
+  "toolIds": [
+   "anki"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-class-notes",
+  "title": "上课记的笔记太乱",
+  "kw": [
+   "课堂笔记",
+   "整理笔记",
+   "复习"
+  ],
+  "steps": "OneNote 分科建本，课后按标题归档",
+  "toolIds": [
+   "onenote"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-bidirectional",
+  "title": "笔记之间要能互相跳",
+  "kw": [
+   "双链笔记",
+   "知识网络",
+   "关联"
+  ],
+  "steps": "Obsidian 用双链连概念，先建索引页",
+  "toolIds": [
+   "obsidian"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-mindmap",
+  "title": "把一章内容画成脑图",
+  "kw": [
+   "思维导图",
+   "脑图",
+   "梳理框架"
+  ],
+  "steps": "Xmind 搭三级标题，补例子，导出 PNG",
+  "toolIds": [
+   "xmind"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-outline",
+  "title": "写论文先列提纲",
+  "kw": [
+   "提纲",
+   "大纲",
+   "结构"
+  ],
+  "steps": "幕布用大纲模式列到三级再填内容",
+  "toolIds": [
+   "mubu"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-mooc",
+  "title": "想补一门课的知识",
+  "kw": [
+   "网课",
+   "慕课",
+   "自学",
+   "刷课"
+  ],
+  "steps": "中国大学 MOOC 按章节看，边看边记问题；网课别用脚本刷，任务点异常会判无效",
+  "toolIds": [
+   "icourse163",
+   "xuetangx"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-timer",
+  "title": "学不进去要管住手机",
+  "kw": [
+   "专注",
+   "番茄钟",
+   "计时"
+  ],
+  "steps": "番茄 ToDo 设二十五分钟，只留一个任务",
+  "toolIds": [
+   "tomato-todo"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-bilingual-read",
+  "title": "读原版书查词太麻烦",
+  "kw": [
+   "原版书",
+   "查词",
+   "双语"
+  ],
+  "steps": "Koodo Reader 导入 epub，设欧路取词",
+  "toolIds": [
+   "koodo-reader",
+   "eudic"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-exam-drill",
+  "title": "刷题找不到题库",
+  "kw": [
+   "刷题",
+   "题库",
+   "真题"
+  ],
+  "steps": "粉笔选考试类型，按模块刷并看解析",
+  "toolIds": [
+   "fenbi"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-lecture-notes",
+  "title": "讲座内容记不下来",
+  "kw": [
+   "讲座",
+   "听课",
+   "转写"
+  ],
+  "steps": "通义听悟转写后让 AI 出提纲",
+  "toolIds": [
+   "tingwu",
+   "kimi"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-code-debug",
+  "title": "编程作业跑不起来",
+  "kw": [
+   "代码报错",
+   "环境配置",
+   "调试"
+  ],
+  "steps": "VS Code 开终端看报错首行，再搜同错误",
+  "toolIds": [
+   "vs-code"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-git-submit",
+  "title": "代码作业要交仓库",
+  "kw": [
+   "Git",
+   "提交作业",
+   "版本"
+  ],
+  "steps": "GitHub Desktop 建仓库提交推送，写 README",
+  "toolIds": [
+   "github-desktop"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "lf-print",
+  "title": "打印店太远想自助打印",
+  "kw": [
+   "打印",
+   "自助打印",
+   "复印",
+   "双面",
+   "装订"
+  ],
+  "steps": "校内打印机传 PDF，先确认页数与份数",
+  "toolIds": [
+   "campus-infra"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-express-send",
+  "title": "寄快递不知道怎么下单",
+  "kw": [
+   "寄快递",
+   "下单",
+   "取件"
+  ],
+  "steps": "菜鸟裹裹填地址估价，选上门取件",
+  "toolIds": [
+   "cainiao"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-express-track",
+  "title": "快递到哪了",
+  "kw": [
+   "查快递",
+   "物流",
+   "取件码",
+   "快递"
+  ],
+  "steps": "菜鸟裹裹查单号，看物流与驿站码，到期前取",
+  "toolIds": [
+   "cainiao"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-dorm-repair",
+  "title": "宿舍灯坏了要报修",
+  "kw": [
+   "报修",
+   "宿舍维修",
+   "后勤"
+  ],
+  "steps": "后勤平台报修，填房号与故障，存工单号",
+  "toolIds": [
+   "campus-system"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-campus-net",
+  "title": "校园网连不上",
+  "kw": [
+   "校园网",
+   "认证",
+   "断网"
+  ],
+  "steps": "重启客户端重认证，不行问网络中心记单号",
+  "toolIds": [
+   "campus-infra"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-net-fee",
+  "title": "网费怎么交",
+  "kw": [
+   "网费",
+   "充值",
+   "校园网缴费"
+  ],
+  "steps": "支付宝校园服务搜学校，按提示缴费",
+  "toolIds": [
+   "alipay-campus"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-course-table",
+  "title": "课表老是记不住",
+  "kw": [
+   "课程表",
+   "上课时间",
+   "教室"
+  ],
+  "steps": "WakeUp 导入教务课表，设课前提醒",
+  "toolIds": [
+   "wakeup"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-grades",
+  "title": "查成绩和排名",
+  "kw": [
+   "成绩查询",
+   "绩点",
+   "排名",
+   "绩点计算",
+   "加权平均"
+  ],
+  "steps": "教务系统查成绩，导出后自己算加权",
+  "toolIds": [
+   "campus-system"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-course-select",
+  "title": "选课系统挤不进去",
+  "kw": [
+   "选课",
+   "抢课",
+   "退课"
+  ],
+  "steps": "开选前登录，先抢必修再调选修",
+  "toolIds": [
+   "campus-system"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-library",
+  "title": "图书馆借书续借",
+  "kw": [
+   "借书",
+   "续借",
+   "馆藏查询",
+   "还书"
+  ],
+  "steps": "图书馆页查馆藏，到期前一键续借，记新日期",
+  "toolIds": [
+   "campus-system"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-textbook",
+  "title": "教材想买二手的省点钱",
+  "kw": [
+   "二手教材",
+   "旧书",
+   "淘书"
+  ],
+  "steps": "多抓鱼与孔夫子按书名搜，看成色版次",
+  "toolIds": [
+   "duozhuayu",
+   "kongfz"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-second-hand",
+  "title": "卖旧书和闲置",
+  "kw": [
+   "卖二手",
+   "出闲置",
+   "回收"
+  ],
+  "steps": "闲鱼拍实物图写清瑕疵，走平台担保交易",
+  "toolIds": [
+   "xianyu"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-run",
+  "title": "校园跑打卡",
+  "kw": [
+   "跑步打卡",
+   "乐跑",
+   "锻炼"
+  ],
+  "steps": "步道乐跑开定位跑够里程，结束看是否计入",
+  "toolIds": [
+   "lepao"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-fitness",
+  "title": "想练但不知道练什么",
+  "kw": [
+   "健身",
+   "锻炼",
+   "训练计划"
+  ],
+  "steps": "Keep 选零基础计划，每周三次起步",
+  "toolIds": [
+   "keep"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-bookkeeping",
+  "title": "生活费不知道花哪了",
+  "kw": [
+   "记账",
+   "生活费",
+   "预算"
+  ],
+  "steps": "鲨鱼记账随手记，月底看分类，砍最大那项",
+  "toolIds": [
+   "shayu-jizhang"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-resume",
+  "title": "简历不会写",
+  "kw": [
+   "简历",
+   "求职",
+   "模板",
+   "简历投递",
+   "网申"
+  ],
+  "steps": "Canva 选简洁模板，一页写项目与结果",
+  "toolIds": [
+   "canva",
+   "m365-web"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-internship",
+  "title": "找实习不知道投哪些平台",
+  "kw": [
+   "实习",
+   "校招",
+   "投递",
+   "网申",
+   "群面",
+   "简历投递",
+   "无领导小组",
+   "自我介绍"
+  ],
+  "steps": "BOSS 与实习僧各建档案，按岗位改关键词",
+  "toolIds": [
+   "campus-recruit"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-invoice",
+  "title": "发票要报销",
+  "kw": [
+   "报销",
+   "发票",
+   "抬头",
+   "打车报销",
+   "打车发票"
+  ],
+  "steps": "扫描王识别票面，按学院模板填单",
+  "toolIds": [
+   "quark-scanner"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-parttime",
+  "title": "找兼职怕被骗",
+  "kw": [
+   "兼职",
+   "家教",
+   "防骗",
+   "摆摊"
+  ],
+  "steps": "先查校勤工助学，核中介资质，签合同留备份",
+  "toolIds": [
+   "campus-system"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-print-photo",
+  "title": "要洗证件照和照片",
+  "kw": [
+   "洗照片",
+   "冲印",
+   "证件照打印"
+  ],
+  "steps": "按冲印店要求的尺寸与底色排版后打印",
+  "toolIds": [
+   "campus-infra"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "c-id-photo",
+  "title": "要一张白底证件照",
+  "kw": [
+   "证件照",
+   "一寸照",
+   "白底",
+   "两寸",
+   "两寸照"
+  ],
+  "steps": "佐糖选一寸白底，上传或现拍，下可打印图",
+  "toolIds": [
+   "id-photo"
+  ],
+  "kind": "证件",
+  "covered": true
+ },
+ {
+  "id": "c-id-photo-print",
+  "title": "证件照要排版成一版多张",
+  "kw": [
+   "证件照排版",
+   "一寸多张",
+   "冲印",
+   "两寸",
+   "两寸照"
+  ],
+  "steps": "佐糖选一版多张，定冲印尺寸，导出送打印",
+  "toolIds": [
+   "id-photo"
+  ],
+  "kind": "证件",
+  "covered": true
+ },
+ {
+  "id": "c-id-bg",
+  "title": "把照片背景换成蓝色",
+  "kw": [
+   "换底色",
+   "蓝底",
+   "抠背景"
+  ],
+  "steps": "佐糖抠出主体，选蓝底色值，导出换底照",
+  "toolIds": [
+   "cutout"
+  ],
+  "kind": "证件",
+  "covered": true
+ },
+ {
+  "id": "c-id-copy",
+  "title": "身份证正反面扫到一页",
+  "kw": [
+   "身份证复印",
+   "正反面",
+   "扫描"
+  ],
+  "steps": "夸克扫描王证件模式，正反自动拼一页",
+  "toolIds": [
+   "quark-scanner"
+  ],
+  "kind": "证件",
+  "covered": true
+ },
+ {
+  "id": "c-student-card",
+  "title": "学生证复印件要交",
+  "kw": [
+   "学生证",
+   "复印",
+   "证明材料"
+  ],
+  "steps": "扫描王拍证件页，导出 PDF 打印",
+  "toolIds": [
+   "quark-scanner"
+  ],
+  "kind": "证件",
+  "covered": true
+ },
+ {
+  "id": "c-e-sign",
+  "title": "承诺书要电子签名",
+  "kw": [
+   "电子签名",
+   "手写签",
+   "签章"
+  ],
+  "steps": "白纸签名拍照，PDF24 插到签名位",
+  "toolIds": [
+   "pdf24",
+   "quark-scanner"
+  ],
+  "kind": "证件",
+  "covered": true
+ },
+ {
+  "id": "c-id-loss",
+  "title": "身份证丢了怎么办",
+  "kw": [
+   "身份证挂失",
+   "补办",
+   "临时身份证"
+  ],
+  "steps": "公安部政务平台选属地，走身份证业务，记材料",
+  "toolIds": [
+   "id-loss"
+  ],
+  "kind": "证件",
+  "covered": true
+ },
+ {
+  "id": "c-passport-photo",
+  "title": "签证照片尺寸不对",
+  "kw": [
+   "签证照",
+   "护照照片",
+   "尺寸要求"
+  ],
+  "steps": "佐糖选签证照规格，按使馆尺寸裁，导出核对",
+  "toolIds": [
+   "id-photo"
+  ],
+  "kind": "证件",
+  "covered": true
+ },
+ {
+  "id": "c-exam-register",
+  "title": "四六级报名要缴费",
+  "kw": [
+   "四六级",
+   "报名",
+   "缴费"
+  ],
+  "steps": "教务或考试院入口报名，缴费后存准考证",
+  "toolIds": [
+   "campus-system"
+  ],
+  "kind": "证件",
+  "covered": true
+ },
+ {
+  "id": "c-archive",
+  "title": "政审材料要盖章",
+  "kw": [
+   "盖章",
+   "证明",
+   "政审"
+  ],
+  "steps": "学院办公室开证明，按清单备齐复印件",
+  "toolIds": [
+   "campus-system"
+  ],
+  "kind": "证件",
+  "covered": true
+ },
+ {
+  "id": "c-health-form",
+  "title": "体检表要按项目填",
+  "kw": [
+   "体检",
+   "健康表",
+   "入学"
+  ],
+  "steps": "校医院体检，表格按项目逐项填",
+  "toolIds": [
+   "campus-system"
+  ],
+  "kind": "证件",
+  "covered": true
+ },
+ {
+  "id": "c-hukou",
+  "title": "户口迁移怎么办",
+  "kw": [
+   "户口",
+   "迁户",
+   "落户"
+  ],
+  "steps": "按录取通知备材料，交学院统一办",
+  "toolIds": [
+   "campus-system"
+  ],
+  "kind": "证件",
+  "covered": true
+ },
+ {
+  "id": "c-scholarship",
+  "title": "奖学金材料怎么准备",
+  "kw": [
+   "奖学金",
+   "评优",
+   "材料"
+  ],
+  "steps": "按评定办法列清单，成绩单从教务导出",
+  "toolIds": [
+   "campus-system"
+  ],
+  "kind": "证件",
+  "covered": true
+ },
+ {
+  "id": "c-id-verify",
+  "title": "实名认证要传证件",
+  "kw": [
+   "实名",
+   "认证",
+   "上传证件"
+  ],
+  "steps": "扫描王拍证件加水印，只传必要页面",
+  "toolIds": [
+   "quark-scanner"
+  ],
+  "kind": "证件",
+  "covered": true
+ },
+ {
+  "id": "doc-header-footer",
+  "title": "页眉页脚三线表怎么设",
+  "kw": [
+   "论文排版",
+   "页眉页脚",
+   "三线表"
+  ],
+  "steps": "分节后设页眉页脚，三线表只留上下粗线",
+  "toolIds": [
+   "m365-web",
+   "kdocs"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "doc-weekly-report",
+  "title": "周报写得不流水账",
+  "kw": [
+   "周报",
+   "周报怎么写",
+   "工作汇报"
+  ],
+  "steps": "先写结论再列三件进展，数字放前面，明细进附件",
+  "toolIds": [
+   "kimi",
+   "tencent-docs"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "doc-group-report",
+  "title": "小组汇报怎么分工",
+  "kw": [
+   "小组汇报",
+   "组会汇报",
+   "汇报分工"
+  ],
+  "steps": "拆内容/设计/讲稿三块认领，PPT 统一模板",
+  "toolIds": [
+   "powerpoint",
+   "tencent-docs",
+   "islide"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "st-proposal",
+  "title": "开题报告写不出",
+  "kw": [
+   "开题报告",
+   "开题",
+   "定选题"
+  ],
+  "steps": "先定问题与方法，知网查近三年十篇再动笔",
+  "toolIds": [
+   "kdocs",
+   "zotero",
+   "cnki"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-course-design",
+  "title": "课程设计怎么开工",
+  "kw": [
+   "课程设计",
+   "课设",
+   "课设怎么开始",
+   "大作业"
+  ],
+  "steps": "先画功能框图与流程图，再拆任务排一周",
+  "toolIds": [
+   "kdocs",
+   "excalidraw",
+   "xmind"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-study-abroad",
+  "title": "留学申请怎么开始",
+  "kw": [
+   "留学",
+   "留学申请",
+   "申请材料",
+   "雅思",
+   "托福",
+   "GRE"
+  ],
+  "steps": "查目标院校要求，列材料清单，语言成绩早半年考",
+  "toolIds": [
+   "chatgpt",
+   "immersive-translate"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-written-exam",
+  "title": "笔试怎么系统准备",
+  "kw": [
+   "笔试",
+   "笔试准备",
+   "笔试怎么复习",
+   "作文模板",
+   "行测",
+   "申论",
+   "教资"
+  ],
+  "steps": "先做一套真题定位弱项，按模块补，考前限时模拟",
+  "toolIds": [
+   "fenbi",
+   "chatgpt"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-oral-english",
+  "title": "练英语口语没环境",
+  "kw": [
+   "口语",
+   "英语口语",
+   "练口语"
+  ],
+  "steps": "每天跟 AI 语音聊十分钟，让它当场挑语法错",
+  "toolIds": [
+   "chatgpt",
+   "kimi",
+   "doubao"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-writing-polish",
+  "title": "把话写得像人话",
+  "kw": [
+   "写作润色",
+   "润色",
+   "改文风"
+  ],
+  "steps": "自己先写完，让 AI 只改病句不改观点，留原稿",
+  "toolIds": [
+   "chatgpt",
+   "kimi",
+   "deepseek"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-translate-page",
+  "title": "整页网页怎么双语看",
+  "kw": [
+   "翻译整段",
+   "整页翻译",
+   "网页翻译"
+  ],
+  "steps": "沉浸式翻译开双语对照，术语表锁定，导对照版",
+  "toolIds": [
+   "immersive-translate",
+   "eudic"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-citation-web",
+  "title": "网页和视频怎么引用",
+  "kw": [
+   "引文格式",
+   "网页引用",
+   "文献类型"
+  ],
+  "steps": "Zotero 选网页或视频类型，补访问日期，导 GB/T 7714",
+  "toolIds": [
+   "zotero",
+   "endnote"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-mindmap-share",
+  "title": "导图要让组员一起改",
+  "kw": [
+   "做思维导图",
+   "导图共享",
+   "团队导图"
+  ],
+  "steps": "Excalidraw 建画布发链接，组员拖节点，再导 PNG",
+  "toolIds": [
+   "excalidraw",
+   "mubu",
+   "xmind"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-ppt-export",
+  "title": "PPT 导出后不跑版",
+  "kw": [
+   "导出PPT",
+   "PPT导出",
+   "跑版"
+  ],
+  "steps": "另存为 PDF 再带走，答辩场地多半没你的字体",
+  "toolIds": [
+   "powerpoint",
+   "wps-presentation",
+   "canva"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-chem-draw",
+  "title": "化学结构式怎么画",
+  "kw": [
+   "化学式",
+   "结构式",
+   "反应式"
+  ],
+  "steps": "KingDraw 拖苯环用箭头连反应，导出 PNG 交",
+  "toolIds": [
+   "kingdraw"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-circuit",
+  "title": "电路图怎么画",
+  "kw": [
+   "电路图",
+   "电路",
+   "画电路"
+  ],
+  "steps": "Excalidraw 拖元件框，标电源与回路，导出 PNG",
+  "toolIds": [
+   "excalidraw"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-cad",
+  "title": "CAD 图怎么画",
+  "kw": [
+   "CAD",
+   "CAD 图",
+   "画图"
+  ],
+  "steps": "到学校正版平台装软件，先画轴线再标尺寸",
+  "toolIds": [
+   "campus-system"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-matlab",
+  "title": "Matlab 跑不动怎么办",
+  "kw": [
+   "Matlab",
+   "MATLAB",
+   "跑不动"
+  ],
+  "steps": "先查学校正版授权，代码分块跑定位卡住那段",
+  "toolIds": [
+   "campus-system"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-simulation",
+  "title": "仿真软件装不上",
+  "kw": [
+   "仿真",
+   "仿真软件",
+   "装不上"
+  ],
+  "steps": "按课程指定版本从学校平台下载，装完先跑示例",
+  "toolIds": [
+   "campus-system"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-p-value",
+  "title": "p 值怎么看",
+  "kw": [
+   "统计显著",
+   "p 值",
+   "显著性"
+  ],
+  "steps": "先看检验方法对不对，再看 p 与效应量",
+  "toolIds": [
+   "spss",
+   "chatgpt"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-todo",
+  "title": "待办总忘怎么办",
+  "kw": [
+   "待办清单",
+   "待办",
+   "清单"
+  ],
+  "steps": "当天只列三件必做，设提醒，做完立刻勾掉",
+  "toolIds": [
+   "ticktick",
+   "ms-todo",
+   "tomato-todo"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "av-transcode",
+  "title": "压到指定体积交作业",
+  "kw": [
+   "转码",
+   "视频压缩",
+   "压到指定大小"
+  ],
+  "steps": "HandBrake 选预设，按码率估体积，批量导出",
+  "toolIds": [
+   "handbrake"
+  ],
+  "kind": "音视频",
+  "covered": true
+ },
+ {
+  "id": "lf-leave",
+  "title": "请假怎么走流程",
+  "kw": [
+   "请假",
+   "请假流程",
+   "请假条"
+  ],
+  "steps": "教务系统提申请，附证明，先找辅导员再找老师",
+  "toolIds": [
+   "campus-system"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-classroom",
+  "title": "借教室去哪申请",
+  "kw": [
+   "借教室",
+   "教室申请",
+   "申请场地"
+  ],
+  "steps": "教务处填借用单，写清时间人数设备，提前三天交",
+  "toolIds": [
+   "campus-system"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-print-card",
+  "title": "打印卡没钱了",
+  "kw": [
+   "充印",
+   "打印卡",
+   "打印充值"
+  ],
+  "steps": "一卡通 App 充值后到自助机刷，先看余额再印",
+  "toolIds": [
+   "campus-infra"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-water-card",
+  "title": "水卡没钱了",
+  "kw": [
+   "水卡",
+   "水卡充值",
+   "洗澡"
+  ],
+  "steps": "一卡通或后勤窗口充值，宿舍机刷卡即用",
+  "toolIds": [
+   "campus-system",
+   "campus-infra"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-seat",
+  "title": "座位总被占",
+  "kw": [
+   "占座",
+   "图书馆占座",
+   "抢座"
+  ],
+  "steps": "用图书馆座位预约系统选座，离开超时会被释放",
+  "toolIds": [
+   "campus-system"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-medical",
+  "title": "看病怎么报销",
+  "kw": [
+   "医保",
+   "医保报销",
+   "看病"
+  ],
+  "steps": "校医院先转诊，留好发票病历，回医保窗口提交",
+  "toolIds": [
+   "campus-system"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-takeout",
+  "title": "外卖点什么不踩雷",
+  "kw": [
+   "外卖",
+   "点外卖",
+   "食堂吃腻"
+  ],
+  "steps": "看近三月差评再下单，别写门牌号，到楼下自取",
+  "toolIds": [
+   "alipay-campus"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-driver-license",
+  "title": "大学期间考驾照",
+  "kw": [
+   "驾照",
+   "考驾照",
+   "学车"
+  ],
+  "steps": "先问学校附近驾校是否学生价，练车别撞考试周",
+  "toolIds": [
+   "alipay-campus"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-used-scooter",
+  "title": "买辆二手电动车",
+  "kw": [
+   "二手车",
+   "二手电动车",
+   "买二手车"
+  ],
+  "steps": "先验车再付钱，查电池与发票，过户写进收据",
+  "toolIds": [
+   "xianyu"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-flea",
+  "title": "旧书旧物怎么卖",
+  "kw": [
+   "跳蚤市场",
+   "卖旧书",
+   "闲置"
+  ],
+  "steps": "多抓鱼卖书、闲鱼卖杂物，拍照写清瑕疵",
+  "toolIds": [
+   "xianyu",
+   "duozhuayu",
+   "kongfz"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-group-buy",
+  "title": "宿舍拼单怎么拼",
+  "kw": [
+   "拼单",
+   "拼团",
+   "凑单"
+  ],
+  "steps": "只跟熟人拼，先收钱再下单，地址写宿舍楼",
+  "toolIds": [
+   "alipay-campus"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-carpool",
+  "title": "放假回家拼车",
+  "kw": [
+   "拼车",
+   "顺风车",
+   "拼车回家"
+  ],
+  "steps": "只拼熟人车，上车前发车牌给室友，别坐黑车",
+  "toolIds": [
+   "alipay-campus"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-rent",
+  "title": "实习租房怎么找",
+  "kw": [
+   "租房",
+   "实习租房",
+   "租房子"
+  ],
+  "steps": "先看通勤再签约，押金写进合同，别交看房费",
+  "toolIds": [
+   "xianyu"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-sleep",
+  "title": "总是睡不好",
+  "kw": [
+   "睡眠",
+   "失眠",
+   "睡不好"
+  ],
+  "steps": "用系统日历设就寝与起床提醒，睡前一小时不刷手机",
+  "toolIds": [
+   "system-calendar"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "st-defense-ppt",
+  "title": "答辩PPT怎么做",
+  "kw": [
+   "答辩PPT",
+   "答辩幻灯片",
+   "毕业答辩",
+   "答辩稿"
+  ],
+  "steps": "在 PowerPoint 按问题—方法—结果排 12 页，导出 PDF 核对",
+  "toolIds": [
+   "powerpoint",
+   "islide"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "st-lab-report",
+  "title": "实验报告怎么写",
+  "kw": [
+   "实验报告",
+   "实验报告格式",
+   "写实验报告"
+  ],
+  "steps": "金山文档建模板：目的、原理、数据、误差，图先贴再写讨论",
+  "toolIds": [
+   "kdocs",
+   "m365-web"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "st-lit-review",
+  "title": "文献综述怎么写",
+  "kw": [
+   "文献综述",
+   "综述怎么写",
+   "写综述"
+  ],
+  "steps": "知网定检索式后导 10 篇进 Zotero，按主题分组再动笔",
+  "toolIds": [
+   "zotero",
+   "cnki",
+   "connected-papers"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "st-figure",
+  "title": "论文里的图怎么画",
+  "kw": [
+   "画图表",
+   "论文配图",
+   "画折线图"
+  ],
+  "steps": "数据图用表格软件出柱线图并另存原图，示意图用 Excalidraw 画",
+  "toolIds": [
+   "m365-web",
+   "excalidraw"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "st-modeling",
+  "title": "建模从哪开始",
+  "kw": [
+   "建模",
+   "数学建模",
+   "建立模型"
+  ],
+  "steps": "先写假设与变量，用 GeoGebra 画函数验证，再让 AI 挑公式",
+  "toolIds": [
+   "formula-plot",
+   "chatgpt"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-env-setup",
+  "title": "环境装不上",
+  "kw": [
+   "装环境",
+   "环境配置",
+   "安装失败"
+  ],
+  "steps": "看报错最后一行定版本，用独立环境隔离依赖后重装一次",
+  "toolIds": [
+   "vs-code",
+   "chatgpt"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-code-error",
+  "title": "代码跑不通",
+  "kw": [
+   "跑不通",
+   "报错",
+   "代码报错"
+  ],
+  "steps": "把报错原文和最小复现代码贴给 AI，改一处就重跑一次",
+  "toolIds": [
+   "chatgpt",
+   "claude",
+   "vs-code"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-vm",
+  "title": "虚拟机怎么装",
+  "kw": [
+   "虚拟机",
+   "VirtualBox",
+   "装虚拟机"
+  ],
+  "steps": "VirtualBox 官网下安装包，导入学校镜像，别装盗版 VMware",
+  "toolIds": [
+   "virtualbox"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-server",
+  "title": "连不上服务器",
+  "kw": [
+   "服务器",
+   "连服务器",
+   "远程连接"
+  ],
+  "steps": "先 ping 再测端口，最后查密钥权限，用 Remote-SSH 登录",
+  "toolIds": [
+   "vs-code",
+   "chatgpt"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-run-exp",
+  "title": "实验跑一晚上",
+  "kw": [
+   "跑实验",
+   "跑模型",
+   "训练"
+  ],
+  "steps": "先用小样本跑通再放大，日志写文件别只打屏幕",
+  "toolIds": [
+   "vs-code",
+   "chatgpt"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "doc-group-work",
+  "title": "小组作业怎么不内耗",
+  "kw": [
+   "小组作业",
+   "分工",
+   "组队"
+  ],
+  "steps": "第一次会定分工与截止写进腾讯文档，谁改了什么留痕",
+  "toolIds": [
+   "tencent-docs",
+   "tencent-meeting"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "doc-ppt-polish",
+  "title": "PPT太丑怎么救",
+  "kw": [
+   "PPT美化",
+   "美化PPT",
+   "PPT太丑",
+   "PPT模板"
+  ],
+  "steps": "用 iSlide 统一字体配色，删掉装饰，一页只说一个观点",
+  "toolIds": [
+   "islide",
+   "canva"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "st-lecture-follow",
+  "title": "上课跟不上记笔记",
+  "kw": [
+   "听课笔记",
+   "上课记笔记",
+   "记笔记跟不上"
+  ],
+  "steps": "课前把课件导进 OneNote，课上只标重点，课后十分钟补全",
+  "toolIds": [
+   "onenote",
+   "goodnotes"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-listening",
+  "title": "听力总听不懂",
+  "kw": [
+   "听力",
+   "练听力",
+   "听力听不懂"
+  ],
+  "steps": "先盲听抓大意，再逐句听写，最后对原文标连读处",
+  "toolIds": [
+   "eudic",
+   "bilibili-study"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-wrong-answers",
+  "title": "错题本怎么用",
+  "kw": [
+   "错题",
+   "错题本",
+   "整理错题"
+  ],
+  "steps": "只记错因不抄题干，Anki 按一天、三天、七天各过一遍",
+  "toolIds": [
+   "anki",
+   "quizlet"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-exam-plan",
+  "title": "复习计划怎么排",
+  "kw": [
+   "复习计划",
+   "期末复习",
+   "排计划"
+  ],
+  "steps": "先做一套真题定位弱项，按考试倒排进日历，每天留缓冲",
+  "toolIds": [
+   "ticktick",
+   "system-calendar",
+   "anki"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "st-time-block",
+  "title": "时间总不够用",
+  "kw": [
+   "时间管理",
+   "时间不够",
+   "安排时间"
+  ],
+  "steps": "把课表填进日历，空格只放三件重要事，其余推到下周",
+  "toolIds": [
+   "ticktick",
+   "system-calendar"
+  ],
+  "kind": "学习",
+  "covered": true
+ },
+ {
+  "id": "lf-procrastinate",
+  "title": "一直拖着不开始",
+  "kw": [
+   "拖延",
+   "拖延症",
+   "不想开始"
+  ],
+  "steps": "切到五分钟能动手的粒度，开番茄钟先做两分钟",
+  "toolIds": [
+   "tomato-todo"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-early-rise",
+  "title": "早上起不来",
+  "kw": [
+   "早起",
+   "起不来",
+   "早睡"
+  ],
+  "steps": "手机放床外，固定起床时间，同时段往前推早睡",
+  "toolIds": [
+   "system-calendar"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-ticket-home",
+  "title": "放假票怎么抢",
+  "kw": [
+   "订票",
+   "返乡",
+   "抢票",
+   "学生票"
+  ],
+  "steps": "核验学生资质后走官方候补，别买加速包，提前定日期",
+  "toolIds": [
+   "alipay-campus"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-enroll",
+  "title": "报到那天先办什么",
+  "kw": [
+   "报到",
+   "开学",
+   "新生报到",
+   "银行卡",
+   "手机卡",
+   "流量",
+   "上门推销"
+  ],
+  "steps": "先到学院报到点核验材料，再办住宿与一卡通，电话卡去校内营业厅",
+  "toolIds": [
+   "campus-system",
+   "campus-infra"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-dorm-life",
+  "title": "宿舍生活不习惯",
+  "kw": [
+   "宿舍",
+   "热水",
+   "洗衣",
+   "晾晒",
+   "断电",
+   "晚归",
+   "门禁",
+   "外卖柜",
+   "调宿舍"
+  ],
+  "steps": "热水断电看楼栋通知并报修，晚归提前登记，调宿舍先找辅导员",
+  "toolIds": [
+   "campus-infra",
+   "campus-system"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "lf-dorm-mind",
+  "title": "室友处不来怎么办",
+  "kw": [
+   "宿舍矛盾",
+   "校医院",
+   "体检",
+   "心理测评",
+   "社恐"
+  ],
+  "steps": "先写清作息与卫生公约；谈不拢找辅导员，情绪问题去校心理中心",
+  "toolIds": [
+   "campus-system"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "pc-slow",
+  "title": "电脑越来越卡怎么办",
+  "kw": [
+   "电脑卡",
+   "内存不够",
+   "风扇响",
+   "卡顿",
+   "开很多网页就卡",
+   "扩展坞"
+  ],
+  "steps": "①扫盘找最大的文件夹 ②卸不用的软件清缓存 ③看内存再定加内存或换固态",
+  "toolIds": [
+   "wiztree",
+   "everything"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "pc-trouble",
+  "title": "电脑蓝屏、中病毒、装系统",
+  "kw": [
+   "重装系统",
+   "蓝屏",
+   "中病毒",
+   "恢复数据",
+   "备份",
+   "开不了机",
+   "学校信息中心",
+   "电脑维修"
+  ],
+  "steps": "①先备份资料 ②记蓝屏代码卸新软件 ③重装借电脑做启动U盘，装完回装驱动",
+  "toolIds": [
+   "baidupan",
+   "onedrive"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "screen-cast",
+  "title": "把手机或电脑投到教室大屏",
+  "kw": [
+   "投屏",
+   "投影",
+   "连电视",
+   "无线投屏",
+   "HDMI"
+  ],
+  "steps": "①先用讲台HDMI线与转换头 ②无线投屏用会议软件共享 ③投不上找教室设备维修",
+  "toolIds": [
+   "tencent-meeting",
+   "campus-infra"
+  ],
+  "kind": "生活",
+  "covered": true
+ },
+ {
+  "id": "excel-pivot",
+  "title": "Excel 透视表与常用函数",
+  "kw": [
+   "透视表",
+   "表格函数",
+   "VLOOKUP",
+   "求和",
+   "条件格式"
+  ],
+  "steps": "①选数据区插入透视表 ②行放分类列值改求和 ③函数查VLOOKUP与SUMIFS",
+  "toolIds": [
+   "kdocs",
+   "m365-web"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "chart-viz",
+  "title": "把一堆数据做成图",
+  "kw": [
+   "数据可视化",
+   "做图表",
+   "论文插图",
+   "柱状图",
+   "折线图"
+  ],
+  "steps": "①先定比大小还是看趋势 ②柱状比大小折线看趋势 ③导出矢量图再插图",
+  "toolIds": [
+   "datawrapper",
+   "m365-web"
+  ],
+  "kind": "文档",
+  "covered": true
+ },
+ {
+  "id": "en-polish",
+  "title": "英文论文与邮件润色",
+  "kw": [
+   "英文润色",
+   "语法检查",
+   "改英文",
+   "摘要润色",
+   "邮件改英文"
+  ],
+  "steps": "①Grammarly过语法 ②长句拆短统一术语 ③AI只改语言；论文用了要致谢",
+  "toolIds": [
+   "grammarly",
+   "deepseek"
+  ],
+  "kind": "文档",
+  "covered": true
+ }
+]

@@ -1,0 +1,377 @@
+{
+  "version": 1,
+  "updated": "2026-12-07",
+  "source": "plans.v5.json 的 12 个专业包；免费路回链 freealt.v10.json（altToolIds）与 campus-soft.v10.json（13 校条目）",
+  "majors": [
+    {
+      "majorId": "stem",
+      "name": "理工（数理化生）",
+      "lines": [
+        {
+          "costly": "SPSS：实验数据跑显著性检验、出论文表",
+          "freePath": "JASP / jamovi：点选式界面，t 检验、方差分析、回归都能做，结果可直接复制成表",
+          "refs": [
+            "freealt:stat-analysis"
+          ],
+          "tip": "先查学校正版软件平台有没有 SPSS；没有再用 JASP，别用破解版。"
+        },
+        {
+          "costly": "MATLAB：矩阵运算、画曲线、控制系统仿真",
+          "freePath": "GNU Octave 或 Python（NumPy/SciPy）：语法接近 MATLAB，课程作业的 .m 文件多数能直接跑",
+          "refs": [
+            "freealt:math-matrix",
+            "freealt:math-sim"
+          ],
+          "tip": "实验室或学院常有校园授权，先问一句再装开源版。"
+        },
+        {
+          "costly": "Origin：画论文级误差线与柱状图",
+          "freePath": "SciDAVis 或 Python matplotlib：误差线、显著性标记、矢量导出都能设",
+          "refs": [
+            "freealt:sci-plot"
+          ],
+          "tip": "投稿要矢量图时导出 PDF 或 SVG，别用截图。"
+        }
+      ]
+    },
+    {
+      "majorId": "cs",
+      "name": "计算机与软件",
+      "lines": [
+        {
+          "costly": "JetBrains 全家桶：IDEA、PyCharm 专业版",
+          "freePath": "JetBrains 学生授权：用学校邮箱或学生认证申请，全套专业版免费用",
+          "refs": [
+            "freealt:ide-student"
+          ],
+          "tip": "授权每年要续，毕业前把项目迁回社区版。"
+        },
+        {
+          "costly": "Navicat：连数据库看表、导数据",
+          "freePath": "DBeaver 社区版：连 MySQL、PostgreSQL、SQLite，SQL 补全够课程用",
+          "refs": [
+            "freealt:db-client"
+          ],
+          "tip": "课设数据库用容器起，别在本机装一堆服务。"
+        },
+        {
+          "costly": "MATLAB：数值计算与算法课作业",
+          "freePath": "Python + NumPy/SciPy 或 Octave：矩阵、拟合、绘图都能替代",
+          "refs": [
+            "freealt:math-matrix"
+          ],
+          "tip": "课程强制 MATLAB 时用机房或学校正版平台。"
+        }
+      ]
+    },
+    {
+      "majorId": "medicine",
+      "name": "医学与护理",
+      "lines": [
+        {
+          "costly": "EndNote：管文献、按学校格式插引文",
+          "freePath": "Zotero：开源免费，装 GB/T 7714 样式后一样能插引文与文献表",
+          "refs": [
+            "freealt:ref-manager",
+            "freealt:ref-citation"
+          ],
+          "tip": "从第一篇综述就开始存，别等毕业论文再补。"
+        },
+        {
+          "costly": "SPSS：医学统计课与病例数据",
+          "freePath": "JASP / jamovi：t 检验、卡方、回归都有现成菜单，输出能贴进论文",
+          "refs": [
+            "freealt:stat-analysis"
+          ],
+          "tip": "统计方法先问导师，别用软件默认选项。"
+        },
+        {
+          "costly": "GraphPad Prism：生存曲线、剂量反应图",
+          "freePath": "jamovi 出图或 R + ggplot2：曲线、误差带、分组标记都能画",
+          "refs": [
+            "freealt:stat-plot"
+          ],
+          "tip": "临床数据先脱敏，再导入任何软件。"
+        }
+      ]
+    },
+    {
+      "majorId": "law",
+      "name": "法学",
+      "lines": [
+        {
+          "costly": "北大法宝、威科先行：查法条与案例全文",
+          "freePath": "先走学校图书馆的数据库列表（校园网或 VPN 入口，多数学校已采购），校外用国家法律法规数据库看公开全文",
+          "refs": [
+            "campus-soft:zju"
+          ],
+          "tip": "校外先连学校 VPN，直接搜常被挡在付费墙外。"
+        },
+        {
+          "costly": "知网查重与降重服务：毕业论文重复率",
+          "freePath": "用学校指定的查重入口（通常每年有免费次数），初稿自己按句改写，定稿再查一次",
+          "refs": [
+            "freealt:check-plagiarism",
+            "freealt:check-rewrite"
+          ],
+          "tip": "别买来路不明的查重，论文可能被留存。"
+        },
+        {
+          "costly": "EndNote：法规、案例与论文混排引注",
+          "freePath": "Zotero + 法学引注样式：中文法规条目可手动补字段，照样出引注表",
+          "refs": [
+            "freealt:ref-manager"
+          ],
+          "tip": "引注格式按学院模板，不要照期刊样式。"
+        }
+      ]
+    },
+    {
+      "majorId": "business",
+      "name": "经济与管理",
+      "lines": [
+        {
+          "costly": "Stata 或 SPSS：计量与问卷数据",
+          "freePath": "JASP 或 R：回归、方差、描述统计够课程作业用，R 还能复现别人的代码",
+          "refs": [
+            "freealt:stat-analysis"
+          ],
+          "tip": "只有机房有 Stata 授权时，就去机房做。"
+        },
+        {
+          "costly": "Wind、Choice 金融终端：取行情与财报",
+          "freePath": "学校图书馆的终端机位（商学院多有）+ 交易所与公司公告官网的公开数据",
+          "refs": [
+            "campus-soft:sjtu"
+          ],
+          "tip": "终端数据不能批量导出转发，引用要标来源与日期。"
+        },
+        {
+          "costly": "Excel 高级插件：批量清洗与透视表",
+          "freePath": "WPS 表格或 LibreOffice Calc：透视表、常用函数够用；复杂清洗用 Python pandas",
+          "refs": [
+            "freealt:office-excel"
+          ],
+          "tip": "交作业存 .xlsx，别存成 WPS 专有格式。"
+        }
+      ]
+    },
+    {
+      "majorId": "architecture",
+      "name": "建筑与土木",
+      "lines": [
+        {
+          "costly": "AutoCAD：画平立剖与节点大样",
+          "freePath": "AutoCAD 教育版（学生认证）或 FreeCAD：教育版功能接近商业版，画作业够用",
+          "refs": [
+            "freealt:cad-draw"
+          ],
+          "tip": "教育版图纸带教育标记，别用于实际工程。"
+        },
+        {
+          "costly": "Revit、SketchUp：建模与出图",
+          "freePath": "学校机房的正版（建筑学院多有）+ SketchUp 网页免费版做体块推敲",
+          "refs": [
+            "campus-soft:tju"
+          ],
+          "tip": "先确认版本，Revit 高低版本文件互打不开。"
+        },
+        {
+          "costly": "Adobe 全家桶：PS 修图、AI 画分析图、InDesign 排图册",
+          "freePath": "Photopea（网页版 PS）+ Inkscape + Scribus：修图、矢量、排版都能接",
+          "refs": [
+            "freealt:design-raster",
+            "freealt:design-vector",
+            "freealt:design-layout"
+          ],
+          "tip": "交图册导出 PDF 时勾上字体嵌入。"
+        }
+      ]
+    },
+    {
+      "majorId": "humanities",
+      "name": "人文",
+      "lines": [
+        {
+          "costly": "EndNote 或 NoteExpress：管几百篇文献",
+          "freePath": "Zotero：开源免费，中文文献也能抓取元数据",
+          "refs": [
+            "freealt:ref-manager"
+          ],
+          "tip": "中文库元数据常缺项，导入后手动补作者与页码。"
+        },
+        {
+          "costly": "知网、读秀：查史料与全文",
+          "freePath": "学校图书馆入口（VPN）+ 国家哲学社会科学文献中心：后者提供免费全文",
+          "refs": [
+            "campus-soft:bnu"
+          ],
+          "tip": "读秀试读页能复制片段，但引用要回到原书页码。"
+        },
+        {
+          "costly": "ABBYY：扫描古籍与档案转文字",
+          "freePath": "夸克扫描王或 Tesseract：横排中文识别够用，竖排与异体字要人工校",
+          "refs": [
+            "freealt:ocr-scan"
+          ],
+          "tip": "拍古籍先把书页压平，别用闪光灯。"
+        }
+      ]
+    },
+    {
+      "majorId": "foreign-lang",
+      "name": "外语与小语种",
+      "lines": [
+        {
+          "costly": "DeepL Pro：整篇文档翻译",
+          "freePath": "沉浸式翻译（浏览器插件）+ 腾讯翻译君：网页与 PDF 对照阅读够用",
+          "refs": [
+            "freealt:sub-translate",
+            "freealt:sub-doc-translate"
+          ],
+          "tip": "专业术语先建自己的对照表，机翻后通读一遍。"
+        },
+        {
+          "costly": "讯飞听见：听力材料转写与字幕",
+          "freePath": "剪映识别字幕或网易见外：导出 srt 再人工校对",
+          "refs": [
+            "freealt:sub-subtitle"
+          ],
+          "tip": "小语种识别率低，转写只当草稿。"
+        },
+        {
+          "costly": "配音或录音软件会员：做听力与口语材料",
+          "freePath": "剪映朗读 + Audacity：录音降噪、剪辑、导出音频都免费",
+          "refs": [
+            "freealt:audio-tts",
+            "freealt:audio-edit"
+          ],
+          "tip": "录完先降噪再导出，底噪比口音更影响听感。"
+        }
+      ]
+    },
+    {
+      "majorId": "education",
+      "name": "教育与师范",
+      "lines": [
+        {
+          "costly": "Camtasia：录微课、加字幕与标注",
+          "freePath": "OBS Studio 录屏 + 剪映剪辑：免费，能出高清成片",
+          "refs": [
+            "freealt:screen-record",
+            "freealt:screen-edit"
+          ],
+          "tip": "录课前试录半分钟，检查麦克风与画面比例。"
+        },
+        {
+          "costly": "问卷星会员：发问卷、收数据",
+          "freePath": "腾讯问卷或问卷星免费档：题量与回收量够课程作业",
+          "refs": [
+            "freealt:survey-create"
+          ],
+          "tip": "涉及学生个人信息时，先说明用途与保存期限。"
+        },
+        {
+          "costly": "Office 订阅：做教案与课件",
+          "freePath": "Microsoft 365 教育版（学校邮箱开通）或 WPS：课件与表格够用",
+          "refs": [
+            "freealt:office-suite"
+          ],
+          "tip": "学校邮箱毕业会回收，重要课件存个人网盘。"
+        }
+      ]
+    },
+    {
+      "majorId": "design",
+      "name": "设计与艺术",
+      "lines": [
+        {
+          "costly": "Photoshop：修图、合成海报",
+          "freePath": "Photopea（网页版）或 GIMP：图层、蒙版、导出 PSD 都能接",
+          "refs": [
+            "freealt:design-raster"
+          ],
+          "tip": "Photopea 开大文件吃内存，分层存 PSD 再导 JPG。"
+        },
+        {
+          "costly": "Illustrator：矢量 LOGO 与图标",
+          "freePath": "Inkscape 或 Figma 免费档：钢笔工具与 SVG 导出够用",
+          "refs": [
+            "freealt:design-vector"
+          ],
+          "tip": "交印刷稿前把文字转曲。"
+        },
+        {
+          "costly": "After Effects、C4D：动效与三维",
+          "freePath": "DaVinci Resolve（Fusion）或 Blender：合成与三维都免费",
+          "refs": [
+            "freealt:video-vfx",
+            "freealt:video-3d"
+          ],
+          "tip": "先定分辨率与帧率，别等渲染完才发现要重做。"
+        }
+      ]
+    },
+    {
+      "majorId": "journalism",
+      "name": "新闻与传播",
+      "lines": [
+        {
+          "costly": "Premiere Pro：剪新闻片与 vlog",
+          "freePath": "DaVinci Resolve 免费版或剪映：剪辑、调色、字幕都有",
+          "refs": [
+            "freealt:video-edit"
+          ],
+          "tip": "采访原片先备份两份，别只存卡里。"
+        },
+        {
+          "costly": "讯飞听见：采访录音转写",
+          "freePath": "通义听悟或剪映识别：转写后人工校对引语",
+          "refs": [
+            "freealt:sub-subtitle",
+            "freealt:audio-tts"
+          ],
+          "tip": "录音前告知对方并征得同意。"
+        },
+        {
+          "costly": "正版图库：配图与封面",
+          "freePath": "Unsplash、Pexels（免费可商用）+ 校媒自有图库",
+          "refs": [
+            "freealt:asset-photo"
+          ],
+          "tip": "人物肖像要单独授权，别只标来源。"
+        }
+      ]
+    },
+    {
+      "majorId": "agri-life",
+      "name": "农林与生命",
+      "lines": [
+        {
+          "costly": "SPSS：田间试验与生物统计",
+          "freePath": "JASP、jamovi 或 R：方差分析、多重比较都能做",
+          "refs": [
+            "freealt:stat-analysis"
+          ],
+          "tip": "试验设计先定重复数与对照，再谈统计。"
+        },
+        {
+          "costly": "Origin：画生长曲线与柱状图",
+          "freePath": "SciDAVis 或 Python matplotlib：误差线与显著性标记可加",
+          "refs": [
+            "freealt:sci-plot"
+          ],
+          "tip": "图注写清样本量与误差类型。"
+        },
+        {
+          "costly": "BioRender：画通路与实验示意图",
+          "freePath": "Inkscape 或 draw.io：自己拼图标也能出图",
+          "refs": [
+            "freealt:sci-schematic"
+          ],
+          "tip": "用免费图标库时注意授权范围。"
+        }
+      ]
+    }
+  ]
+}

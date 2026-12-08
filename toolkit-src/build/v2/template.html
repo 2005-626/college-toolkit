@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="site：9 大场景 __COUNT__ 件工具，按设备、专业、笔记习惯与预算帮你挑出 6 件；支持搜索、筛选、收藏、分享图与并排对比，单文件离线可用。">
+<title>site · 挑工具，不是逛工具</title>
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到工具列表</a>
+<div class="sr-only" id="liveroute" aria-live="polite" aria-atomic="true"></div>
+<div class="shell">
+  <aside class="nav" id="nav">
+    <div class="brand"><span class="dot"></span><div><b>site</b><small>__COUNT__ 件 · 9 个场景</small></div></div>
+    <button class="boxbtn" id="openbox" type="button"><span>我的工具箱</span><span class="cnt zero" id="boxcount">0</span></button>
+    <nav class="navlist" id="navlist" aria-label="场景导航"></nav>
+    <div class="navplans" id="navplans" aria-label="作战手册与专业包"></div>
+    <div class="pills" id="pills">__PILLS__</div>
+    <div class="navfoot"><span>单文件 · 断网可用</span><button class="nfver" id="nfver" type="button" title="收录口径、核验方式与已知边界"></button><span>按 <kbd>?</kbd> 看快捷键</span></div>
+  </aside>
+  <main class="main" id="main" tabindex="-1">
+    <div class="pad">
+      <header class="hero">
+        <h1>先选对工具，再谈自律</h1>
+        <p class="lede">__COUNT__ 件工具、9 个场景，按设备、专业、笔记习惯和预算筛一遍；留下的每件都能说清什么时候用、第一步做什么。</p>
+        <div class="herobar">
+          <label class="search">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8.6" cy="8.6" r="5.6" stroke="currentColor" stroke-width="1.6"/><path d="M13 13l4.2 4.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            <input id="q" type="search" autocomplete="off" placeholder="搜工具名、用途或场景（按 / 聚焦）" aria-label="搜索工具">
+            <span class="qcount" id="qcount" aria-live="polite" aria-atomic="true"></span>
+            <button class="x" id="qclear" type="button" aria-label="清空搜索">×</button>
+          </label>
+          <button class="btn primary" id="wizbtn" type="button" aria-expanded="false" aria-controls="wizard">五问帮我选 →</button>
+        </div>
+        <div class="intents">
+          <p class="intents-hd">不知道从哪开始？先挑一件当下的事</p>
+          <div class="intents-row" id="intents"></div>
+        </div>
+      </header>
+
+      <section class="wizard" id="wizard" aria-label="五问帮我选">
+        <div class="wizhead">
+          <h2>五问，挑出你的 20 件</h2>
+          <span class="sub">设备 / 专业 / 笔记习惯 / 预算 / 眼下最急的事：先装 6 件，再补 8 件，留 6 件备选</span>
+          <button class="x" id="wizclose" type="button" aria-label="收起向导">×</button>
+        </div>
+        <div class="wizsteps" id="wizsteps"></div>
+        <div class="wizactions">
+          <button class="btn primary sm" id="wizgo" type="button" disabled>生成我的 20 件</button>
+          <button class="btn ghost sm" id="wizreset" type="button">重选</button>
+          <span class="note" id="wiznote">五个问题都选完就能生成</span>
+        </div>
+        <div class="wizresult" id="wizresult"></div>
+      </section>
+
+      <section class="combos" id="combos" aria-label="按任务链推荐">
+        <div class="comboshead"><h2>我要…</h2><div class="combopills" id="combopills"></div></div>
+        <div class="combocard" id="combocard"></div>
+      </section>
+
+      <section class="filterbar" id="filterbar">
+        <div class="filterhead">
+          <h2>筛选</h2>
+          <button class="toggle" id="filtertoggle" type="button" aria-expanded="false" aria-controls="chips">收起筛选 −</button>
+        </div>
+        <div class="chips" id="chips"></div>
+      </section>
+
+      <div class="statusbar">
+        <div class="hits" id="status" aria-live="polite"></div>
+        <span class="spacer"></span>
+        <button class="linkish" id="keysbtn" type="button">快捷键 ?</button>
+        <button class="linkish" id="theme" type="button">主题：跟随系统</button>
+        <button class="linkish" id="clearall" type="button">清空全部条件</button>
+      </div>
+
+      <div class="catnote" id="catnote" aria-live="polite"></div>
+
+      <section id="grid" class="grid" aria-label="工具列表"></section>
+      <div class="empty" id="empty">
+        <div class="big">🔍</div>
+        <h3>这个条件下没有工具</h3>
+        <p>大概率是条件叠得太多。试试只留一个筛选，或者换个更短的关键词（比如只搜「PDF」「文献」「导图」）。</p>
+        <div class="sugg" id="sugg"></div>
+      </div>
+    </div>
+  </main>
+  <main class="main" id="view-handbook" tabindex="-1" hidden aria-label="作战手册">
+    <div class="pad" id="hbpad"></div>
+  </main>
+  <main class="main" id="view-majors" tabindex="-1" hidden aria-label="专业包">
+    <div class="pad" id="mjpad"></div>
+  </main>
+  <main class="main" id="view-tasks" tabindex="-1" hidden aria-label="一件事清单">
+    <div class="pad" id="taskpad"></div>
+  </main>
+  <main class="main" id="view-process" tabindex="-1" hidden aria-label="办事流程">
+  <div class="pad" id="procpad"></div>
+</main>
+<main class="main" id="view-free" tabindex="-1" hidden aria-label="免费清单">
+    <div class="pad" id="freepad"></div>
+  </main>
+  <main class="main" id="view-box" tabindex="-1" hidden aria-label="别人分享的工具箱">
+    <div class="pad" id="boxpad"></div>
+  </main>
+</div>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dtitle">
+  <div class="dhead"><span class="lvl" id="dlvl"></span><h2 id="dtitle" tabindex="-1"></h2><div class="sub" id="dsub"></div><button class="x" id="dclose" type="button" aria-label="关闭详情">×</button></div>
+  <div class="dbody" id="dbody"></div>
+  <div class="dfoot" id="dfoot"></div>
+</aside>
+
+<div class="cmpbar" id="cmpbar" role="region" aria-label="对比选择">
+  <span class="cnt" id="cmpcount">0</span>
+  <span class="names" id="cmpnames">勾选卡片右下角「对比」</span>
+  <button class="btn sm" id="cmpclear" type="button">清空</button>
+  <button class="btn primary sm" id="cmpgo" type="button" disabled>并排对比</button>
+</div>
+
+<section class="sheet" id="cmpsheet" aria-label="并排对比">
+  <div class="shead"><h2>并排对比</h2><span class="sub" id="cmpsub">差异一眼可见</span><button class="x" id="cmpclose" type="button" aria-label="关闭对比">×</button></div>
+  <div class="sbody" id="cmpbody"></div>
+  <div class="sfoot"><button class="btn sm" id="cmpcopy" type="button">复制为文本</button><button class="btn sm ghost" id="cmpreset" type="button">清空已选</button></div>
+</section>
+
+<section class="sheet" id="boxsheet" aria-label="我的工具箱">
+  <div class="shead"><h2>我的工具箱</h2><span class="sub" id="boxsub">收藏会存在本机</span><button class="x" id="boxclose" type="button" aria-label="关闭工具箱">×</button></div>
+  <div class="myplans" id="myplansbox"></div>
+  <div class="sbody" id="boxbody"></div>
+  <div class="sfoot">
+    <button class="btn sm" id="boxcopy" type="button">复制为 Markdown</button>
+    <button class="btn sm" id="boxtext" type="button">复制清单</button>
+    <button class="btn sm" id="boxlink" type="button">复制分享链接</button>
+    <button class="btn sm" id="boxexport" type="button">导出 .md</button>
+    <button class="btn sm" id="boxshare" type="button">生成分享图</button>
+    <button class="btn sm ghost" id="boxclear" type="button">清空收藏</button>
+  </div>
+</section>
+
+<section class="sheet" id="stdssheet" aria-label="收录口径与核验方式">
+  <div class="shead"><h2>口径</h2><span class="sub" id="stdssub"></span><button class="x" id="stdsclose" type="button" aria-label="关闭口径说明">×</button></div>
+  <div class="sbody" id="stdsbody"></div>
+</section>
+
+<section class="sheet" id="keyssheet" aria-label="快捷键">
+  <div class="shead"><h2>快捷键</h2><span class="sub">键盘也能走完整个清单</span><button class="x" id="keysclose" type="button" aria-label="关闭快捷键">×</button></div>
+  <div class="sbody" id="keysbody"></div>
+</section>
+
+<nav class="tabbar" id="tabbar" aria-label="移动端主导航" role="tablist">
+  <button class="tab on" id="tabpick" type="button" role="tab" aria-selected="true" aria-expanded="true" aria-controls="wizard"><span class="ic">✦</span><span>挑工具</span></button>
+  <button class="tab" id="tablist" type="button" role="tab" aria-selected="false" aria-expanded="false" aria-controls="grid"><span class="ic">▤</span><span>逛清单</span></button>
+  <button class="tab" id="tabmine" type="button" role="tab" aria-selected="false" aria-expanded="false" aria-controls="boxsheet"><span class="ic">★</span><span>我的</span></button>
+</nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script id="data" type="application/json">__DATA__</script>
+<script id="meta" type="application/json">__META__</script>
+<script id="plans" type="application/json">__PLANS__</script>
+<script id="proc" type="application/json">__PROC__</script>
+<script>__JS__</script>
+</body>
+</html>

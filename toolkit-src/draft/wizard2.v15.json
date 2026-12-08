@@ -1,0 +1,1033 @@
+{
+  "version": "15",
+  "ask5": {
+    "label": "你现在最急的是",
+    "options": [
+      {
+        "v": "start",
+        "n": "开学安顿",
+        "note": "报到、宿舍、校园网、课表、快递先要跑通",
+        "kw": [
+          "报到",
+          "开学",
+          "宿舍",
+          "校园网",
+          "课表",
+          "选课",
+          "水卡",
+          "饭卡",
+          "打印",
+          "快递",
+          "外卖",
+          "体检",
+          "军训",
+          "社团",
+          "教材",
+          "图书馆",
+          "跑步",
+          "记账",
+          "洗衣",
+          "门禁"
+        ]
+      },
+      {
+        "v": "work",
+        "n": "作业与论文",
+        "note": "论文、作业、小组汇报、排版查重集中在这一段",
+        "kw": [
+          "论文",
+          "作业",
+          "小组",
+          "汇报",
+          "PPT",
+          "排版",
+          "查重",
+          "引用",
+          "文献",
+          "实验报告",
+          "开题",
+          "答辩",
+          "课程设计",
+          "周报",
+          "图表"
+        ]
+      },
+      {
+        "v": "job",
+        "n": "找实习求职",
+        "note": "简历、投递、面试、租房都要用",
+        "kw": [
+          "简历",
+          "实习",
+          "面试",
+          "求职",
+          "校招",
+          "网申",
+          "群面",
+          "自我介绍",
+          "兼职",
+          "租房",
+          "证件照",
+          "正装",
+          "发票",
+          "打印",
+          "offer",
+          "作品集"
+        ]
+      },
+      {
+        "v": "grad",
+        "n": "考研保研",
+        "note": "复习、刷题、背单词、复试与导师沟通是主线",
+        "kw": [
+          "考研",
+          "保研",
+          "复试",
+          "夏令营",
+          "真题",
+          "刷题",
+          "复习",
+          "背单词",
+          "错题",
+          "导师",
+          "专业课",
+          "笔记",
+          "专注",
+          "作息",
+          "讲座"
+        ]
+      }
+    ]
+  },
+  "tiers": [
+    {
+      "v": "must",
+      "n": "先装这 6 件",
+      "size": 6,
+      "lead": "六类各一件；某类在你的设备上没有能用的，就换一件职能相近的别类并说明原因，不硬塞。"
+    },
+    {
+      "v": "now",
+      "n": "按你现在的急事补 8 件",
+      "size": 8,
+      "lead": "从 176 件小事里挑中你最近要办的，命中就用，不够的按同类下一名补。"
+    },
+    {
+      "v": "later",
+      "n": "以后可能用上的 6 件",
+      "size": 6,
+      "lead": "六类各留一件备选，学期过半再装也不迟；要花钱的会标出来。"
+    }
+  ],
+  "whyTpl": {
+    "tpl": "{条件}，{具体动作}",
+    "maxLen": 34,
+    "condRule": "以「专业简称·设备简称，」开头（文科/理科/工科/医学生/艺术生/法商 × 只有手机/只有电脑/平板加电脑）；不强制「因为你是」；免费组不写钱相关字样",
+    "actRule": "动作取自该工具自身的 studentUse 分句（权重最高）、steps 条目、takeaway 首句、core 短语，按具体度加权后再取放得下的最长一条；必须含具体对象或具体产物，泛动词短语（记笔记、管理文件、排日程、查资料…）在候选阶段即剔除",
+    "substituteRule": "某类在该设备/预算下无合格件时不放该类任何件，改补一件职能相近的别类：按 NEAR 表类别优先级（资料→协作→笔记→文件 等）找第一个有合格件的类别；先用「与空缺类职能关键词有重合」的件筛一遍（重合 0 的不进池），再按同设备得分取第一，且类别不与已选件重复；六类都无解才放宽到全库最高分。why 写「{类}类{设备}没合格的，先用它{动作}」或「{类}类先让给{工具}，用它{动作}」",
+    "laterPaidRule": "later 段付费件写「先用替代（要花钱）」",
+    "banned": [
+      "完美",
+      "必备神器",
+      "强烈推荐",
+      "帮你更高效",
+      "提升效率",
+      "不二之选",
+      "轻松搞定",
+      "不要钱",
+      "免费",
+      "省钱",
+      "白嫖"
+    ],
+    "quotaTagRule": "免费额度件保留在 must/now，但免费口径标签必须显示「免费额度」，why 内不得出现「免费」「不要钱」等全免费暗示",
+    "majorName": {
+      "human": "文科",
+      "science": "理科",
+      "eng": "工科",
+      "med": "医学生",
+      "art": "艺术生",
+      "law": "法商"
+    },
+    "devName": {
+      "phone": "只有手机",
+      "pc": "只有电脑",
+      "both": "平板加电脑"
+    },
+    "budgetName": {
+      "free": "不花钱",
+      "sub": "可订阅",
+      "school": "学校采购"
+    }
+  },
+  "guard": {
+    "platformHard": {
+      "when": "dev=phone",
+      "allow": [
+        "android",
+        "ios",
+        "app",
+        "wechat",
+        "miniprogram"
+      ],
+      "scope": [
+        "must",
+        "now",
+        "later"
+      ]
+    },
+    "budgetHard": {
+      "when": "budget=free",
+      "denyPersonal": [
+        "免费 + 订阅",
+        "学校采购"
+      ],
+      "scope": [
+        "must",
+        "now"
+      ],
+      "allowPersonal": [
+        "永久免费",
+        "开源免费",
+        "免费额度",
+        "学生认证免费"
+      ],
+      "quotaRule": "免费额度允许，但标签必须显示「免费额度」，why 不得暗示全免费"
+    },
+    "pubmedAllow": {
+      "toolId": "pubmed",
+      "keywords": [
+        "医",
+        "药",
+        "护理",
+        "口腔",
+        "临床",
+        "预防",
+        "卫生",
+        "生物"
+      ],
+      "matchField": "专业名（6 类专业标签：人文社科/理科/工科/医学生/艺术/法商）+ 可选的细分专业文本（如「生物科学」「药学」「护理学」「口腔医学」）",
+      "rule": "专业名含 keywords 任一关键词才允许 pubmed 出现在 must/now/later；其余一律禁止",
+      "scope": [
+        "must",
+        "now",
+        "later"
+      ],
+      "gate": "且 ask 必须为 grad（考研保研）",
+      "whyKeyword": "不用专业枚举，护理/药学/口腔/公卫/生物都能命中；枚举会漏掉细分专业",
+      "examples": [
+        "医学生 + grad → 允许",
+        "理科 + grad → 禁止（理科标签不含关键词）",
+        "理科 + 细分「生物科学」+ grad → 允许",
+        "工科 + 细分「生物医学工程」+ grad → 允许",
+        "医学生 + work → 禁止（非 grad）",
+        "人文社科 + grad → 禁止"
+      ]
+    },
+    "pubmedGate": {
+      "supersededBy": "pubmedAllow",
+      "note": "t100 旧字段保留兼容，判定以 pubmedAllow 为准"
+    },
+    "slotOrder": [
+      "ai",
+      "study",
+      "notes",
+      "research",
+      "time",
+      "files",
+      "collab",
+      "slides",
+      "campus"
+    ],
+    "mustSlots": [
+      "ai",
+      "study",
+      "notes",
+      "research",
+      "time",
+      "files"
+    ],
+    "reslotOrder": [
+      "slides",
+      "collab",
+      "campus"
+    ],
+    "slotName": {
+      "ai": "AI",
+      "study": "学习",
+      "notes": "笔记",
+      "research": "文献",
+      "time": "时间",
+      "files": "文件",
+      "collab": "协作",
+      "slides": "演示",
+      "campus": "校园"
+    },
+    "reslotRule": {
+      "trigger": "某必备槽在该设备/预算硬约束下无合格件（rank 为空）",
+      "pick": "按 reslotOrder 顺序（slides → collab → campus）取第一个未被占用的槽，取该槽在该设备/预算下第 1 名",
+      "orderRationale": "按与学习任务的相关度排：演示（写论文要答辩、要做图）> 协作（小组作业、共享文档）> 校园（反诈与校园服务确实必备，但最泛）。t103 用尾部倒序（campus 先）只是为了让补位件离必备六槽最远，结果拿「国家反诈中心」去补文献格——语义诚实但帮不上查文献，学生会觉得在乱凑。视觉位置引起的误读改由角标解决（见 badgeSpec），不再靠牺牲相关度来回避",
+      "label": "补位件的 category 必须写成它真实的槽（slides/collab/campus），不得写成被顶替的槽",
+      "whyTpl": "{专业}·{设备}，{被顶槽}类在{设备名}上没合适入口，这件先补{实际槽}这一格",
+      "whyExample": "文科·只有手机，文献类在手机上没合适入口，这件先补演示这一格",
+      "whyMaxLen": 34,
+      "forbidWordsInWhy": [
+        "文献检索",
+        "查文献",
+        "找文献",
+        "管文件",
+        "文件管理",
+        "日程安排"
+      ]
+    },
+    "badgeSpec": {
+      "appliesTo": [
+        "must"
+      ],
+      "whenLevels": [
+        2,
+        3
+      ],
+      "text": "补位",
+      "textAlt": "换了一格",
+      "placement": "卡片标题行右侧，与推荐等级同一排",
+      "style": {
+        "className": "badge-reslot",
+        "size": "12px",
+        "tone": "弱化描边，不用主色，不抢推荐等级",
+        "shape": "圆角小标签"
+      },
+      "accessibility": "title 属性写完整句子「这一格原本是{被顶槽}，该类在你这台设备上没有合适工具」",
+      "mustNotReplaceLevel": "推荐等级（★首选/○备选/△特定场景）照常显示，角标是附加信息，不得替换或覆盖",
+      "purpose": "让「换了一格」在界面上可见：即便它出现在文献类的视觉位置，学生一眼知道这不是文献工具",
+      "whyNotBadgeOnly": "角标只说明「它不是这一格的专业工具」，补的是哪一格由 why 文案和 reslotNote 说明"
+    },
+    "reslotNote": {
+      "appliesTo": [
+        "must"
+      ],
+      "whenLevels": [
+        2,
+        3
+      ],
+      "text": "{被顶槽}这一类在你这台设备上暂时没有合适的，改用{实际职能}补上",
+      "example": "文献这一类在你这台设备上暂时没有合适的，改用演示补上",
+      "placement": "「先装这 6 件」这一段底部，紧跟卡片列表的一行小字",
+      "merge": "同一段内多条换槽合并成一行，多个被顶槽用「、」连接，实际职能去重后列出",
+      "distinctFromL0": "L0 的「这一类在你这台设备上暂时没有合适工具」只在连换槽都凑不满 6 槽时出现；换槽说明是常规说明，二者不同时出现",
+      "renderer": "maker 在结果页渲染；数据侧由 guard.validation.syntheticTest 给出可复现输入"
+    },
+    "forbidImpersonation": {
+      "scope": [
+        "must",
+        "now",
+        "later"
+      ],
+      "rules": [
+        "补位件的 category 只能取自身真实类别，禁止改写为被顶替的槽",
+        "被顶替的槽在该结果里必须真的缺席，不得出现 category=被顶槽 的件（不许造一个假的同类件）",
+        "why 不得出现被顶槽的职能词（文献检索/查文献/找文献/管文件/文件管理/日程安排），只能写「补上{实际槽}这一格」",
+        "六件必须分属六个不同槽，允许的槽集 = mustSlots + reslotOrder"
+      ],
+      "checks": [
+        "fakeCat=0（不存在 category 与真实类别不符的件）",
+        "distinctCats=6",
+        "whiteboard/collab 不得顶替 research/files/time",
+        "why 含「先补」与真实槽名"
+      ]
+    },
+    "nearKeywordFilter": true,
+    "nearKeywords": {
+      "ai": [
+        "问答",
+        "对话",
+        "助手",
+        "生成",
+        "模型",
+        "AI"
+      ],
+      "study": [
+        "课程",
+        "刷题",
+        "复习",
+        "背诵",
+        "单词",
+        "题",
+        "课",
+        "考试"
+      ],
+      "notes": [
+        "笔记",
+        "记录",
+        "卡片",
+        "标注",
+        "大纲",
+        "知识库",
+        "双链"
+      ],
+      "research": [
+        "文献",
+        "检索",
+        "论文",
+        "资料",
+        "阅读",
+        "翻译",
+        "题录",
+        "期刊",
+        "文档",
+        "知识库"
+      ],
+      "time": [
+        "日程",
+        "待办",
+        "任务",
+        "专注",
+        "番茄",
+        "提醒",
+        "时间",
+        "日历",
+        "计划"
+      ],
+      "files": [
+        "文件",
+        "网盘",
+        "同步",
+        "压缩",
+        "PDF",
+        "扫描",
+        "存储",
+        "备份",
+        "文档"
+      ]
+    },
+    "nearKeywordFilterNote": "t101 的筛选器保留，但只允许用于同一槽内部的排序说明；crossCategoryUse=false —— 不得作为跨职能补位的依据（t101 正是用它把白板论证成「邻近资料」）",
+    "crossCategoryUse": false,
+    "fallbackTiers": [
+      {
+        "level": 1,
+        "name": "同类直取",
+        "rule": "必备槽在自身类别内做平台硬过滤 + 预算硬过滤，取 scoreItem 第 1 名",
+        "scope": [
+          "must"
+        ],
+        "expectedShare": "正常路径；648 组真实数据全部走这一级"
+      },
+      {
+        "level": 2,
+        "name": "换槽（明示职能 + 角标）",
+        "rule": "该槽无合格件时，按 reslotOrder 顺序（slides → collab → campus）取第一个未被占用的槽的第 1 名；件按真实类别计入，带 badgeSpec 角标，why 写「{被顶槽}类在{设备}上没合适入口，这件先补{实际槽}这一格」，段底加 reslotNote 一行",
+        "scope": [
+          "must"
+        ],
+        "allowCategories": [
+          "slides",
+          "collab",
+          "campus"
+        ],
+        "forbidCategories": [
+          "被顶替的那个槽"
+        ],
+        "note": "允许「换一格」，禁止「冒充这一格」；顺序固定 slides 先，保证补位件与学习任务相关"
+      },
+      {
+        "level": 3,
+        "name": "换槽 + 放开订阅制",
+        "rule": "reslotOrder 的槽在预算硬约束下也全空时，只放开「免费 + 订阅」一档（学校采购不放宽），件必须带 badgeSpec 角标 + paid 标签，why 写「这一格只有订阅版，先试用」",
+        "scope": [
+          "must"
+        ],
+        "relax": [
+          "免费 + 订阅"
+        ],
+        "paidBadge": true,
+        "whyTpl": "{专业}·{设备}，这一格只有订阅版，先试用"
+      },
+      {
+        "level": 0,
+        "name": "缺位不硬塞",
+        "rule": "连换槽都凑不满 6 个不同槽时，该槽位不出件，该段件数 -1，结果页显示一句说明",
+        "scope": [
+          "must"
+        ],
+        "resultLine": "这一类在你这台设备上暂时没有合适工具",
+        "neverDo": "不造同类假件、不把补位件标成被顶槽、不用任意高分件填坑"
+      }
+    ],
+    "onePerCategory": {
+      "scope": "must",
+      "rule": "六件必须来自六个不同类别；某类无合格件时补一件职能相近的别类（NEAR 优先级 + 职能关键词筛池），补位件不得与已选件同类",
+      "sixSlots": [
+        "ai",
+        "study",
+        "notes",
+        "research",
+        "time",
+        "files"
+      ],
+      "nearOrder": {
+        "ai": [
+          "ai",
+          "study",
+          "campus",
+          "collab"
+        ],
+        "study": [
+          "study",
+          "ai",
+          "notes",
+          "collab"
+        ],
+        "notes": [
+          "notes",
+          "collab",
+          "files",
+          "study"
+        ],
+        "research": [
+          "research",
+          "collab",
+          "notes",
+          "files"
+        ],
+        "time": [
+          "time",
+          "campus",
+          "collab"
+        ],
+        "files": [
+          "files",
+          "collab",
+          "notes"
+        ]
+      },
+      "nearKeywords": {
+        "ai": [
+          "问答",
+          "对话",
+          "助手",
+          "生成",
+          "模型",
+          "AI"
+        ],
+        "study": [
+          "课程",
+          "刷题",
+          "复习",
+          "背诵",
+          "单词",
+          "题",
+          "课",
+          "考试"
+        ],
+        "notes": [
+          "笔记",
+          "记录",
+          "卡片",
+          "标注",
+          "大纲",
+          "知识库",
+          "双链"
+        ],
+        "research": [
+          "文献",
+          "检索",
+          "论文",
+          "资料",
+          "阅读",
+          "翻译",
+          "题录",
+          "期刊",
+          "文档",
+          "知识库"
+        ],
+        "time": [
+          "日程",
+          "待办",
+          "任务",
+          "专注",
+          "番茄",
+          "提醒",
+          "时间",
+          "日历",
+          "计划"
+        ],
+        "files": [
+          "文件",
+          "网盘",
+          "同步",
+          "压缩",
+          "PDF",
+          "扫描",
+          "存储",
+          "备份",
+          "文档"
+        ]
+      },
+      "nearMapRef": "已删除（t103）",
+      "fallbackRef": "guard.fallbackTiers",
+      "slotOrderRef": "guard.slotOrder"
+    },
+    "size": {
+      "must": 6,
+      "now": 8,
+      "later": 6,
+      "total": 20
+    },
+    "noOverlap": true,
+    "noNewTools": true,
+    "noNewTasks": true,
+    "whyMaxLen": 34,
+    "whyBanned": [
+      "完美",
+      "必备神器",
+      "强烈推荐",
+      "帮你更高效",
+      "提升效率",
+      "不二之选",
+      "轻松搞定",
+      "不要钱",
+      "免费",
+      "省钱",
+      "白嫖"
+    ],
+    "whyNeedCond": true,
+    "whyNeedAct": true,
+    "forbidMoneyDigits": true,
+    "forbidUrl": true,
+    "forbidPhoneNumber": true,
+    "validation": {
+      "byRule": "按 guard.fallbackTiers（slides→collab→campus 换槽 + 角标）重跑；selftest 段仍是 t100 快照，未按本节重算",
+      "groups": 648,
+      "slotLevels": {
+        "L1": 3888,
+        "L2": 0,
+        "L3": 0,
+        "L0": 0
+      },
+      "groupsWith": {
+        "L2": 0,
+        "L3": 0,
+        "L0": 0
+      },
+      "asyncChecks": {
+        "size": 0,
+        "dup": 0,
+        "catDup": 0,
+        "plat": 0,
+        "bud": 0,
+        "pubmed": 0,
+        "fakeCat": 0
+      },
+      "syntheticTest": [
+        {
+          "cfg": "human/phone/hand/free/start",
+          "denyCategory": "research",
+          "emptySlot": "research",
+          "offBits": "资料类 22 件全部下架",
+          "mustPicks": [
+            "Kimi",
+            "飞书妙记",
+            "OneNote",
+            "系统日历",
+            "坚果云"
+          ],
+          "reslot": {
+            "slot": "research",
+            "to": "slides",
+            "tool": "Microsoft PowerPoint",
+            "toolCategory": "slides",
+            "level": 2,
+            "paid": "学生认证免费"
+          },
+          "distinctCats": 6,
+          "fakeCat": false,
+          "reslotFirstOk": true,
+          "badge": "补位",
+          "note": "文献这一类在你这台设备上暂时没有合适的，改用演示补上",
+          "pass": true
+        },
+        {
+          "cfg": "eng/phone/mix/free/work",
+          "denyCategory": "files",
+          "emptySlot": "files",
+          "offBits": "文件类 25 件全部下架",
+          "mustPicks": [
+            "Kimi",
+            "B 站（学习区）",
+            "OneNote",
+            "秘塔 AI 搜索",
+            "系统日历"
+          ],
+          "reslot": {
+            "slot": "files",
+            "to": "slides",
+            "tool": "Microsoft PowerPoint",
+            "toolCategory": "slides",
+            "level": 2,
+            "paid": "学生认证免费"
+          },
+          "distinctCats": 6,
+          "fakeCat": false,
+          "reslotFirstOk": true,
+          "badge": "补位",
+          "note": "文件这一类在你这台设备上暂时没有合适的，改用演示补上",
+          "pass": true
+        },
+        {
+          "cfg": "law/phone/keys/free/grad",
+          "denyCategory": "time",
+          "emptySlot": "time",
+          "offBits": "时间类 9 件全部下架",
+          "mustPicks": [
+            "Kimi",
+            "飞书妙记",
+            "OneNote",
+            "秘塔 AI 搜索",
+            "PDFgear"
+          ],
+          "reslot": {
+            "slot": "time",
+            "to": "slides",
+            "tool": "Microsoft PowerPoint",
+            "toolCategory": "slides",
+            "level": 2,
+            "paid": "学生认证免费"
+          },
+          "distinctCats": 6,
+          "fakeCat": false,
+          "reslotFirstOk": true,
+          "badge": "补位",
+          "note": "时间这一类在你这台设备上暂时没有合适的，改用演示补上",
+          "pass": true
+        }
+      ],
+      "reslotTargetDistribution": {
+        "slides": 3,
+        "collab": 0,
+        "campus": 0,
+        "note": "三组合成都落 slides；collab 与 campus 只在 slides 槽已被占用时才轮到的后备位，648 组真实数据与三组合成均未触发"
+      },
+      "diffFromT103": {
+        "changed": [
+          "reslotOrder 由 campus→slides→collab 改为 slides→collab→campus（按与学习任务相关度排）",
+          "reslotRule.orderRationale 重写：说明为何不再用「离必备六槽最远」的排法",
+          "fallbackTiers L2 名称与 rule 补角标与段底说明",
+          "syntheticTest 由「国家反诈中心 / campus」改为真实重跑结果「Microsoft PowerPoint / slides」"
+        ],
+        "added": [
+          "badgeSpec（补位角标：文案「补位」/「换了一格」、位置、样式类名、无障碍 title、不得替换推荐等级）",
+          "reslotNote（换槽常规说明一行：文案模板、位置、多槽合并规则、与 L0 缺位提示的区别）"
+        ],
+        "kept": [
+          "slotOrder",
+          "mustSlots",
+          "slotName",
+          "reslotRule.whyTpl/whyMaxLen/forbidWordsInWhy",
+          "forbidImpersonation",
+          "pubmedAllow/pubmedGate",
+          "nearKeywordFilter（crossCategoryUse=false）",
+          "whyMaxLen 34",
+          "whyBanned"
+        ]
+      }
+    }
+  },
+  "selftest": {
+    "revision": "t100",
+    "groups": 648,
+    "pass": 648,
+    "fails": {
+      "size": 0,
+      "dup": 0,
+      "plat": 0,
+      "bud": 0,
+      "why": 0,
+      "whyDigit": 0,
+      "ban": 0,
+      "pubmed": 0,
+      "mismatch": 0,
+      "generic": 0,
+      "quotaTag": 0,
+      "noCond": 0,
+      "mustCatDup": 0
+    },
+    "whyMaxLen": 32,
+    "fillHistogram": {
+      "0": 486,
+      "2": 57,
+      "3": 45,
+      "4": 60
+    },
+    "actSource": {
+      "use": 11863,
+      "laterPaid": 1073,
+      "step": 24
+    },
+    "truncated": 0,
+    "substitutes": {
+      "inRealGroups": 0,
+      "note": "真实 648 组六类在全部设备/预算组合下都至少 1 件合格（见 availableMatrix），换类补位未触发；下为整类判死的合成测试",
+      "syntheticTest": [
+        {
+          "cfg": "human/phone/hand/free/start",
+          "denyCategory": "research",
+          "denyCount": 22,
+          "mustSize": 6,
+          "subs": [
+            {
+              "slot": "资料",
+              "tool": "博思白板",
+              "cat": "collab",
+              "reason": "empty",
+              "holder": "",
+              "outOfSix": true,
+              "kwHit": 1,
+              "semUsed": true,
+              "why": "文科·只有手机，资料类手机上没合格的，先用它小组开会画架构"
+            }
+          ],
+          "mustCats": [
+            "AI=Kimi(ai)",
+            "学习=飞书妙记(study)",
+            "笔记=OneNote(notes)",
+            "资料=博思白板(collab)",
+            "时间=系统日历(time)",
+            "文件=坚果云(files)"
+          ],
+          "dupIds": false,
+          "dupCats": false
+        },
+        {
+          "cfg": "science/phone/keys/free/work",
+          "denyCategory": "notes",
+          "denyCount": 16,
+          "mustSize": 6,
+          "subs": [
+            {
+              "slot": "笔记",
+              "tool": "Microsoft 365 网页版",
+              "cat": "collab",
+              "reason": "empty",
+              "holder": "",
+              "outOfSix": true,
+              "kwHit": 0,
+              "semUsed": false,
+              "why": "理科·只有手机，笔记类手机上没合格的，先用它网页版开 Word"
+            }
+          ],
+          "mustCats": [
+            "AI=Kimi(ai)",
+            "学习=飞书妙记(study)",
+            "笔记=Microsoft 365 网页版(collab)",
+            "资料=秘塔 AI 搜索(research)",
+            "时间=系统日历(time)",
+            "文件=夸克扫描王(files)"
+          ],
+          "dupIds": false,
+          "dupCats": false
+        },
+        {
+          "cfg": "law/phone/keys/school/grad",
+          "denyCategory": "time",
+          "denyCount": 9,
+          "mustSize": 6,
+          "subs": [
+            {
+              "slot": "时间",
+              "tool": "WakeUp 课程表",
+              "cat": "campus",
+              "reason": "empty",
+              "holder": "",
+              "outOfSix": true,
+              "kwHit": 1,
+              "semUsed": true,
+              "why": "法商·只有手机，时间类手机上没合格的，先用它把课表放桌面小组件"
+            }
+          ],
+          "mustCats": [
+            "AI=Kimi(ai)",
+            "学习=飞书妙记(study)",
+            "笔记=OneNote(notes)",
+            "资料=沉浸式翻译(research)",
+            "时间=WakeUp 课程表(campus)",
+            "文件=WPS PDF（含福昕对照）(files)"
+          ],
+          "dupIds": false,
+          "dupCats": false
+        },
+        {
+          "cfg": "eng/phone/mix/free/grad",
+          "denyCategory": "files",
+          "denyCount": 25,
+          "mustSize": 6,
+          "subs": [
+            {
+              "slot": "文件",
+              "tool": "博思白板",
+              "cat": "collab",
+              "reason": "empty",
+              "holder": "",
+              "outOfSix": true,
+              "kwHit": 1,
+              "semUsed": true,
+              "why": "工科·只有手机，文件类手机上没合格的，先用它小组开会画架构"
+            }
+          ],
+          "mustCats": [
+            "AI=Kimi(ai)",
+            "学习=B 站（学习区）(study)",
+            "笔记=OneNote(notes)",
+            "资料=秘塔 AI 搜索(research)",
+            "时间=系统日历(time)",
+            "文件=博思白板(collab)"
+          ],
+          "dupIds": false,
+          "dupCats": false
+        }
+      ]
+    },
+    "availableMatrix": {
+      "phone / free": {
+        "AI": "11（human/start）",
+        "学习": "8（human/start）",
+        "笔记": "5（human/start）",
+        "资料": "1（human/start）",
+        "时间": "2（human/start）",
+        "文件": "6（human/start）"
+      },
+      "phone / sub": {
+        "AI": "11（human/start）",
+        "学习": "16（human/start）",
+        "笔记": "9（human/start）",
+        "资料": "2（human/start）",
+        "时间": "5（human/start）",
+        "文件": "8（human/start）"
+      },
+      "phone / school": {
+        "AI": "11（human/start）",
+        "学习": "16（human/start）",
+        "笔记": "9（human/start）",
+        "资料": "2（human/start）",
+        "时间": "5（human/start）",
+        "文件": "8（human/start）"
+      },
+      "pc / free": {
+        "AI": "12（human/start）",
+        "学习": "10（human/start）",
+        "笔记": "6（human/start）",
+        "资料": "8（human/start）",
+        "时间": "2（human/start）",
+        "文件": "11（human/start）"
+      },
+      "pc / sub": {
+        "AI": "12（human/start）",
+        "学习": "18（human/start）",
+        "笔记": "10（human/start）",
+        "资料": "10（human/start）",
+        "时间": "5（human/start）",
+        "文件": "16（human/start）"
+      },
+      "pc / school": {
+        "AI": "12（human/start）",
+        "学习": "18（human/start）",
+        "笔记": "10（human/start）",
+        "资料": "10（human/start）",
+        "时间": "5（human/start）",
+        "文件": "16（human/start）"
+      },
+      "both / free": {
+        "AI": "12（human/start）",
+        "学习": "10（human/start）",
+        "笔记": "6（human/start）",
+        "资料": "8（human/start）",
+        "时间": "2（human/start）",
+        "文件": "11（human/start）"
+      },
+      "both / sub": {
+        "AI": "12（human/start）",
+        "学习": "18（human/start）",
+        "笔记": "10（human/start）",
+        "资料": "10（human/start）",
+        "时间": "5（human/start）",
+        "文件": "16（human/start）"
+      },
+      "both / school": {
+        "AI": "12（human/start）",
+        "学习": "18（human/start）",
+        "笔记": "10（human/start）",
+        "资料": "10（human/start）",
+        "时间": "5（human/start）",
+        "文件": "16（human/start）"
+      }
+    },
+    "mustMatchPickFirst": {
+      "same": 1524,
+      "total": 3888,
+      "rate": 39.2
+    },
+    "askStat": {
+      "start": {
+        "tasks": 22,
+        "tools": 9
+      },
+      "work": {
+        "tasks": 33,
+        "tools": 30
+      },
+      "job": {
+        "tasks": 10,
+        "tools": 8
+      },
+      "grad": {
+        "tasks": 14,
+        "tools": 16
+      }
+    },
+    "nameSpecial": [
+      {
+        "id": "carsi",
+        "name": "图书馆 VPN / CARSI",
+        "chars": "/"
+      },
+      {
+        "id": "timeblock",
+        "name": "时间块 / ATracker",
+        "chars": "/"
+      },
+      {
+        "id": "obs-jianying",
+        "name": "OBS Studio / 剪映",
+        "chars": "/"
+      },
+      {
+        "id": "ppt-template-sites",
+        "name": "PPT 模板资源站（51PPT 模板网 / 第一PPT）",
+        "chars": "/"
+      },
+      {
+        "id": "campus-system",
+        "name": "学校教务 / 一卡通 / 图书馆",
+        "chars": "//"
+      },
+      {
+        "id": "alipay-campus",
+        "name": "支付宝 / 微信「校园」服务",
+        "chars": "/"
+      },
+      {
+        "id": "campus-recruit",
+        "name": "实习与校招平台（BOSS 直聘 / 实习僧）",
+        "chars": "/"
+      },
+      {
+        "id": "campus-infra",
+        "name": "校内基础设施：自助打印 / 校园网",
+        "chars": "：/"
+      }
+    ],
+    "dataSource": {
+      "tools": "大学生工具清单/tools.json (172 件)",
+      "tasks": ".tmp/toolkit/draft/tasks.v14.json (176 条)"
+    },
+    "algorithm": "must = 六类各取硬过滤后 rankedFor 第 1 名（六件类别唯一）；某类为空时按 NEAR 表（资料→协作→笔记→文件 等）找第一个有合格件的类别，用职能关键词筛掉不相干的件后按同设备得分取第一，且类别不重复；六类都无解才放宽全库。now = ask5 命中任务按「kw 优先级→任务序」取 toolIds 去重补到 8，不足按命中类别顺序取同类第 2/3 名。later = 每类第 2 名（被占用顺延）。硬过滤 = dev=phone 须有手机端 + budget=free 排除「免费 + 订阅」「学校采购」+ pubmed 仅在 grad 且 med/science。"
+  }
+}

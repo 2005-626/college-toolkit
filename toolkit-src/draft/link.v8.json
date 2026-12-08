@@ -1,0 +1,1540 @@
+{
+ "version": 8,
+ "generatedAt": "2026-12-06",
+ "source": "link.v7.json + plans-life.json(6 条) + plans-life2.json(3 条突发) 的真引用合并",
+ "rule": "真引用优先：凡被任一手册步骤引用的工具进 index（卡片显示「出现在 N 条手册」）；未被引用的才留 fallbackNote（显示「什么时候用」）；同一工具不得同时属于两者",
+ "index": {
+  "claude": [
+   {
+    "planId": "course-paper",
+    "stepNo": 5,
+    "stepTitle": "让 AI 给三个提纲，选一个",
+    "day": "第 2 天"
+   }
+  ],
+  "kimi": [
+   {
+    "planId": "lecture-to-notes",
+    "stepNo": 4,
+    "stepTitle": "把稿子压成三级骨架",
+    "day": "课后"
+   },
+   {
+    "planId": "class-presentation",
+    "stepNo": 7,
+    "stepTitle": "让 AI 当老师提 5 个问题",
+    "day": "第 4 天"
+   },
+   {
+    "planId": "coding-assignment",
+    "stepNo": 1,
+    "stepTitle": "读题定输入输出与边界",
+    "day": "第 1 天"
+   },
+   {
+    "planId": "life-plagiarism",
+    "stepNo": 4,
+    "day": "第 2 天",
+    "stepTitle": "逐句改写而不是换词"
+   }
+  ],
+  "deepseek": [
+   {
+    "planId": "group-project",
+    "stepNo": 6,
+    "stepTitle": "交叉检查逻辑与引用",
+    "day": "第 6 天"
+   },
+   {
+    "planId": "data-homework",
+    "stepNo": 6,
+    "stepTitle": "按证据写结论",
+    "day": "第 3 天"
+   },
+   {
+    "planId": "coding-assignment",
+    "stepNo": 1,
+    "stepTitle": "读题定输入输出与边界",
+    "day": "第 1 天"
+   },
+   {
+    "planId": "coding-assignment",
+    "stepNo": 3,
+    "stepTitle": "一次只实现一个函数",
+    "day": "第 2 天"
+   },
+   {
+    "planId": "coding-assignment",
+    "stepNo": 4,
+    "stepTitle": "跑不通先查版本与环境",
+    "day": "第 3 天"
+   },
+   {
+    "planId": "coding-assignment",
+    "stepNo": 5,
+    "stepTitle": "定位真正的错误",
+    "day": "第 3 天"
+   },
+   {
+    "planId": "coding-assignment",
+    "stepNo": 6,
+    "stepTitle": "补边界与异常输入",
+    "day": "第 4 天"
+   },
+   {
+    "planId": "coding-assignment",
+    "stepNo": 7,
+    "stepTitle": "提交前自检",
+    "day": "第 5 天"
+   },
+   {
+    "planId": "internship-apply",
+    "stepNo": 3,
+    "stepTitle": "每条经历改成结果句",
+    "day": "第 2 天"
+   },
+   {
+    "planId": "internship-apply",
+    "stepNo": 6,
+    "stepTitle": "准备 3 个能讲的故事",
+    "day": "第 5 天"
+   },
+   {
+    "planId": "internship-apply",
+    "stepNo": 7,
+    "stepTitle": "模拟面试并录音",
+    "day": "第 6 天"
+   },
+   {
+    "planId": "grad-application",
+    "stepNo": 3,
+    "stepTitle": "写个人陈述初稿",
+    "day": "第 3 天"
+   },
+   {
+    "planId": "grad-application",
+    "stepNo": 5,
+    "stepTitle": "写研究计划或学习计划",
+    "day": "第 7 天"
+   },
+   {
+    "planId": "life-plagiarism",
+    "stepNo": 4,
+    "day": "第 2 天",
+    "stepTitle": "逐句改写而不是换词"
+   },
+   {
+    "planId": "life-money",
+    "stepNo": 5,
+    "day": "月末",
+    "stepTitle": "看钱花在哪"
+   },
+   {
+    "planId": "life-net-down",
+    "stepNo": 4,
+    "stepTitle": "把报障要素凑齐",
+    "day": "第 20 分钟"
+   },
+   {
+    "planId": "life-package-lost",
+    "stepNo": 4,
+    "stepTitle": "跟卖家只说要什么",
+    "day": "第 25 分钟"
+   }
+  ],
+  "feishu-minutes": [
+   {
+    "planId": "lecture-to-notes",
+    "stepNo": 1,
+    "stepTitle": "开录音前先报课程与章节",
+    "day": "课前"
+   },
+   {
+    "planId": "lecture-to-notes",
+    "stepNo": 2,
+    "stepTitle": "上传音频，等转写跑完",
+    "day": "课后"
+   },
+   {
+    "planId": "lecture-to-notes",
+    "stepNo": 3,
+    "stepTitle": "逐段校对术语与公式",
+    "day": "课后"
+   }
+  ],
+  "anki": [
+   {
+    "planId": "exam-cram",
+    "stepNo": 4,
+    "stepTitle": "把高频点做成卡片",
+    "day": "第 5 天"
+   },
+   {
+    "planId": "exam-cram",
+    "stepNo": 5,
+    "stepTitle": "背卡加做题，错题回填",
+    "day": "第 6–12 天"
+   },
+   {
+    "planId": "exam-cram",
+    "stepNo": 7,
+    "stepTitle": "只看错题与到期卡",
+    "day": "第 14 天"
+   },
+   {
+    "planId": "lecture-to-notes",
+    "stepNo": 6,
+    "stepTitle": "归档进课程库并抽卡",
+    "day": "课后"
+   }
+  ],
+  "mubu": [
+   {
+    "planId": "exam-cram",
+    "stepNo": 1,
+    "stepTitle": "拉出考纲与题型分值",
+    "day": "第 1 天"
+   }
+  ],
+  "quizlet": [
+   {
+    "planId": "exam-cram",
+    "stepNo": 5,
+    "stepTitle": "背卡加做题，错题回填",
+    "day": "第 6–12 天"
+   }
+  ],
+  "xmind": [
+   {
+    "planId": "exam-cram",
+    "stepNo": 3,
+    "stepTitle": "过教材，画成一张导图",
+    "day": "第 2–4 天"
+   }
+  ],
+  "excalidraw": [
+   {
+    "planId": "semester-notes",
+    "stepNo": 5,
+    "stepTitle": "画一张全学期知识地图",
+    "day": "第 4 天"
+   }
+  ],
+  "obsidian": [
+   {
+    "planId": "lecture-to-notes",
+    "stepNo": 6,
+    "stepTitle": "归档进课程库并抽卡",
+    "day": "课后"
+   },
+   {
+    "planId": "semester-notes",
+    "stepNo": 2,
+    "stepTitle": "定死目录结构与命名",
+    "day": "第 1 天"
+   },
+   {
+    "planId": "semester-notes",
+    "stepNo": 3,
+    "stepTitle": "按周搬进库，补齐开头三行",
+    "day": "第 2 天"
+   },
+   {
+    "planId": "semester-notes",
+    "stepNo": 4,
+    "stepTitle": "抽概念页，给高频词落点",
+    "day": "第 3 天"
+   }
+  ],
+  "zotero": [
+   {
+    "planId": "course-paper",
+    "stepNo": 2,
+    "stepTitle": "按相关度筛 10 篇导入 Zotero",
+    "day": "第 1 天"
+   },
+   {
+    "planId": "course-paper",
+    "stepNo": 3,
+    "stepTitle": "读摘要，给每篇写三行卡",
+    "day": "第 1 天"
+   },
+   {
+    "planId": "course-paper",
+    "stepNo": 4,
+    "stepTitle": "精读 4 篇，标出可引用句",
+    "day": "第 2 天"
+   },
+   {
+    "planId": "course-paper",
+    "stepNo": 7,
+    "stepTitle": "把占位引用换成真条目",
+    "day": "第 3 天"
+   },
+   {
+    "planId": "lit-review",
+    "stepNo": 3,
+    "stepTitle": "按统一标准筛，写去留理由",
+    "day": "第 2 天"
+   },
+   {
+    "planId": "lit-review",
+    "stepNo": 4,
+    "stepTitle": "做矩阵：行=文献，列=问题/方法/结论",
+    "day": "第 3 天"
+   },
+   {
+    "planId": "lit-review",
+    "stepNo": 5,
+    "stepTitle": "精读 6 篇核心，边读边填格",
+    "day": "第 4 天"
+   },
+   {
+    "planId": "life-plagiarism",
+    "stepNo": 1,
+    "day": "第 1 天",
+    "stepTitle": "先自查每处引用"
+   },
+   {
+    "planId": "life-plagiarism",
+    "stepNo": 5,
+    "day": "第 3 天",
+    "stepTitle": "统一参考文献格式"
+   }
+  ],
+  "cnki": [
+   {
+    "planId": "course-paper",
+    "stepNo": 1,
+    "stepTitle": "在知网定检索式，记下命中量",
+    "day": "第 1 天"
+   },
+   {
+    "planId": "course-paper",
+    "stepNo": 2,
+    "stepTitle": "按相关度筛 10 篇导入 Zotero",
+    "day": "第 1 天"
+   },
+   {
+    "planId": "lit-review",
+    "stepNo": 2,
+    "stepTitle": "中文库补检，专找综述",
+    "day": "第 1 天"
+   },
+   {
+    "planId": "life-plagiarism",
+    "stepNo": 2,
+    "day": "第 1 天",
+    "stepTitle": "走学校统一查重入口"
+   },
+   {
+    "planId": "life-plagiarism",
+    "stepNo": 3,
+    "day": "第 2 天",
+    "stepTitle": "读懂报告标红的来源"
+   },
+   {
+    "planId": "life-plagiarism",
+    "stepNo": 6,
+    "day": "第 3 天",
+    "stepTitle": "交之前再跑一遍"
+   }
+  ],
+  "zhiyun": [
+   {
+    "planId": "course-paper",
+    "stepNo": 4,
+    "stepTitle": "精读 4 篇，标出可引用句",
+    "day": "第 2 天"
+   },
+   {
+    "planId": "lit-review",
+    "stepNo": 5,
+    "stepTitle": "精读 6 篇核心，边读边填格",
+    "day": "第 4 天"
+   }
+  ],
+  "google-scholar": [
+   {
+    "planId": "lit-review",
+    "stepNo": 1,
+    "stepTitle": "写下检索式并记录命中量",
+    "day": "第 1 天"
+   }
+  ],
+  "spss": [
+   {
+    "planId": "data-homework",
+    "stepNo": 4,
+    "stepTitle": "做检验并记前提",
+    "day": "第 2 天"
+   }
+  ],
+  "tencent-docs": [
+   {
+    "planId": "course-paper",
+    "stepNo": 6,
+    "stepTitle": "按提纲分节写正文",
+    "day": "第 3 天"
+   },
+   {
+    "planId": "lit-review",
+    "stepNo": 4,
+    "stepTitle": "做矩阵：行=文献，列=问题/方法/结论",
+    "day": "第 3 天"
+   },
+   {
+    "planId": "lit-review",
+    "stepNo": 6,
+    "stepTitle": "按争论点写，不按文献罗列",
+    "day": "第 6 天"
+   },
+   {
+    "planId": "lit-review",
+    "stepNo": 7,
+    "stepTitle": "补引用、查遗漏、通读一遍",
+    "day": "第 7 天"
+   },
+   {
+    "planId": "class-presentation",
+    "stepNo": 1,
+    "stepTitle": "用一句话写清结论",
+    "day": "第 1 天"
+   },
+   {
+    "planId": "life-plagiarism",
+    "stepNo": 1,
+    "day": "第 1 天",
+    "stepTitle": "先自查每处引用"
+   },
+   {
+    "planId": "life-net-down",
+    "stepNo": 2,
+    "stepTitle": "开手机热点先把作业交了",
+    "day": "第 5 分钟"
+   }
+  ],
+  "feishu-docs": [
+   {
+    "planId": "group-project",
+    "stepNo": 1,
+    "stepTitle": "把作业要求拆成 4–6 个可交付小块",
+    "day": "第 1 天"
+   },
+   {
+    "planId": "group-project",
+    "stepNo": 3,
+    "stepTitle": "各自写初稿，只写自己那块",
+    "day": "第 2 天"
+   },
+   {
+    "planId": "group-project",
+    "stepNo": 4,
+    "stepTitle": "回收进度，不点名催",
+    "day": "第 4 天"
+   },
+   {
+    "planId": "group-project",
+    "stepNo": 5,
+    "stepTitle": "合并成一份，统一格式",
+    "day": "第 5 天"
+   },
+   {
+    "planId": "group-project",
+    "stepNo": 6,
+    "stepTitle": "交叉检查逻辑与引用",
+    "day": "第 6 天"
+   },
+   {
+    "planId": "grad-application",
+    "stepNo": 3,
+    "stepTitle": "写个人陈述初稿",
+    "day": "第 3 天"
+   },
+   {
+    "planId": "grad-application",
+    "stepNo": 4,
+    "stepTitle": "请老师写推荐信",
+    "day": "第 5 天"
+   },
+   {
+    "planId": "grad-application",
+    "stepNo": 5,
+    "stepTitle": "写研究计划或学习计划",
+    "day": "第 7 天"
+   },
+   {
+    "planId": "club-event",
+    "stepNo": 1,
+    "stepTitle": "先定活动、预算与负责人",
+    "day": "第 1 天"
+   },
+   {
+    "planId": "club-event",
+    "stepNo": 4,
+    "stepTitle": "写通知并发到各群",
+    "day": "第 3 天"
+   },
+   {
+    "planId": "club-event",
+    "stepNo": 6,
+    "stepTitle": "提醒未填的人",
+    "day": "第 5 天"
+   },
+   {
+    "planId": "club-event",
+    "stepNo": 8,
+    "stepTitle": "写复盘并发回顾",
+    "day": "第 7 天"
+   }
+  ],
+  "m365-web": [
+   {
+    "planId": "data-homework",
+    "stepNo": 1,
+    "stepTitle": "先看清题目要回答什么",
+    "day": "第 1 天"
+   },
+   {
+    "planId": "data-homework",
+    "stepNo": 2,
+    "stepTitle": "清洗数据并留副本",
+    "day": "第 1 天"
+   },
+   {
+    "planId": "data-homework",
+    "stepNo": 3,
+    "stepTitle": "做描述统计",
+    "day": "第 2 天"
+   },
+   {
+    "planId": "data-homework",
+    "stepNo": 5,
+    "stepTitle": "出图并统一样式",
+    "day": "第 3 天"
+   },
+   {
+    "planId": "internship-apply",
+    "stepNo": 2,
+    "stepTitle": "把简历删到一页",
+    "day": "第 1 天"
+   },
+   {
+    "planId": "club-event",
+    "stepNo": 5,
+    "stepTitle": "统计报名与忌口",
+    "day": "第 4 天"
+   }
+  ],
+  "tencent-meeting": [
+   {
+    "planId": "internship-apply",
+    "stepNo": 7,
+    "stepTitle": "模拟面试并录音",
+    "day": "第 6 天"
+   }
+  ],
+  "github-desktop": [
+   {
+    "planId": "coding-assignment",
+    "stepNo": 2,
+    "stepTitle": "先搭一个能跑的最小骨架",
+    "day": "第 1 天"
+   },
+   {
+    "planId": "coding-assignment",
+    "stepNo": 7,
+    "stepTitle": "提交前自检",
+    "day": "第 5 天"
+   },
+   {
+    "planId": "coding-assignment",
+    "stepNo": 8,
+    "stepTitle": "按课程要求交付",
+    "day": "第 5 天"
+   }
+  ],
+  "wjx": [
+   {
+    "planId": "club-event",
+    "stepNo": 2,
+    "stepTitle": "做报名表并自测",
+    "day": "第 2 天"
+   },
+   {
+    "planId": "club-event",
+    "stepNo": 4,
+    "stepTitle": "写通知并发到各群",
+    "day": "第 3 天"
+   },
+   {
+    "planId": "club-event",
+    "stepNo": 5,
+    "stepTitle": "统计报名与忌口",
+    "day": "第 4 天"
+   },
+   {
+    "planId": "club-event",
+    "stepNo": 6,
+    "stepTitle": "提醒未填的人",
+    "day": "第 5 天"
+   }
+  ],
+  "feishu-bitable": [
+   {
+    "planId": "group-project",
+    "stepNo": 2,
+    "stepTitle": "把分工变成能看见的进度表",
+    "day": "第 1 天"
+   },
+   {
+    "planId": "group-project",
+    "stepNo": 4,
+    "stepTitle": "回收进度，不点名催",
+    "day": "第 4 天"
+   },
+   {
+    "planId": "grad-application",
+    "stepNo": 1,
+    "stepTitle": "列材料清单与截止日",
+    "day": "第 1 天"
+   },
+   {
+    "planId": "grad-application",
+    "stepNo": 7,
+    "stepTitle": "先在系统里试填",
+    "day": "第 9 天"
+   }
+  ],
+  "ticktick": [
+   {
+    "planId": "exam-cram",
+    "stepNo": 2,
+    "stepTitle": "把 14 天拆成每天一任务",
+    "day": "第 1 天"
+   }
+  ],
+  "nutstore": [
+   {
+    "planId": "semester-notes",
+    "stepNo": 6,
+    "stepTitle": "备份到云盘并开同步",
+    "day": "第 5 天"
+   },
+   {
+    "planId": "grad-application",
+    "stepNo": 6,
+    "stepTitle": "材料统一归档",
+    "day": "第 8 天"
+   },
+   {
+    "planId": "life-first-week",
+    "stepNo": 7,
+    "day": "第 3 天",
+    "stepTitle": "第一周结束前逐项自查"
+   },
+   {
+    "planId": "life-doc-scan",
+    "stepNo": 2,
+    "day": "第 1 天",
+    "stepTitle": "按学期_用途_姓名改名"
+   },
+   {
+    "planId": "life-doc-scan",
+    "stepNo": 3,
+    "day": "第 1 天",
+    "stepTitle": "归档到云盘并留一份"
+   },
+   {
+    "planId": "life-doc-lost",
+    "stepNo": 6,
+    "stepTitle": "重要证件存进云盘",
+    "day": "当天晚上"
+   }
+  ],
+  "everything": [
+   {
+    "planId": "semester-notes",
+    "stepNo": 1,
+    "stepTitle": "把散在各处的课件收拢",
+    "day": "第 1 天"
+   },
+   {
+    "planId": "coding-assignment",
+    "stepNo": 4,
+    "stepTitle": "跑不通先查版本与环境",
+    "day": "第 3 天"
+   }
+  ],
+  "snipaste": [
+   {
+    "planId": "lecture-to-notes",
+    "stepNo": 5,
+    "stepTitle": "补板书照片到对应小节",
+    "day": "课后"
+   },
+   {
+    "planId": "club-event",
+    "stepNo": 7,
+    "stepTitle": "现场留图与签到",
+    "day": "第 6 天"
+   }
+  ],
+  "wps-pdf": [
+   {
+    "planId": "group-project",
+    "stepNo": 7,
+    "stepTitle": "导出定稿并提交",
+    "day": "第 7 天"
+   },
+   {
+    "planId": "data-homework",
+    "stepNo": 7,
+    "stepTitle": "导出交作业",
+    "day": "第 3 天"
+   },
+   {
+    "planId": "internship-apply",
+    "stepNo": 4,
+    "stepTitle": "导出 PDF 并检查",
+    "day": "第 2 天"
+   },
+   {
+    "planId": "life-first-week",
+    "stepNo": 4,
+    "day": "第 2 天",
+    "stepTitle": "摸清最近的打印点"
+   },
+   {
+    "planId": "life-doc-scan",
+    "stepNo": 5,
+    "day": "第 2 天",
+    "stepTitle": "打印前检查页边距"
+   },
+   {
+    "planId": "life-print",
+    "stepNo": 1,
+    "day": "第 1 天",
+    "stepTitle": "先把文档转成 PDF"
+   }
+  ],
+  "quark-scanner": [
+   {
+    "planId": "grad-application",
+    "stepNo": 2,
+    "stepTitle": "办成绩单与在读证明",
+    "day": "第 2 天"
+   },
+   {
+    "planId": "life-first-week",
+    "stepNo": 1,
+    "day": "第 1 天",
+    "stepTitle": "拍证件照并扫材料"
+   },
+   {
+    "planId": "life-doc-scan",
+    "stepNo": 1,
+    "day": "第 1 天",
+    "stepTitle": "用手机把材料扫成 PDF"
+   },
+   {
+    "planId": "life-doc-lost",
+    "stepNo": 4,
+    "stepTitle": "先领一张临时凭证",
+    "day": "第 2 小时"
+   },
+   {
+    "planId": "life-doc-lost",
+    "stepNo": 6,
+    "stepTitle": "重要证件存进云盘",
+    "day": "当天晚上"
+   }
+  ],
+  "powerpoint": [
+   {
+    "planId": "class-presentation",
+    "stepNo": 2,
+    "stepTitle": "按结论搭 6 页骨架",
+    "day": "第 1 天"
+   },
+   {
+    "planId": "class-presentation",
+    "stepNo": 4,
+    "stepTitle": "给关键页配图或图表",
+    "day": "第 2 天"
+   },
+   {
+    "planId": "data-homework",
+    "stepNo": 5,
+    "stepTitle": "出图并统一样式",
+    "day": "第 3 天"
+   }
+  ],
+  "canva": [
+   {
+    "planId": "club-event",
+    "stepNo": 3,
+    "stepTitle": "用模板做海报",
+    "day": "第 2 天"
+   },
+   {
+    "planId": "club-event",
+    "stepNo": 8,
+    "stepTitle": "写复盘并发回顾",
+    "day": "第 7 天"
+   }
+  ],
+  "islide": [
+   {
+    "planId": "class-presentation",
+    "stepNo": 5,
+    "stepTitle": "统一字体、字号与对齐",
+    "day": "第 3 天"
+   }
+  ],
+  "obs-jianying": [
+   {
+    "planId": "class-presentation",
+    "stepNo": 6,
+    "stepTitle": "录一遍，掐时间，删话",
+    "day": "第 3 天"
+   },
+   {
+    "planId": "club-event",
+    "stepNo": 7,
+    "stepTitle": "现场留图与签到",
+    "day": "第 6 天"
+   }
+  ],
+  "ppt-template-sites": [
+   {
+    "planId": "class-presentation",
+    "stepNo": 3,
+    "stepTitle": "换模板，只换母版",
+    "day": "第 2 天"
+   }
+  ],
+  "campus-system": [
+   {
+    "planId": "group-project",
+    "stepNo": 7,
+    "stepTitle": "导出定稿并提交",
+    "day": "第 7 天"
+   },
+   {
+    "planId": "coding-assignment",
+    "stepNo": 8,
+    "stepTitle": "按课程要求交付",
+    "day": "第 5 天"
+   },
+   {
+    "planId": "grad-application",
+    "stepNo": 2,
+    "stepTitle": "办成绩单与在读证明",
+    "day": "第 2 天"
+   },
+   {
+    "planId": "grad-application",
+    "stepNo": 7,
+    "stepTitle": "先在系统里试填",
+    "day": "第 9 天"
+   },
+   {
+    "planId": "grad-application",
+    "stepNo": 8,
+    "stepTitle": "正式提交并留凭证",
+    "day": "第 10 天"
+   },
+   {
+    "planId": "life-first-week",
+    "stepNo": 2,
+    "day": "第 1 天",
+    "stepTitle": "激活校园卡并绑一卡通"
+   },
+   {
+    "planId": "life-first-week",
+    "stepNo": 6,
+    "day": "第 3 天",
+    "stepTitle": "按通知装齐必需 App"
+   },
+   {
+    "planId": "life-first-week",
+    "stepNo": 7,
+    "day": "第 3 天",
+    "stepTitle": "第一周结束前逐项自查"
+   },
+   {
+    "planId": "life-used-books",
+    "stepNo": 1,
+    "day": "第 1 天",
+    "stepTitle": "先问清要不要正版"
+   },
+   {
+    "planId": "life-doc-lost",
+    "stepNo": 1,
+    "stepTitle": "先把三张卡挂失",
+    "day": "第 0 分钟"
+   },
+   {
+    "planId": "life-doc-lost",
+    "stepNo": 2,
+    "stepTitle": "查最近的补办点",
+    "day": "第 30 分钟"
+   },
+   {
+    "planId": "life-doc-lost",
+    "stepNo": 3,
+    "stepTitle": "问清异地补办材料",
+    "day": "第 1 小时"
+   },
+   {
+    "planId": "life-doc-lost",
+    "stepNo": 4,
+    "stepTitle": "先领一张临时凭证",
+    "day": "第 2 小时"
+   },
+   {
+    "planId": "life-doc-lost",
+    "stepNo": 5,
+    "stepTitle": "把关联授权改一遍",
+    "day": "当天下午"
+   }
+  ],
+  "campus-recruit": [
+   {
+    "planId": "internship-apply",
+    "stepNo": 1,
+    "stepTitle": "先定岗位，抄 JD 关键词",
+    "day": "第 1 天"
+   },
+   {
+    "planId": "internship-apply",
+    "stepNo": 5,
+    "stepTitle": "按岗位批量投递",
+    "day": "第 3 天"
+   },
+   {
+    "planId": "internship-apply",
+    "stepNo": 8,
+    "stepTitle": "复盘并调整方向",
+    "day": "第 7 天"
+   }
+  ],
+  "fenbi": [
+   {
+    "planId": "exam-cram",
+    "stepNo": 5,
+    "stepTitle": "背卡加做题，错题回填",
+    "day": "第 6–12 天"
+   },
+   {
+    "planId": "exam-cram",
+    "stepNo": 6,
+    "stepTitle": "整卷模拟一次，计时",
+    "day": "第 13 天"
+   }
+  ],
+  "vs-code": [
+   {
+    "planId": "coding-assignment",
+    "stepNo": 2,
+    "stepTitle": "先搭一个能跑的最小骨架",
+    "day": "第 1 天"
+   }
+  ],
+  "onedrive": [
+   {
+    "planId": "data-homework",
+    "stepNo": 1,
+    "stepTitle": "先看清题目要回答什么",
+    "day": "第 1 天"
+   },
+   {
+    "planId": "life-doc-scan",
+    "stepNo": 3,
+    "day": "第 1 天",
+    "stepTitle": "归档到云盘并留一份"
+   }
+  ],
+  "alipay-campus": [
+   {
+    "planId": "life-first-week",
+    "stepNo": 2,
+    "day": "第 1 天",
+    "stepTitle": "激活校园卡并绑一卡通"
+   },
+   {
+    "planId": "life-money",
+    "stepNo": 2,
+    "day": "第 1 天",
+    "stepTitle": "把学生认证都开一遍"
+   },
+   {
+    "planId": "life-doc-lost",
+    "stepNo": 1,
+    "stepTitle": "先把三张卡挂失",
+    "day": "第 0 分钟"
+   }
+  ],
+  "carsi": [
+   {
+    "planId": "life-first-week",
+    "stepNo": 3,
+    "day": "第 1 天",
+    "stepTitle": "配好校园网与校外访问"
+   }
+  ],
+  "campus-infra": [
+   {
+    "planId": "life-first-week",
+    "stepNo": 3,
+    "day": "第 1 天",
+    "stepTitle": "配好校园网与校外访问"
+   },
+   {
+    "planId": "life-first-week",
+    "stepNo": 4,
+    "day": "第 2 天",
+    "stepTitle": "摸清最近的打印点"
+   },
+   {
+    "planId": "life-print",
+    "stepNo": 3,
+    "day": "第 1 天",
+    "stepTitle": "按装订方式排版面"
+   },
+   {
+    "planId": "life-print",
+    "stepNo": 4,
+    "day": "第 2 天",
+    "stepTitle": "文件传到打印机"
+   },
+   {
+    "planId": "life-print",
+    "stepNo": 5,
+    "day": "第 2 天",
+    "stepTitle": "取件前逐页翻一遍"
+   },
+   {
+    "planId": "life-net-down",
+    "stepNo": 1,
+    "stepTitle": "先问隔壁是不是也断了",
+    "day": "第 0 分钟"
+   },
+   {
+    "planId": "life-net-down",
+    "stepNo": 3,
+    "stepTitle": "按顺序重启一遍网络",
+    "day": "第 10 分钟"
+   },
+   {
+    "planId": "life-net-down",
+    "stepNo": 4,
+    "stepTitle": "把报障要素凑齐",
+    "day": "第 20 分钟"
+   },
+   {
+    "planId": "life-net-down",
+    "stepNo": 5,
+    "stepTitle": "认证页打不开就换路",
+    "day": "第 25 分钟"
+   },
+   {
+    "planId": "life-net-down",
+    "stepNo": 6,
+    "stepTitle": "记下报障单号跟进",
+    "day": "第 30 分钟"
+   }
+  ],
+  "wakeup": [
+   {
+    "planId": "life-first-week",
+    "stepNo": 5,
+    "day": "第 2 天",
+    "stepTitle": "把课表导进手机"
+   },
+   {
+    "planId": "life-first-week",
+    "stepNo": 6,
+    "day": "第 3 天",
+    "stepTitle": "按通知装齐必需 App"
+   },
+   {
+    "planId": "life-doc-lost",
+    "stepNo": 5,
+    "stepTitle": "把关联授权改一遍",
+    "day": "当天下午"
+   }
+  ],
+  "system-calendar": [
+   {
+    "planId": "life-first-week",
+    "stepNo": 5,
+    "day": "第 2 天",
+    "stepTitle": "把课表导进手机"
+   },
+   {
+    "planId": "life-money",
+    "stepNo": 4,
+    "day": "每周日",
+    "stepTitle": "每周固定对一次账"
+   },
+   {
+    "planId": "life-net-down",
+    "stepNo": 6,
+    "stepTitle": "记下报障单号跟进",
+    "day": "第 30 分钟"
+   }
+  ],
+  "vp": [
+   {
+    "planId": "life-plagiarism",
+    "stepNo": 2,
+    "day": "第 1 天",
+    "stepTitle": "走学校统一查重入口"
+   }
+  ],
+  "endnote": [
+   {
+    "planId": "life-plagiarism",
+    "stepNo": 5,
+    "day": "第 3 天",
+    "stepTitle": "统一参考文献格式"
+   }
+  ],
+  "xianyu": [
+   {
+    "planId": "life-used-books",
+    "stepNo": 2,
+    "day": "第 1 天",
+    "stepTitle": "三个渠道比一遍价"
+   },
+   {
+    "planId": "life-used-books",
+    "stepNo": 4,
+    "day": "第 2 天",
+    "stepTitle": "核对版次与配套码"
+   },
+   {
+    "planId": "life-used-books",
+    "stepNo": 6,
+    "day": "学期末",
+    "stepTitle": "把用不上的书回卖"
+   },
+   {
+    "planId": "life-money",
+    "stepNo": 3,
+    "day": "第 2 天",
+    "stepTitle": "大件先看二手"
+   }
+  ],
+  "duozhuayu": [
+   {
+    "planId": "life-used-books",
+    "stepNo": 2,
+    "day": "第 1 天",
+    "stepTitle": "三个渠道比一遍价"
+   },
+   {
+    "planId": "life-used-books",
+    "stepNo": 3,
+    "day": "第 1 天",
+    "stepTitle": "先查多抓鱼收不收"
+   },
+   {
+    "planId": "life-used-books",
+    "stepNo": 5,
+    "day": "第 2 天",
+    "stepTitle": "绝版书去孔夫子找"
+   },
+   {
+    "planId": "life-used-books",
+    "stepNo": 6,
+    "day": "学期末",
+    "stepTitle": "把用不上的书回卖"
+   },
+   {
+    "planId": "life-money",
+    "stepNo": 3,
+    "day": "第 2 天",
+    "stepTitle": "大件先看二手"
+   }
+  ],
+  "kongfz": [
+   {
+    "planId": "life-used-books",
+    "stepNo": 4,
+    "day": "第 2 天",
+    "stepTitle": "核对版次与配套码"
+   },
+   {
+    "planId": "life-used-books",
+    "stepNo": 5,
+    "day": "第 2 天",
+    "stepTitle": "绝版书去孔夫子找"
+   }
+  ],
+  "pdf24": [
+   {
+    "planId": "life-doc-scan",
+    "stepNo": 4,
+    "day": "第 2 天",
+    "stepTitle": "把多份材料并成一份"
+   },
+   {
+    "planId": "life-print",
+    "stepNo": 2,
+    "day": "第 1 天",
+    "stepTitle": "确认字体都嵌进去了"
+   }
+  ],
+  "pdfgear": [
+   {
+    "planId": "life-print",
+    "stepNo": 2,
+    "day": "第 1 天",
+    "stepTitle": "确认字体都嵌进去了"
+   }
+  ],
+  "localsend": [
+   {
+    "planId": "life-print",
+    "stepNo": 4,
+    "day": "第 2 天",
+    "stepTitle": "文件传到打印机"
+   }
+  ],
+  "7zip": [
+   {
+    "planId": "life-print",
+    "stepNo": 5,
+    "day": "第 2 天",
+    "stepTitle": "取件前逐页翻一遍"
+   }
+  ],
+  "shayu-jizhang": [
+   {
+    "planId": "life-money",
+    "stepNo": 1,
+    "day": "第 1 天",
+    "stepTitle": "只建三个分类"
+   },
+   {
+    "planId": "life-money",
+    "stepNo": 4,
+    "day": "每周日",
+    "stepTitle": "每周固定对一次账"
+   },
+   {
+    "planId": "life-money",
+    "stepNo": 5,
+    "day": "月末",
+    "stepTitle": "看钱花在哪"
+   },
+   {
+    "planId": "life-money",
+    "stepNo": 6,
+    "day": "月末",
+    "stepTitle": "给下月定一条上限"
+   }
+  ],
+  "cainiao": [
+   {
+    "planId": "life-package-lost",
+    "stepNo": 1,
+    "stepTitle": "看清物流最后停在哪",
+    "day": "第 0 分钟"
+   },
+   {
+    "planId": "life-package-lost",
+    "stepNo": 2,
+    "stepTitle": "先去驿站和代收点找",
+    "day": "第 10 分钟"
+   },
+   {
+    "planId": "life-package-lost",
+    "stepNo": 3,
+    "stepTitle": "走平台未收到货入口",
+    "day": "第 20 分钟"
+   },
+   {
+    "planId": "life-package-lost",
+    "stepNo": 5,
+    "stepTitle": "贵重件走保价投诉",
+    "day": "第 40 分钟"
+   },
+   {
+    "planId": "life-package-lost",
+    "stepNo": 6,
+    "stepTitle": "证据没齐别点已收货",
+    "day": "第二天"
+   }
+  ]
+ },
+ "fallbackNote": {
+  "chatgpt": "网络能通时，用它读英文 PDF 解释图表",
+  "doubao": "路上口述提问，让它整理成待办",
+  "qwen": "中文长文档要一次读完并出表格",
+  "yuanbao": "在微信里直接问公众号长文讲了什么",
+  "ima": "把散落的网页与文件存成自己的知识库",
+  "gemini": "学校用谷歌教育套件时，配合 Docs 用",
+  "perplexity": "需要答案附出处链接时先问它",
+  "notebooklm": "把一学期课件上传，让它出复习摘要",
+  "icourse163": "某门课听不懂，回慕课找同一章节补",
+  "maimemo": "四级前每天通勤刷一组单词",
+  "eudic": "读英文材料时划词存生词，周末导出复习",
+  "bilibili-study": "软件不会用时，搜一段演示跟着做",
+  "xuetangx": "想系统补一门课，要作业与证书",
+  "netease-open": "吃饭时看公开课，练英语听力",
+  "tingwu": "小组访谈录音要区分谁在说话",
+  "chaoxing": "老师把资料和作业都发在学习通",
+  "yuketang": "课上要扫码签到或答随堂题时才打开",
+  "coursera": "申海外项目，需要带批改的课程证书",
+  "onenote": "有触控笔的课上，直接在手写课件上批注",
+  "yuque": "给每门课建目录树，期末按目录复习",
+  "notion": "要做带状态看板的长期项目页",
+  "flomo": "走路想到一句话，先记下不整理",
+  "logseq": "爱写日记流、要求数据存本地",
+  "koodo-reader": "老师发的 EPUB 教材，用电脑翻页读",
+  "goodnotes": "iPad 上给课件 PDF 手写批注",
+  "marginnote": "考研要精读一本书并自动生成脑图",
+  "calibre": "电子书攒到几十本，要转换与推送",
+  "metaso": "开题前用一句话问，先摸清领域轮廓",
+  "semanticscholar": "Google Scholar 打不开时，换它检索",
+  "immersive-translate": "英文论文要中英对照着读",
+  "arxiv": "追最新预印本，等不及期刊见刊",
+  "pubmed": "医学查指南、综述与临床试验",
+  "ncpssd": "文科要下期刊全文，但学校没买",
+  "connected-papers": "开题找脉络，看谁引了谁",
+  "kdocs": "对方只认 WPS 格式，又要在网页改",
+  "zoom": "跨校组会要分小组讨论",
+  "dingtalk-docs": "实习单位用钉钉，文档也在里面",
+  "overleaf": "课程要求用 LaTeX 交论文",
+  "miro": "小组线上头脑风暴，便签贴满墙",
+  "tomato-todo": "需要锁机才能坐下来写两小时",
+  "ms-todo": "只想要一个不吵的任务清单",
+  "feishu-calendar": "约组员开会，先看共同空闲时间",
+  "timeblock": "期中那周想知道时间花在哪",
+  "paper-planner": "换过五个 App，先拿本子写两周",
+  "aliyunpan": "几十 G 的课程视频要传要分享",
+  "bandizip": "要预览压缩包里的图片再解压",
+  "pixpin": "长网页要一次截完并取字",
+  "powertoys": "Windows 上要窗口分屏与批量重命名",
+  "screentogif": "给同学录一段三步操作的小动图",
+  "wps-presentation": "中文模板多，通识课汇报赶时间",
+  "gamma": "只要一版能看的骨架，先交差",
+  "xfyun-zhiwen": "从主题直接生成整套，再自己改",
+  "mindshow": "Markdown 大纲已写好，要快速排版",
+  "figma": "小组要一起改同一张设计稿",
+  "keynote": "全程苹果设备，想要顺滑动画",
+  "weread": "通勤路上读课外书并画线",
+  "keep": "想在宿舍跟练，不想办健身卡",
+  "lepao": "体育课要求校园跑打卡"
+ },
+ "handbookExtra": [
+  {
+   "planId": "course-paper",
+   "alternatives": [
+    {
+     "toolId": "metaso",
+     "when": "中文检索式想不出来时先问它"
+    },
+    {
+     "toolId": "immersive-translate",
+     "when": "英文文献读得慢时开对照"
+    },
+    {
+     "toolId": "ncpssd",
+     "when": "学校没买知网全文时"
+    }
+   ]
+  },
+  {
+   "planId": "lit-review",
+   "alternatives": [
+    {
+     "toolId": "semanticscholar",
+     "when": "Google Scholar 打不开时"
+    },
+    {
+     "toolId": "connected-papers",
+     "when": "想先看清引用脉络时"
+    },
+    {
+     "toolId": "pubmed",
+     "when": "医学方向要查指南时"
+    }
+   ]
+  },
+  {
+   "planId": "exam-cram",
+   "alternatives": [
+    {
+     "toolId": "maimemo",
+     "when": "考的是语言类单词时"
+    },
+    {
+     "toolId": "xuetangx",
+     "when": "某章没听懂要补课时"
+    },
+    {
+     "toolId": "yuketang",
+     "when": "课件与随堂题在雨课堂时"
+    }
+   ]
+  },
+  {
+   "planId": "lecture-to-notes",
+   "alternatives": [
+    {
+     "toolId": "tingwu",
+     "when": "多人访谈要区分说话人时"
+    },
+    {
+     "toolId": "onenote",
+     "when": "有触控笔要边听边写时"
+    },
+    {
+     "toolId": "notebooklm",
+     "when": "想把整学期课件做成问答库"
+    }
+   ]
+  },
+  {
+   "planId": "semester-notes",
+   "alternatives": [
+    {
+     "toolId": "yuque",
+     "when": "想要目录树而不是双链时"
+    },
+    {
+     "toolId": "flomo",
+     "when": "碎片记录先收再整理时"
+    },
+    {
+     "toolId": "logseq",
+     "when": "更爱日记流与本地文件时"
+    }
+   ]
+  },
+  {
+   "planId": "class-presentation",
+   "alternatives": [
+    {
+     "toolId": "wps-presentation",
+     "when": "中文模板不够用时"
+    },
+    {
+     "toolId": "mindshow",
+     "when": "大纲写好要快速排版时"
+    },
+    {
+     "toolId": "gamma",
+     "when": "完全没思路先要骨架时"
+    }
+   ]
+  },
+  {
+   "planId": "group-project",
+   "alternatives": [
+    {
+     "toolId": "kdocs",
+     "when": "对方只认 WPS 格式时"
+    },
+    {
+     "toolId": "dingtalk-docs",
+     "when": "单位或社团用钉钉时"
+    },
+    {
+     "toolId": "miro",
+     "when": "线上头脑风暴贴便签时"
+    }
+   ]
+  },
+  {
+   "planId": "data-homework",
+   "alternatives": [
+    {
+     "toolId": "qwen",
+     "when": "要它写表格公式时"
+    },
+    {
+     "toolId": "pdf24",
+     "when": "报告要合并多份 PDF 时"
+    },
+    {
+     "toolId": "7zip",
+     "when": "交作业要打压缩包时"
+    }
+   ]
+  },
+  {
+   "planId": "coding-assignment",
+   "alternatives": [
+    {
+     "toolId": "chatgpt",
+     "when": "报错要给英文模型看时"
+    },
+    {
+     "toolId": "perplexity",
+     "when": "查库的用法与版本变更时"
+    },
+    {
+     "toolId": "doubao",
+     "when": "手机上看代码片段问一句时"
+    }
+   ]
+  },
+  {
+   "planId": "internship-apply",
+   "alternatives": [
+    {
+     "toolId": "pdfgear",
+     "when": "要改已有 PDF 简历时"
+    },
+    {
+     "toolId": "ima",
+     "when": "把岗位 JD 收进知识库比对"
+    },
+    {
+     "toolId": "pixpin",
+     "when": "要截 JD 关键句做笔记时"
+    }
+   ]
+  },
+  {
+   "planId": "grad-application",
+   "alternatives": [
+    {
+     "toolId": "carsi",
+     "when": "校外要下载成绩单附件时"
+    },
+    {
+     "toolId": "overleaf",
+     "when": "材料要求 LaTeX 排版时"
+    },
+    {
+     "toolId": "aliyunpan",
+     "when": "材料太大要传链接时"
+    }
+   ]
+  },
+  {
+   "planId": "club-event",
+   "alternatives": [
+    {
+     "toolId": "wps-presentation",
+     "when": "现场要放宣讲 PPT 时"
+    },
+    {
+     "toolId": "pixpin",
+     "when": "要长截图留报名页时"
+    },
+    {
+     "toolId": "kdocs",
+     "when": "现场用 WPS 打开文档时"
+    }
+   ]
+  }
+ ]
+}

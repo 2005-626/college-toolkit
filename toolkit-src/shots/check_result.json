@@ -1,0 +1,2627 @@
+{
+ "file": "site/工具清单.html",
+ "bytes": 748315,
+ "checks": [
+  {
+   "name": "内嵌 data 块存在且 JSON.parse 通过",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "内嵌 meta 块存在且 JSON.parse 通过",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "items = 172 条",
+   "pass": true,
+   "detail": 172
+  },
+  {
+   "name": "9 类分类齐全且数量 15/34/16/22/17/9/25/15/19",
+   "pass": true,
+   "detail": {
+    "ai": 15,
+    "study": 34,
+    "notes": 16,
+    "research": 22,
+    "collab": 17,
+    "time": 9,
+    "files": 25,
+    "slides": 15,
+    "campus": 19
+   }
+  },
+  {
+   "name": "AI 类置顶且含 15 条（新一级场景）",
+   "pass": true,
+   "detail": "AI 助手与智能问答"
+  },
+  {
+   "name": "分类 ai = 15 条",
+   "pass": true,
+   "detail": 15
+  },
+  {
+   "name": "分类 study = 34 条",
+   "pass": true,
+   "detail": 34
+  },
+  {
+   "name": "分类 notes = 16 条",
+   "pass": true,
+   "detail": 16
+  },
+  {
+   "name": "分类 research = 22 条",
+   "pass": true,
+   "detail": 22
+  },
+  {
+   "name": "分类 collab = 17 条",
+   "pass": true,
+   "detail": 17
+  },
+  {
+   "name": "分类 time = 9 条",
+   "pass": true,
+   "detail": 9
+  },
+  {
+   "name": "分类 files = 25 条",
+   "pass": true,
+   "detail": 25
+  },
+  {
+   "name": "分类 slides = 15 条",
+   "pass": true,
+   "detail": 15
+  },
+  {
+   "name": "分类 campus = 19 条",
+   "pass": true,
+   "detail": 19
+  },
+  {
+   "name": "id 唯一",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "name": "platform 枚举合法且非空",
+   "pass": true
+  },
+  {
+   "name": "免费口径（个人版）在六类白名单",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "免费口径（教育版）在允许集合（含无教育版）",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "上手难度 ∈ 低/中/高",
+   "pass": true
+  },
+  {
+   "name": "大陆可用 ∈ 直连/需网络条件",
+   "pass": true
+  },
+  {
+   "name": "推荐等级 ∈ 首选/备选/特定场景",
+   "pass": true
+  },
+  {
+   "name": "每类 ★ 首选 ≤ 2（9 类均在 2 件以内）",
+   "pass": true,
+   "detail": {
+    "ai": 2,
+    "study": 1,
+    "notes": 2,
+    "research": 2,
+    "collab": 2,
+    "time": 2,
+    "files": 2,
+    "slides": 2,
+    "campus": 2
+   }
+  },
+  {
+   "name": "★ 首选合计 = 17",
+   "pass": true,
+   "detail": 17
+  },
+  {
+   "name": "关键字段缺失数 = 0（含 studentUse / pitfall / pairingWhy）",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "studentUse 172 条全非空且 ≤ 80 字",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "steps：每条工具恰好 3 步且非空",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "steps 每条 ≤ 20 字（抽屉竖排不折行）",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "pitfall 68 条全非空且 ≤ 40 字",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "优点/缺点均非空",
+   "pass": true
+  },
+  {
+   "name": "pairing 引用 id 解析率 100%",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "pairing 至少 1 个且 ≤ 2 个",
+   "pass": true
+  },
+  {
+   "name": "alternatives 里形似 id 但解析不到的数量 = 0",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "alternatives 的引用必须是已收录工具的中文名，或标注（未收录）",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "alternatives 可跳转 ≥ 27 且总条目 ≥ 78",
+   "pass": true
+  },
+  {
+   "name": "类型：9 类 + 9 个「我要…」组合（第 9 个是办事流程整页入口）",
+   "pass": true,
+   "detail": [
+    9,
+    9
+   ]
+  },
+  {
+   "name": "组合引用 id 全部存在",
+   "pass": true
+  },
+  {
+   "name": "每个组合 3–5 件（整页入口型除外）",
+   "pass": true,
+   "detail": [
+    5,
+    5,
+    5,
+    4,
+    4,
+    4,
+    4,
+    5,
+    0
+   ]
+  },
+  {
+   "name": "9 条组合各覆盖不同任务（id 不重复）",
+   "pass": true
+  },
+  {
+   "name": "平台覆盖 Web 与 Windows（跨平台口径）",
+   "pass": true
+  },
+  {
+   "name": "无模板占位符残留",
+   "pass": true
+  },
+  {
+   "name": "html lang=zh-CN",
+   "pass": true
+  },
+  {
+   "name": "UTF-8 声明",
+   "pass": true
+  },
+  {
+   "name": "深色跟随系统（prefers-color-scheme + color-scheme）",
+   "pass": true
+  },
+  {
+   "name": "移动端单列断点存在（719px）",
+   "pass": true
+  },
+  {
+   "name": "移动端 640px 断点存在（底部 tab / 抽屉全屏）",
+   "pass": true
+  },
+  {
+   "name": "移动端底部 tab 三入口存在",
+   "pass": true
+  },
+  {
+   "name": "快捷键面板存在（keyssheet / keysbody）",
+   "pass": true
+  },
+  {
+   "name": "组合区结构存在（combos / combopills / combocard / 「我要…」）",
+   "pass": true
+  },
+  {
+   "name": "场景定调区 catnote 结构存在",
+   "pass": true
+  },
+  {
+   "name": "组合区与定调区在打印样式里隐藏",
+   "pass": true
+  },
+  {
+   "name": "tools.json 与内嵌数据逐字节一致",
+   "pass": true
+  },
+  {
+   "name": "搜索计数 aria-live",
+   "pass": true
+  },
+  {
+   "name": "状态行 aria-live",
+   "pass": true
+  },
+  {
+   "name": "抽屉标题可聚焦（tabindex=-1，打开时聚焦）",
+   "pass": true
+  },
+  {
+   "name": "尊重 prefers-reduced-motion",
+   "pass": true
+  },
+  {
+   "name": "卡片 14px 圆角与 hover 位移 + 阴影",
+   "pass": true
+  },
+  {
+   "name": "单文件体积 < 900KB（172 件 + 21 手册 + 12 专业包 + 176 件事 + 31 条流程 + 六 tab 免费体系）",
+   "pass": true,
+   "detail": "730.8KB · gzip 231.3KB"
+  },
+  {
+   "name": "零外部依赖（无 CDN/字体/脚本外链）",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "恰好 1 个内联应用脚本",
+   "pass": true,
+   "detail": 1
+  },
+  {
+   "name": "内联脚本语法可编译",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "脚本含向导/收藏/对比/抽屉/分享图/快捷键逻辑",
+   "pass": true
+  },
+  {
+   "name": "无 innerHTML 拼装（全 DOM API）",
+   "pass": true
+  },
+  {
+   "name": "深链 ?tool= 读入后直接开抽屉（boot 内调用存在）",
+   "pass": true
+  },
+  {
+   "name": "打印样式隐藏导航/浮条/弹层/tab",
+   "pass": true
+  },
+  {
+   "name": "h1 单行且字号收到 34px（无 <br>）",
+   "pass": true
+  },
+  {
+   "name": "hero 上下 padding 收紧为 22/14",
+   "pass": true
+  },
+  {
+   "name": "元信息 pill 移出首屏（.pills display:none）",
+   "pass": true
+  },
+  {
+   "name": "任务链 chips 自动换行，1440 宽不再被右缘裁掉（t70 换行兜底）",
+   "pass": true
+  },
+  {
+   "name": "全站无小于 12px 的字号声明",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "skip link 指向主内容且 main 可聚焦",
+   "pass": true
+  },
+  {
+   "name": "筛选开关 aria-expanded 初值 false 且运行期同步",
+   "pass": true
+  },
+  {
+   "name": "向导开关 aria-expanded 初值 false 且开合同步",
+   "pass": true
+  },
+  {
+   "name": "移动端 tab 具备 role=tab / aria-selected 且切换同步",
+   "pass": true
+  },
+  {
+   "name": "筛选条默认折叠（S.fold 初值 true）",
+   "pass": true
+  },
+  {
+   "name": "首屏几何预算：1440 宽下工具卡起点 < 480px（lede 按单行）",
+   "pass": true,
+   "detail": "300px（hero 166px）"
+  },
+  {
+   "name": "脚本初始化无异常且 data-ready=1",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "暴露可编程接口 window.__tk",
+   "pass": true
+  },
+  {
+   "name": "首屏渲染 172 张卡片（全部工具）",
+   "pass": true,
+   "detail": [
+    172,
+    172
+   ]
+  },
+  {
+   "name": "首屏默认折叠筛选条（chips 带 fold 类，按钮提示展开）",
+   "pass": true,
+   "detail": [
+    "chips fold",
+    "展开筛选 +"
+   ]
+  },
+  {
+   "name": "状态行显示 172 / 172 件",
+   "pass": true,
+   "detail": "命中 172 / 172 件 · 全部场景"
+  },
+  {
+   "name": "左栏导航 11 项（全部 + 9 类 + 收藏）",
+   "pass": true,
+   "detail": 11
+  },
+  {
+   "name": "导航当前项高亮（全部工具）",
+   "pass": true
+  },
+  {
+   "name": "筛选 chips 共 6 组",
+   "pass": true,
+   "detail": 6
+  },
+  {
+   "name": "chips 命中数与数据一致（平台 Web）",
+   "pass": true,
+   "detail": [
+    121,
+    121
+   ]
+  },
+  {
+   "name": "chips 命中数与数据一致（难度 高）",
+   "pass": true
+  },
+  {
+   "name": "chips 命中数与数据一致（等级 首选 = 17）",
+   "pass": true,
+   "detail": [
+    17,
+    17
+   ]
+  },
+  {
+   "name": "卡片含名称 / 定位 / studentUse / 平台 / 免费 / 难度点阵",
+   "pass": true,
+   "detail": "★ 首选Web · Win · macOS +2☆飞书妙记听课留档：录音自动成文录讲座原声，课后点句子跳回补笔记免费额度●○○ 低对比出现在 3 条手册把一节课录成能复习的笔记课前把一节课录成能复习的笔记课后把一节课录成能复习的笔记课后能做：开会内容整理成纪要"
+  },
+  {
+   "name": "首选卡片带 ★ 首选徽章且数量 = 数据",
+   "pass": true
+  },
+  {
+   "name": "搜索「文献」命中数与数据自算一致",
+   "pass": true,
+   "detail": [
+    30,
+    30
+   ]
+  },
+  {
+   "name": "搜索命中高亮 <mark> 且计数与命中卡片数一致",
+   "pass": true,
+   "detail": [
+    16,
+    "30 件"
+   ]
+  },
+  {
+   "name": "搜索「导图」命中数与数据自算一致",
+   "pass": true,
+   "detail": [
+    6,
+    6
+   ]
+  },
+  {
+   "name": "搜索「Anki」只留命中项且含 Anki 卡片",
+   "pass": true,
+   "detail": [
+    6,
+    6
+   ]
+  },
+  {
+   "name": "搜索「文献翻译」命中数不少于原字段口径且有一处高亮",
+   "pass": true,
+   "detail": [
+    2,
+    1
+   ]
+  },
+  {
+   "name": "t84 小事反查：网申 / PDF 转 Word / 社恐 / 刷课 都能搜到工具",
+   "pass": true,
+   "detail": [
+    {
+     "w": "网申",
+     "n": 3
+    },
+    {
+     "w": "PDF 转 Word",
+     "n": 1
+    },
+    {
+     "w": "社恐",
+     "n": 1
+    },
+    {
+     "w": "刷课",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "name": "t84 命中原因可见：每张命中卡都有高亮或「因小事『xxx』命中」说明",
+   "pass": true,
+   "detail": [
+    "icourse163+why",
+    "xuetangx+why"
+   ]
+  },
+  {
+   "name": "t84 反查不过度召回：搜「宿舍」工具数在 9–20 件之间",
+   "pass": true,
+   "detail": 10
+  },
+  {
+   "name": "无结果时展示引导与建议词",
+   "pass": true,
+   "detail": [
+    0,
+    "empty show"
+   ]
+  },
+  {
+   "name": "空结果状态行给出换词提示",
+   "pass": true,
+   "detail": "命中 0 / 172 件 · 全部场景 · 关键词 「zzzz不存在」 · 换个词试试"
+  },
+  {
+   "name": "一键清空后回到全部条数且搜索框清空",
+   "pass": true,
+   "detail": 172
+  },
+  {
+   "name": "筛选「平台 macOS」命中数与数据一致",
+   "pass": true,
+   "detail": [
+    79,
+    79
+   ]
+  },
+  {
+   "name": "叠加「难度 高」后与数据一致",
+   "pass": true,
+   "detail": [
+    5,
+    5
+   ]
+  },
+  {
+   "name": "叠加「永久免费 + 备选」与数据一致",
+   "pass": true,
+   "detail": [
+    26,
+    26
+   ]
+  },
+  {
+   "name": "筛选态状态行给出已选条件数",
+   "pass": true,
+   "detail": "命中 26 / 172 件 · 全部场景 · 2 个筛选"
+  },
+  {
+   "name": "筛选条可折叠/展开",
+   "pass": true,
+   "detail": "chips fold"
+  },
+  {
+   "name": "切换「笔记与知识管理」= 16 条",
+   "pass": true,
+   "detail": 16
+  },
+  {
+   "name": "分类内搜索「语雀」= 数据自算（类内交集）",
+   "pass": true,
+   "detail": [
+    4,
+    4
+   ]
+  },
+  {
+   "name": "清空后分类回到全部",
+   "pass": true,
+   "detail": 172
+  },
+  {
+   "name": "点击「五问帮我选」展开向导",
+   "pass": true
+  },
+  {
+   "name": "向导五步共 5 组（设备 3 / 专业 6 / 习惯 3 / 预算 3 / 急事 4）",
+   "pass": true,
+   "detail": 5
+  },
+  {
+   "name": "向导第 1 组：五问选完按钮可用",
+   "pass": true
+  },
+  {
+   "name": "向导第 1 组产出 must 6 / now 5–8 / later 6 件",
+   "pass": true,
+   "detail": [
+    18,
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "name": "向导第 1 组三段标题写出实际件数",
+   "pass": true
+  },
+  {
+   "name": "向导第 1 组每件有名字、≤34 字理由、六档免费标签之一",
+   "pass": true,
+   "detail": [
+    25,
+    21,
+    28,
+    28,
+    20,
+    24
+   ]
+  },
+  {
+   "name": "向导第 1 组每件 id 存在且不重复",
+   "pass": true,
+   "detail": 18
+  },
+  {
+   "name": "第 1 组「只有手机」：三段全部有手机端",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "第 1 组 now 不足 8 件时写「直接相关的就这些」说明",
+   "pass": true,
+   "detail": 6
+  },
+  {
+   "name": "第 1 组 now 段补位件都带「补位」角标，title 说明是补足用的",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "name": "第 1 组「只要免费」：must / now 段无付费档工具",
+   "pass": true,
+   "detail": [
+    "免费额度",
+    "免费额度",
+    "永久免费",
+    "免费额度",
+    "永久免费",
+    "免费额度",
+    "永久免费",
+    "永久免费",
+    "永久免费",
+    "永久免费",
+    "免费额度",
+    "永久免费",
+    "免费额度",
+    "免费 + 订阅",
+    "开源免费",
+    "免费 + 订阅",
+    "免费 + 订阅",
+    "免费额度"
+   ]
+  },
+  {
+   "name": "向导第 2 组：五问选完按钮可用",
+   "pass": true
+  },
+  {
+   "name": "向导第 2 组产出 must 6 / now 5–8 / later 6 件",
+   "pass": true,
+   "detail": [
+    20,
+    6,
+    8,
+    6
+   ]
+  },
+  {
+   "name": "向导第 2 组三段标题写出实际件数",
+   "pass": true
+  },
+  {
+   "name": "向导第 2 组每件有名字、≤34 字理由、六档免费标签之一",
+   "pass": true,
+   "detail": [
+    19,
+    20,
+    26,
+    23,
+    24,
+    24
+   ]
+  },
+  {
+   "name": "向导第 2 组每件 id 存在且不重复",
+   "pass": true,
+   "detail": 20
+  },
+  {
+   "name": "第 2 组 now 段补位件都带「补位」角标，title 说明是补足用的",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "name": "向导第 3 组：五问选完按钮可用",
+   "pass": true
+  },
+  {
+   "name": "向导第 3 组产出 must 6 / now 5–8 / later 6 件",
+   "pass": true,
+   "detail": [
+    19,
+    6,
+    7,
+    6
+   ]
+  },
+  {
+   "name": "向导第 3 组三段标题写出实际件数",
+   "pass": true
+  },
+  {
+   "name": "向导第 3 组每件有名字、≤34 字理由、六档免费标签之一",
+   "pass": true,
+   "detail": [
+    27,
+    26,
+    27,
+    28,
+    31,
+    27
+   ]
+  },
+  {
+   "name": "向导第 3 组每件 id 存在且不重复",
+   "pass": true,
+   "detail": 19
+  },
+  {
+   "name": "第 3 组 now 不足 8 件时写「直接相关的就这些」说明",
+   "pass": true,
+   "detail": 7
+  },
+  {
+   "name": "第 3 组 now 段补位件都带「补位」角标，title 说明是补足用的",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "name": "向导第 4 组：五问选完按钮可用",
+   "pass": true
+  },
+  {
+   "name": "向导第 4 组产出 must 6 / now 5–8 / later 6 件",
+   "pass": true,
+   "detail": [
+    20,
+    6,
+    8,
+    6
+   ]
+  },
+  {
+   "name": "向导第 4 组三段标题写出实际件数",
+   "pass": true
+  },
+  {
+   "name": "向导第 4 组每件有名字、≤34 字理由、六档免费标签之一",
+   "pass": true,
+   "detail": [
+    25,
+    18,
+    28,
+    15,
+    27,
+    22
+   ]
+  },
+  {
+   "name": "向导第 4 组每件 id 存在且不重复",
+   "pass": true,
+   "detail": 20
+  },
+  {
+   "name": "第 4 组 now 段补位件都带「补位」角标，title 说明是补足用的",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "name": "第 4 组「只要免费」：must / now 段无付费档工具",
+   "pass": true,
+   "detail": [
+    "免费额度",
+    "免费额度",
+    "永久免费",
+    "开源免费",
+    "永久免费",
+    "开源免费",
+    "免费额度",
+    "开源免费",
+    "免费额度",
+    "永久免费",
+    "免费额度",
+    "开源免费",
+    "永久免费",
+    "免费额度",
+    "免费额度",
+    "免费 + 订阅",
+    "免费 + 订阅",
+    "永久免费",
+    "免费 + 订阅",
+    "免费额度"
+   ]
+  },
+  {
+   "name": "结果页「复制这 20 件的链接」给出 #/box?ids=",
+   "pass": true,
+   "detail": "toolkit.html#/box?ids=kimi,feishu-minutes,onenote,zotero,system-calendar,7zip,quark-scanne"
+  },
+  {
+   "name": "分享链接里的 id 与结果一致且全部存在于数据",
+   "pass": true,
+   "detail": 192
+  },
+  {
+   "name": "这段 20 件的链接在只读视图里解析出不跳过的 20 件",
+   "pass": true,
+   "detail": 20
+  },
+  {
+   "name": "「全部收进我的工具箱」把这 20 件写入收藏",
+   "pass": true,
+   "detail": 20
+  },
+  {
+   "name": "向导「重选」清空五问与结果",
+   "pass": true
+  },
+  {
+   "name": "t102 某槽整类下架后 must 仍 6 件、六件落在六个不同槽、无缺位卡",
+   "pass": true,
+   "detail": [
+    6,
+    [
+     "ai",
+     "study",
+     "notes",
+     "time",
+     "files",
+     "slides"
+    ],
+    0
+   ]
+  },
+  {
+   "name": "t102 换槽件带「补位」角标，title 写明这一格原本是哪一格",
+   "pass": true,
+   "detail": [
+    "powerpoint"
+   ]
+  },
+  {
+   "name": "t102 换槽件 data-slot 是它自己的真实类别，不是被顶掉的槽",
+   "pass": true,
+   "detail": [
+    [
+     "powerpoint",
+     "slides",
+     "slides"
+    ]
+   ]
+  },
+  {
+   "name": "t102 换槽件的理由写「先补X这一格」，不含被顶槽职能词",
+   "pass": true,
+   "detail": [
+    "文科·只有电脑，资料类在电脑上没合适入口，这件先补演示这一格"
+   ]
+  },
+  {
+   "name": "t102 must 段底一行说明被顶掉的槽与替代职能",
+   "pass": true,
+   "detail": "资料这一类在你这台设备上暂时没有合适的，改用演示补上"
+  },
+  {
+   "name": "t102 推荐等级照常显示（★/○/△ 前缀），角标不替换等级",
+   "pass": true,
+   "detail": [
+    "★ 首选",
+    "★ 首选",
+    "★ 首选",
+    "★ 首选",
+    "★ 首选",
+    "★ 首选"
+   ]
+  },
+  {
+   "name": "t102 后备位一级：连 research+slides 下架后换到协作槽",
+   "pass": true,
+   "detail": [
+    "collab"
+   ]
+  },
+  {
+   "name": "t102 后备位二级：连 research+slides+collab 下架后换到校园槽",
+   "pass": true,
+   "detail": [
+    "campus"
+   ]
+  },
+  {
+   "name": "t102 三级降级：后备槽免费档无合格件时落「免费 + 订阅」件，标要花钱、理由写订阅",
+   "pass": true,
+   "detail": [
+    [
+     "文科·只有电脑，演示这一格只有订阅版，先试用",
+     "slides"
+    ]
+   ]
+  },
+  {
+   "name": "t105 真下架：research 整类从 items 删除后 must 仍 6 件、六格不重复、无缺位卡",
+   "pass": true,
+   "detail": [
+    172,
+    150,
+    6,
+    [
+     "ai",
+     "study",
+     "notes",
+     "time",
+     "files",
+     "slides"
+    ]
+   ]
+  },
+  {
+   "name": "t105 下架后恢复：items 总数与 research 件数回到删除前",
+   "pass": true,
+   "detail": [
+    172,
+    172
+   ]
+  },
+  {
+   "name": "t105 六专业禁词表覆盖必禁词（独立期望表，防清空/漏配）",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "t105 648 组全量（now 5–8 件）：why 无专业语境违规、不超 34 字、不以「、，的和」结尾",
+   "pass": true,
+   "detail": {
+    "total": 12690,
+    "badCount": 0,
+    "bad": []
+   }
+  },
+  {
+   "name": "t107①PROF_NEG 覆盖期望表（11 / 11 / 11 / 8 件工具 id，且 id 都在数据里）",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "t107①b med 保留统计课三件（anaconda / jasp / rstudio）不误剔，science / eng 不剔",
+   "pass": true,
+   "detail": [
+    "vs-code",
+    "github-desktop",
+    "gitee",
+    "cursor",
+    "circuitjs",
+    "phet",
+    "kingdraw",
+    "leetcode"
+   ]
+  },
+  {
+   "name": "t107②648 组 / 12,960 件「专业-工具不相容」= 0（修前 102：must 0 / now 84 / later 18）",
+   "pass": true,
+   "detail": {
+    "total": 12690,
+    "badCount": 0,
+    "bySeg": {
+     "must": 0,
+     "now": 0,
+     "later": 0
+    },
+    "bad": []
+   }
+  },
+  {
+   "name": "t107③剔除后仍 must 6 件 / now 5–8 / later 6 / 共 17–20 件且无重复（648 组全量）",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "t107④文科组 chatgpt 动作句换成通用说法（不再是「把报错截图丢进去」）",
+   "pass": true,
+   "detail": "把读不懂的一段丢进去"
+  },
+  {
+   "name": "t109①648 组 now 段每件都与第 5 问急事相关（selfcheck 内独立实现 askRel，不读页面常量）",
+   "pass": true,
+   "detail": {
+    "nowTotal": 4914,
+    "relFalse": []
+   }
+  },
+  {
+   "name": "t109②now 段没有「既不相干、又没标补位」的件（未标记跨类 = 0）",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "t109③648 组 must 6 / now 5–8 / later 6，总 17–20 件，无重复",
+   "pass": true,
+   "detail": {
+    "size": [],
+    "dup": 0,
+    "shortSizes": {}
+   }
+  },
+  {
+   "name": "t109④now 补位件（relslot）只用于补足，648 组共 0 件，未标记跨类 0",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "name": "t111①job 组 why 不出现论文向词（论文 / 作业 / 答辩 / 课程设计 / 实验报告 / 综述）",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "t111②grad 组 why 不出现求职向词（投递 / 简历 / 面试 / 岗位 / 招聘 / 求职 / 校招 / 网申 / 作品集 / 实习）",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "t111③start 组 why 不出现论文向词",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "t111④job 组 now 件数 ≥6（648 组分布 {\"7\":162}），ms-todo 与 pdfgear 都真的回到 job 组",
+   "pass": true,
+   "detail": {
+    "ms-todo": 54,
+    "pdfgear": 51
+   }
+  },
+  {
+   "name": "t111⑤why 不以「、」「，」「的」「和」结尾，长度 6~34 字（不硬切半句）",
+   "pass": true,
+   "detail": {
+    "tailBad": 0,
+    "whyLen": [
+     13,
+     34
+    ]
+   }
+  },
+  {
+   "name": "t113①job 段每件都在 id 白名单或来自第 5 问命中任务（类别通道已删）",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "t113②job 段 7-Zip / 阿里云盘出现 0 次（不按类别填格子）",
+   "pass": true,
+   "detail": {}
+  },
+  {
+   "name": "t113③求职语境下 canva / xianyu / campus-system / quark-scanner 的理由含求职向词",
+   "pass": true,
+   "detail": {
+    "canva": [
+     "文科·只有手机，套简历和作品集模板",
+     "文科·只有手机·可订阅，套简历和作品集模板"
+    ],
+    "xianyu": [
+     "文科·只有手机，淘正装和面试设备",
+     "文科·只有手机·可订阅，淘正装和面试设备"
+    ],
+    "campus-system": [
+     "文科·只有手机·可订阅，查就业推荐表和面试通知",
+     "文科·只有手机·学校采购，查就业推荐表和面试通知"
+    ],
+    "quark-scanner": [
+     "文科·只有手机，把证书扫成电子版",
+     "文科·只有手机·可订阅，把证书扫成电子版"
+    ]
+   }
+  },
+  {
+   "name": "t113④job 组 now 件数自然回落并在 5–7 之间（分布 {\"7\":162}）",
+   "pass": true,
+   "detail": {
+    "7": 162
+   }
+  },
+  {
+   "name": "t113⑤硬约束保持：选型 0 / 未标记跨类 0 / must 6 / grad·start 无串味",
+   "pass": true,
+   "detail": {
+    "relFalse": 0,
+    "cross": 0
+   }
+  },
+  {
+   "name": "t113⑥白名单件实际进 job 组（至少两件出现），证明白名单通道在跑",
+   "pass": true,
+   "detail": {
+    "ms-todo": 54,
+    "pdfgear": 51,
+    "nutstore": 9
+   }
+  },
+  {
+   "name": "t115①job 段白名单补位件（allowPick）真的进段（≥2 件），ms-todo 与 pdfgear 都在（不再靠原 or 判据遮住归零）",
+   "pass": true,
+   "detail": {
+    "allow": 114,
+    "ids": {
+     "ms-todo": 54,
+     "pdfgear": 51
+    }
+   }
+  },
+  {
+   "name": "t115②job 段补位件的理由都按求职语境写（每条含投递 / 简历 / 面试 / 岗位 / 作品集 / 证书 等词，不出现「板书照片传电脑」式硬贴）",
+   "pass": true,
+   "detail": [
+    [
+     "human",
+     "phone",
+     "free",
+     "ms-todo",
+     "文科·只有手机，把投递和面试排进待办"
+    ],
+    [
+     "human",
+     "phone",
+     "free",
+     "pdfgear",
+     "文科·只有手机，把投递材料合并成一个 PDF"
+    ],
+    [
+     "human",
+     "phone",
+     "free",
+     "ms-todo",
+     "文科·只有手机，把投递和面试排进待办"
+    ],
+    [
+     "human",
+     "phone",
+     "free",
+     "pdfgear",
+     "文科·只有手机，把投递材料合并成一个 PDF"
+    ],
+    [
+     "human",
+     "phone",
+     "free",
+     "ms-todo",
+     "文科·只有手机，把投递和面试排进待办"
+    ]
+   ]
+  },
+  {
+   "name": "t115③job 段件数封顶 7（第 8 位不再靠凑数补满，分布 {\"7\":162}）",
+   "pass": true,
+   "detail": {
+    "7": 162
+   }
+  },
+  {
+   "name": "六档免费口径在数据里齐全（永久 / 开源 / 额度 / 订阅 / 采购 / 学生认证）",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "「免费额度」显示成「免费额度」，不显示成「免费」",
+   "pass": true,
+   "detail": [
+    "免费额度",
+    "免费额度",
+    "永久免费",
+    "永久免费",
+    "开源免费",
+    "学生认证免费",
+    "永久免费",
+    "永久免费"
+   ]
+  },
+  {
+   "name": "组合区渲染 9 个「我要…」入口",
+   "pass": true,
+   "detail": 9
+  },
+  {
+   "name": "未选组合时只显示引导文案",
+   "pass": true,
+   "detail": "combocard"
+  },
+  {
+   "name": "点击入口后组合卡展开且 pill 高亮",
+   "pass": true,
+   "detail": "combocard show"
+  },
+  {
+   "name": "组合卡渲染 5 件工具（3–5 件）",
+   "pass": true,
+   "detail": 5
+  },
+  {
+   "name": "组合卡含标题与「为什么这样配」",
+   "pass": true
+  },
+  {
+   "name": "组合卡每件带 studentUse 说明且 id 可解析",
+   "pass": true
+  },
+  {
+   "name": "点击组合里的工具名打开该工具详情",
+   "pass": true,
+   "detail": "秘塔 AI 搜索"
+  },
+  {
+   "name": "再次点击同一入口收起组合卡",
+   "pass": true,
+   "detail": [
+    "combocard",
+    ""
+   ]
+  },
+  {
+   "name": "组合区卡片数 = 元数据组合数（未写死）",
+   "pass": true
+  },
+  {
+   "name": "进入某类后显示场景定调（类名 + 定调段）",
+   "pass": true,
+   "detail": "catnote show"
+  },
+  {
+   "name": "定调区含默认链路与 3 条须知",
+   "pass": true,
+   "detail": 3
+  },
+  {
+   "name": "回到「全部工具」时定调区隐藏",
+   "pass": true,
+   "detail": "catnote"
+  },
+  {
+   "name": "收藏写入：anki 进入工具箱且持久化到 localStorage",
+   "pass": true
+  },
+  {
+   "name": "收藏后卡片星标变实心",
+   "pass": true
+  },
+  {
+   "name": "我的工具箱面板打开并列出 2 件",
+   "pass": true,
+   "detail": "sheet open"
+  },
+  {
+   "name": "Markdown 清单含标题/条目/官网",
+   "pass": true,
+   "detail": "# 我的工具工具箱（2 件）\n\n1. **Anki** — 背记天花板（课堂学习与复习，○ 备选，上手 中）\n   - 怎么用：期末把课件逐章做成卡片，通勤刷\n"
+  },
+  {
+   "name": "导出按钮与分享图按钮存在",
+   "pass": true
+  },
+  {
+   "name": "收藏删除：anki 移除后只剩 1 件",
+   "pass": true
+  },
+  {
+   "name": "抽屉打开并显示工具名",
+   "pass": true
+  },
+  {
+   "name": "抽屉打开时焦点落在标题（可键盘读完）",
+   "pass": true,
+   "detail": "div"
+  },
+  {
+   "name": "抽屉含 10 字段（定位/功能/适用/优缺点/平台/免费/难度/大陆/等级/取舍）",
+   "pass": true
+  },
+  {
+   "name": "抽屉含「学生怎么用」原文与搭档/替代",
+   "pass": true
+  },
+  {
+   "name": "「起步三步」渲染 3 条且文案与数据一致",
+   "pass": true,
+   "detail": [
+    "插件一键抓条目",
+    "按课题建分类",
+    "Word 里插引用"
+   ]
+  },
+  {
+   "name": "「一个坑」提示条存在且用 pitfall 原文",
+   "pass": true,
+   "detail": "抓完不读，条目堆到毕业也没打开"
+  },
+  {
+   "name": "起步三步排在学生怎么用之后、搭档之前",
+   "pass": true
+  },
+  {
+   "name": "官网按钮 _blank + rel=noopener",
+   "pass": true,
+   "detail": {
+    "href": "https://www.zotero.org",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   }
+  },
+  {
+   "name": "点击搭档可跳到该工具详情",
+   "pass": true,
+   "detail": [
+    "知云文献翻译",
+    "知云文献翻译"
+   ]
+  },
+  {
+   "name": "suspect 条目显示「官网待核实」且不产出任何链接",
+   "pass": true,
+   "detail": "☆ 加入工具箱+ 加入对比复制这一件的链接官网待核实"
+  },
+  {
+   "name": "aggregate 条目显示「这类没有单一官网」且不产出任何链接",
+   "pass": true,
+   "detail": "☆ 加入工具箱+ 加入对比复制这一件的链接这类没有单一官网，入口见上文"
+  },
+  {
+   "name": "有 site 条目按钮文案「官网 ↗」、href 等于数据 site、target/rel 正确",
+   "pass": true,
+   "detail": {
+    "href": "https://www.kimi.com",
+    "target": "_blank",
+    "rel": "noopener noreferrer"
+   }
+  },
+  {
+   "name": "site 条数 = 核验 ok 件数（计数按数据现算，不硬编码）",
+   "pass": true,
+   "detail": {
+    "site": 96,
+    "ok": 96
+   }
+  },
+  {
+   "name": "site 全为 https 且无尾斜杠",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "siteStatus 三档合计 = 条目数，且 ok 件数 = 带 site 件数",
+   "pass": true,
+   "detail": {
+    "ok": 96,
+    "suspect": 67,
+    "aggregate": 9
+   }
+  },
+  {
+   "name": "siteNote 里的 siteStatus 计数与 items 统计一致（防硬编码漂移）",
+   "pass": true,
+   "detail": "siteStatus: ok（96，已核验，渲染官网按钮）/ suspect（67，有官网但本次未验通，渲染「官网待核实"
+  },
+  {
+   "name": "关闭抽屉后遮罩与面板复位",
+   "pass": true
+  },
+  {
+   "name": "关闭抽屉后焦点回到来源卡片",
+   "pass": true,
+   "detail": "zotero"
+  },
+  {
+   "name": "深链 ?tool=zotero 解析出待打开工具",
+   "pass": true,
+   "detail": "zotero"
+  },
+  {
+   "name": "深链打开抽屉标题为 Zotero",
+   "pass": true
+  },
+  {
+   "name": "抽屉打开时 URL 写入 tool= 参数",
+   "pass": true,
+   "detail": "/toolkit.html?cat=research&tool=zotero"
+  },
+  {
+   "name": "勾选 2 件后底部对比条出现且按钮可用",
+   "pass": true
+  },
+  {
+   "name": "2 件并排：8 行 × 3 列（含字段列）",
+   "pass": true,
+   "detail": [
+    8,
+    3
+   ]
+  },
+  {
+   "name": "对比表覆盖 8 个字段行",
+   "pass": true
+  },
+  {
+   "name": "3 件并排：列数变 4",
+   "pass": true,
+   "detail": 4
+  },
+  {
+   "name": "第 4 件被拒：提示最多 3 个且不进入列表",
+   "pass": true,
+   "detail": [
+    "最多同时对比 3 个，先移掉一个",
+    3
+   ]
+  },
+  {
+   "name": "复制为文本包含全部字段行",
+   "pass": true
+  },
+  {
+   "name": "对比面板可关闭",
+   "pass": true
+  },
+  {
+   "name": "分享图数据 1080×1350 且最多 8 件",
+   "pass": true,
+   "detail": [
+    1080,
+    1350,
+    5
+   ]
+  },
+  {
+   "name": "分享图标题为衬线文案「我的大学生工具组合」",
+   "pass": true,
+   "detail": "我的大学生工具组合"
+  },
+  {
+   "name": "分享图每件带一行理由（≤ 22 字）",
+   "pass": true,
+   "detail": [
+    "写论文时一键插引用，文献按专题分组",
+    "期末把课件逐章做成卡片，通勤刷",
+    "读完文献记一条笔记，用双链连回概念",
+    "按科目建目录，把课件与论文笔记归档",
+    "把 DDL 全记一处，按截止日排今天"
+   ]
+  },
+  {
+   "name": "分享图：有 canvas 时绘制标题与工具名",
+   "pass": true,
+   "detail": [
+    "我的大学生工具组合",
+    "5 件 · 从 8 大场景里挑出来的",
+    "01",
+    "Zotero",
+    "写论文时一键插引用，文献按专题分组",
+    "02",
+    "Anki",
+    "期末把课件逐章做成卡片，通勤刷"
+   ]
+  },
+  {
+   "name": "分享图：生成后提示尺寸 1080×1350",
+   "pass": true,
+   "detail": "已生成分享图 1080×1350"
+  },
+  {
+   "name": "分享图：getContext 返回 null 时降级为提示，不抛错",
+   "pass": true,
+   "detail": [
+    "生成图片失败，可用「复制为 Markdown」",
+    0
+   ]
+  },
+  {
+   "name": "分享图：环境无 canvas 时提示不支持且不抛错",
+   "pass": true,
+   "detail": "这个环境不支持 canvas，可用「复制为 Markdown」"
+  },
+  {
+   "name": "默认主题为跟随系统（无 data-theme 属性）",
+   "pass": true
+  },
+  {
+   "name": "主题切到浅色",
+   "pass": true
+  },
+  {
+   "name": "主题切到深色",
+   "pass": true
+  },
+  {
+   "name": "主题循环回跟随系统",
+   "pass": true
+  },
+  {
+   "name": "键盘 / 聚焦搜索框",
+   "pass": true,
+   "detail": "div"
+  },
+  {
+   "name": "按 ? 打开快捷键面板",
+   "pass": true,
+   "detail": "sheet open"
+  },
+  {
+   "name": "快捷键面板列出 / ? Esc 三条",
+   "pass": true
+  },
+  {
+   "name": "Esc 关闭快捷键面板",
+   "pass": true
+  },
+  {
+   "name": "Esc 关闭抽屉并复位遮罩",
+   "pass": true,
+   "detail": "drawer"
+  },
+  {
+   "name": "URL 同步写入（可分享/回放）",
+   "pass": true,
+   "detail": "/toolkit.html?cat=research&cmp=anki,zotero,cnki"
+  },
+  {
+   "name": "深色主题走 CSS 变量（含 data-theme=dark 规则）",
+   "pass": true
+  },
+  {
+   "name": "移动 tab「挑工具」展开向导并高亮",
+   "pass": true,
+   "detail": "tab on"
+  },
+  {
+   "name": "移动 tab「逛清单」关闭浮层并把高亮切过去",
+   "pass": true,
+   "detail": "tab on"
+  },
+  {
+   "name": "移动 tab「我的」打开工具箱",
+   "pass": true,
+   "detail": "sheet open"
+  },
+  {
+   "name": "全流程交互无 JS 异常",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "自检项数 ≥ 150",
+   "pass": true,
+   "detail": 249
+  },
+  {
+   "name": "内嵌 plans 块存在且 JSON.parse 通过",
+   "pass": true,
+   "detail": 43984
+  },
+  {
+   "name": "手册 21 条（作战 12 + 生活 9）/ 专业包 12 个",
+   "pass": true,
+   "detail": [
+    21,
+    12,
+    9,
+    12
+   ]
+  },
+  {
+   "name": "手册步骤引用的工具全部存在于清单",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "专业包 mustHave 每个 8 件且工具存在",
+   "pass": true,
+   "detail": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "name": "每本手册都有提示词 / 卡住 / 验收 / 坑",
+   "pass": true
+  },
+  {
+   "name": "t54 左栏六组入口（作战 / 生活 / 一件事 / 办事流程 / 免费体系 / 专业包），手册+专业包 33 条深链",
+   "pass": true,
+   "detail": {
+    "groups": 6,
+    "subs": 33,
+    "groupsText": [
+     "作战手册12",
+     "生活手册9",
+     "一件事176",
+     "办事流程31",
+     "免费体系六 tab",
+     "专业包12"
+    ]
+   }
+  },
+  {
+   "name": "左栏手册/专业包项共 33 条（21 手册 + 12 专业包）",
+   "pass": true,
+   "detail": 33
+  },
+  {
+   "name": "hash 进入作战手册：视图切换且工具页隐藏",
+   "pass": true,
+   "detail": [
+    null,
+    ""
+   ]
+  },
+  {
+   "name": "手册列表渲染 21 张任务卡（作战 12 + 生活 9）",
+   "pass": true,
+   "detail": 21
+  },
+  {
+   "name": "手册卡含标题 / 时长 / 步数 / 进度环",
+   "pass": true,
+   "detail": "13 天 / 累计 6 小时0/7三天写一篇课程论文期末交论文，只剩三天，还没动笔7 步5 件工具产物：一篇有文献支撑的课程论文初稿"
+  },
+  {
+   "name": "liveroute 播报当前视图",
+   "pass": true,
+   "detail": "已进入作战手册列表，共 21 条"
+  },
+  {
+   "name": "手册详情渲染全部步骤",
+   "pass": true,
+   "detail": [
+    7,
+    7
+   ]
+  },
+  {
+   "name": "步骤按钮是 role=checkbox 且 aria-checked=false",
+   "pass": true
+  },
+  {
+   "name": "详情含交付物 / 工具 chip / 提示词块 / 验收清单",
+   "pass": true,
+   "detail": "← 作战手册/三天写一篇课程论文作战手册三天写一篇课程论文期末交论文，只剩三天，还没动笔总时长3 天 / 累计 6 小时"
+  },
+  {
+   "name": "勾选第一步写入 localStorage（toolkit.progress.<id>）",
+   "pass": true
+  },
+  {
+   "name": "勾选后进度环与状态行更新",
+   "pass": true
+  },
+  {
+   "name": "勾选后该步按钮 aria-checked=true",
+   "pass": true
+  },
+  {
+   "name": "再次点击取消勾选（不残留）",
+   "pass": true
+  },
+  {
+   "name": "导出 Markdown 含标题 / 步骤 / 工具名 / 官网链接",
+   "pass": true,
+   "detail": 1631
+  },
+  {
+   "name": "导出 Markdown 足够长（≥400 字）且含提示词",
+   "pass": true,
+   "detail": 1631
+  },
+  {
+   "name": "专业包列表渲染 12 张卡",
+   "pass": true
+  },
+  {
+   "name": "专业包详情表格 8 行且含为什么 / 怎么用",
+   "pass": true,
+   "detail": 9
+  },
+  {
+   "name": "专业包含常见坑 / 第一个月 / 还可以加",
+   "pass": true
+  },
+  {
+   "name": "加入我的作战包并持久化",
+   "pass": true
+  },
+  {
+   "name": "移出作战包后不残留",
+   "pass": true
+  },
+  {
+   "name": "回到工具清单：112 张卡片仍在且视图复位（条件已清空）",
+   "pass": true,
+   "detail": 172
+  },
+  {
+   "name": "URL 同步保留 hash（不丢路由）",
+   "pass": true,
+   "detail": "/toolkit.html?cmp=anki,zotero,cnki#/tools"
+  },
+  {
+   "name": "手册/专业包列表 3 / 2 / 1 列响应式",
+   "pass": true
+  },
+  {
+   "name": "新视图不引入固定像素宽度（无横向滚动）",
+   "pass": true
+  },
+  {
+   "name": "深色模式覆盖新组件（变量 + data-theme 两组）",
+   "pass": true
+  },
+  {
+   "name": "打印样式隐藏新页面动作条与左栏入口",
+   "pass": true
+  },
+  {
+   "name": "窄屏兜底样式：侧栏不撑满首屏，手册/专业包入口横排",
+   "pass": true
+  },
+  {
+   "name": "窄屏 navplans 自身可横滚、子项不换行（无横向溢出源）",
+   "pass": true
+  },
+  {
+   "name": "进入作战手册：该视图可见、另两视图隐藏（hidden + display 双保险）",
+   "pass": true,
+   "detail": {
+    "hb": "",
+    "main": "none",
+    "mj": "none"
+   }
+  },
+  {
+   "name": "进入作战手册：列表已渲染 21 张手册卡",
+   "pass": true,
+   "detail": 21
+  },
+  {
+   "name": "进入作战手册：焦点落在视图容器且 preventScroll（不带走滚动位置）",
+   "pass": true,
+   "detail": {
+    "preventScroll": true
+   }
+  },
+  {
+   "name": "视图切换后调用 scrollTo(0,0) 回到页首",
+   "pass": true,
+   "detail": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "深链接 #/handbook/course-paper：详情页有内容（非空白）",
+   "pass": true,
+   "detail": 1185
+  },
+  {
+   "name": "深链接回退：详情页返回按钮（← 作战手册）回到手册列表（12 卡）",
+   "pass": true,
+   "detail": "#/handbook"
+  },
+  {
+   "name": "进入专业包：#/majors 视图可见、作战手册隐藏、12 张专业卡",
+   "pass": true,
+   "detail": 12
+  },
+  {
+   "name": "专业包详情 #/majors/cs 可渲染 mustHave 表",
+   "pass": true,
+   "detail": 856
+  },
+  {
+   "name": "底部 tab「工具」从手册页切回工具清单（不留在隐藏视图）",
+   "pass": true,
+   "detail": 172
+  },
+  {
+   "name": "t36 收缩链：.shell 子项与侧栏 min-width:0、窄屏单列用 minmax(0,1fr)",
+   "pass": true,
+   "detail": "shell/nav min-width"
+  },
+  {
+   "name": "t36 窄屏 #navplans 有界横滚：定宽 + min-width:0 + max-width:100%",
+   "pass": true,
+   "detail": "navplans bounded"
+  },
+  {
+   "name": "t36 html/body 横向兜底为 clip（不新增滚动容器、不掩盖真实溢出判据）",
+   "pass": true,
+   "detail": "html,body clip"
+  },
+  {
+   "name": "t36 视图容器无固定宽度、桌面侧栏仍 232px",
+   "pass": true,
+   "detail": "view/sidebar"
+  },
+  {
+   "name": "t38/t41 反查数据内嵌进 data.links（index 54 / fallback 58 / 60 件新工具靠任务层兜底）且 planId 都真实",
+   "pass": true,
+   "detail": {
+    "index": 54,
+    "fallback": 58
+   }
+  },
+  {
+   "name": "t38 每张卡片底部都有反查行（54 件「出现在 N 条手册」/ 58 件「什么时候用：」/ 60 件新工具只有「能做」）",
+   "pass": true,
+   "detail": {
+    "withLink": 54,
+    "cards": 172
+   }
+  },
+  {
+   "name": "t38 点「出现在 N 条手册」展开条目，点条目跳到 #/handbook/<planId> 并渲染出步骤",
+   "pass": true,
+   "detail": "#/handbook/course-paper"
+  },
+  {
+   "name": "t38 未被引用的 58 件显示「什么时候用：」且不是空的",
+   "pass": true,
+   "detail": 58
+  },
+  {
+   "name": "t38 意图「开学要装什么」：点亮按钮、预置免费筛选、可见卡片 >0 且不到全量",
+   "pass": true,
+   "detail": {
+    "cards": 44,
+    "fp": "chip on"
+   }
+  },
+  {
+   "name": "t38 意图「明天要交作业」：筛到 4 类且 class-presentation 手册卡排在网格第一格",
+   "pass": true,
+   "detail": {
+    "first": "card hbpromo",
+    "cards": 88
+   }
+  },
+  {
+   "name": "t38 意图「找份实习」：手册卡为 internship-apply，再点一次取消并恢复全量",
+   "pass": true,
+   "detail": {
+    "cards": 172
+   }
+  },
+  {
+   "name": "t41 plans 21 条按 group 分成 12 作战 + 9 生活，无其他取值",
+   "pass": true,
+   "detail": [
+    "study",
+    "study",
+    "study",
+    "study",
+    "study",
+    "study",
+    "study",
+    "study",
+    "study",
+    "study",
+    "study",
+    "study",
+    "life",
+    "life",
+    "life",
+    "life",
+    "life",
+    "life",
+    "life",
+    "life",
+    "life"
+   ]
+  },
+  {
+   "name": "t41 生活手册 9 条都带 id / title / totalTime",
+   "pass": true,
+   "detail": [
+    "life-first-week",
+    "life-plagiarism",
+    "life-used-books",
+    "life-doc-scan",
+    "life-print",
+    "life-money",
+    "life-net-down",
+    "life-package-lost",
+    "life-doc-lost"
+   ]
+  },
+  {
+   "name": "t41 生活手册每条步骤不少于 5 条，且工具全部命中清单",
+   "pass": true,
+   "detail": [
+    7,
+    6,
+    6,
+    5,
+    5,
+    6,
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "name": "t41 生活手册引用 26 件工具且全部进入反查索引（vp / kongfz / cainiao 也在，不再是 fallback）",
+   "pass": true,
+   "detail": 26
+  },
+  {
+   "name": "t41 列表页分两段：作战 12 + 生活 9，段标题与小标题计数正确",
+   "pass": true,
+   "detail": 2
+  },
+  {
+   "name": "t41 左栏六组标题，其中「生活手册」组下有 9 个可点项",
+   "pass": true,
+   "detail": [
+    "作战手册12",
+    "生活手册9",
+    "一件事176",
+    "办事流程31",
+    "免费体系六 tab",
+    "专业包12"
+   ]
+  },
+  {
+   "name": "t41 九条生活手册深链全部可渲染（每条步骤 ≥5 且标题命中）",
+   "pass": true,
+   "detail": [
+    "life-first-week",
+    "life-plagiarism",
+    "life-used-books",
+    "life-doc-scan",
+    "life-print",
+    "life-money",
+    "life-net-down",
+    "life-package-lost",
+    "life-doc-lost"
+   ]
+  },
+  {
+   "name": "t41 生活手册详情 kicker 写「生活手册」，面包屑回列表 21 卡",
+   "pass": true,
+   "detail": "生活手册"
+  },
+  {
+   "name": "t41 搜索命中手册：工具网格顶部出现 .planhits，点第一条跳到该生活手册",
+   "pass": true,
+   "detail": "#/tools"
+  },
+  {
+   "name": "t41 样式含 .hbsec / .planhits，打印时隐藏 .planhits",
+   "pass": true,
+   "detail": "css"
+  },
+  {
+   "name": "t45 突发手册 3 条（网断 / 快递丢 / 证件丢），id 与步数正确",
+   "pass": true,
+   "detail": [
+    "life-net-down:6",
+    "life-package-lost:6",
+    "life-doc-lost:6"
+   ]
+  },
+  {
+   "name": "t45 突发手册每条仍有提示词 / 卡住 / 验收 / 坑",
+   "pass": true,
+   "detail": [
+    "life-net-down",
+    "life-package-lost",
+    "life-doc-lost"
+   ]
+  },
+  {
+   "name": "t45 突发手册引用工具全部在反查 index 且不在 fallback",
+   "pass": true,
+   "detail": [
+    "campus-infra",
+    "tencent-docs",
+    "deepseek",
+    "system-calendar",
+    "cainiao",
+    "alipay-campus",
+    "campus-system",
+    "quark-scanner",
+    "wakeup",
+    "nutstore"
+   ]
+  },
+  {
+   "name": "t45 左栏「生活手册」组标题带 9、组下 9 个可点项",
+   "pass": true,
+   "detail": "生活手册9"
+  },
+  {
+   "name": "t54 首屏六入口且顺序为 开学 / 作业 / 实习 / 麻烦 / 小事 / 免费",
+   "pass": true,
+   "detail": [
+    "intent-setup",
+    "intent-homework",
+    "intent-intern",
+    "intent-trouble",
+    "intent-tinytask",
+    "intent-free"
+   ]
+  },
+  {
+   "name": "t45 点「遇到麻烦了」：网格首块是 .trouble，含 3 张突发卡与「出问题先看这几条」",
+   "pass": true,
+   "detail": {
+    "cards": 10,
+    "troubleTools": 10
+   }
+  },
+  {
+   "name": "t45 点突发卡跳对应手册详情（6 步），取消意图恢复全量 120 张",
+   "pass": true,
+   "detail": "#/tools"
+  },
+  {
+   "name": "t45 样式含 .trouble / .trcard，打印时隐藏",
+   "pass": true,
+   "detail": "css"
+  },
+  {
+   "name": "t54 内嵌任务层 176 条，字段齐全且 toolIds 全部能解析",
+   "pass": true,
+   "detail": {
+    "n": 176,
+    "bad": []
+   }
+  },
+  {
+   "name": "t54 任务 kind 恰为六类，分布 30/19/19/48/40/14",
+   "pass": true,
+   "detail": {
+    "文档": 33,
+    "图片": 19,
+    "音视频": 19,
+    "学习": 48,
+    "生活": 43,
+    "证件": 14
+   }
+  },
+  {
+   "name": "t54 #/tasks 切到任务视图，渲染 176 张卡 + 6 个 kind 分组",
+   "pass": true,
+   "detail": {
+    "cards": 176,
+    "groups": 6,
+    "mainHidden": true
+   }
+  },
+  {
+   "name": "t54 任务页搜索「证件照」：命中数下降且计数行显示命中",
+   "pass": true,
+   "detail": {
+    "cards": 4,
+    "count": "命中 4 / 176 件"
+   }
+  },
+  {
+   "name": "t54 热门词「PDF 转 Word」可一键筛出对应任务",
+   "pass": true,
+   "detail": [
+    "把 PDF 转成 Word 改一下"
+   ]
+  },
+  {
+   "name": "t54 任务卡上的工具按钮打开该工具抽屉",
+   "pass": true,
+   "detail": "task → drawer"
+  },
+  {
+   "name": "t54 工具卡「能做：」反查覆盖全部有任务的工具",
+   "pass": true,
+   "detail": {
+    "withCan": 84,
+    "expect": 84
+   }
+  },
+  {
+   "name": "t54 全局搜索命中任务时，结果区顶部出现「这件事怎么做」块",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "name": "t60 #/free 打开六 tab，默认「学校正版」渲染 13 张学校卡",
+   "pass": true,
+   "detail": {
+    "tabs": [
+     "school",
+     "edu",
+     "alt",
+     "pit",
+     "avoid",
+     "list"
+    ],
+    "schools": 13
+   }
+  },
+  {
+   "name": "t60 五个内容 tab 的数量：教育版 29 / 替代 83 条 28 领域 / 坑 9 / 别碰 5 / 清单 172 件四组 67/4/93/8",
+   "pass": true,
+   "detail": {
+    "note": "edu 29 / alt 83 条 28 领域 / pit 9 / avoid 5 / list 67/4/93/8"
+   }
+  },
+  {
+   "name": "t60 各专业最费钱的三样：12 个专业卡 × 每张恰好 3 行 + refs 标签",
+   "pass": true,
+   "detail": {
+    "cards": 12,
+    "lines": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "refs": 46
+   }
+  },
+  {
+   "name": "t60 专业卡的 refs 标签跳到开源替代 tab 并高亮该条",
+   "pass": true,
+   "detail": 1
+  },
+  {
+   "name": "t60 免费清单 tab 点条目打开抽屉，点「回到工具清单」复位",
+   "pass": true,
+   "detail": "free → drawer → tools"
+  },
+  {
+   "name": "t70 37 个口语词在任务搜索里各命中至少 1 条",
+   "pass": true,
+   "detail": {
+    "n": 37,
+    "miss": []
+   }
+  },
+  {
+   "name": "t70 热门词 16 个且含转码/思维导图/开题报告/请假 + t88 四热词（电脑卡/投屏/透视表/五险一金）",
+   "pass": true,
+   "detail": [
+    "证件照",
+    "PDF 转 Word",
+    "思维导图",
+    "开题报告",
+    "录屏",
+    "抠图",
+    "图片压缩",
+    "二维码",
+    "简历",
+    "GPA",
+    "转码",
+    "请假",
+    "电脑卡",
+    "投屏",
+    "透视表",
+    "五险一金"
+   ]
+  },
+  {
+   "name": "t70 两件新工具的「清单有」在 #/free 能点开卡片",
+   "pass": true,
+   "detail": 4
+  },
+  {
+   "name": "t79 内嵌办事流程 31 条 / 5 组，字段齐全且分组合法",
+   "pass": true,
+   "detail": {
+    "items": 31,
+    "groups": 5,
+    "conf": {
+     "low": 16,
+     "high": 5,
+     "medium": 10
+    }
+   }
+  },
+  {
+   "name": "t79 #/process 渲染 31 张流程卡 + 5 个组",
+   "pass": true,
+   "detail": {
+    "cards": 31,
+    "groups": 5
+   }
+  },
+  {
+   "name": "t79 流程页 H1 只写 pageTitle，副标题用 pageIntro（不再重复「这里给流程」）",
+   "pass": true,
+   "detail": [
+    "校园办事流程",
+    "什么时候办、找谁办、带什么、别踩哪个坑。"
+   ]
+  },
+  {
+   "name": "t79 noticeLines 4 条全部渲染",
+   "pass": true,
+   "detail": 4
+  },
+  {
+   "name": "t79 可信度徽标：high 不显示，medium「以本校为准」，low「各校口径差别大」，全页无「可信度」字样",
+   "pass": true,
+   "detail": {
+    "n": 26,
+    "t": [
+     "各校口径差别大",
+     "各校口径差别大",
+     "以本校为准"
+    ]
+   }
+  },
+  {
+   "name": "t79 流程页搜索「助学贷款」命中数下降且计数行显示命中",
+   "pass": true,
+   "detail": "31 条 · 5 组"
+  },
+  {
+   "name": "t79 工具卡「也出现在 N 条流程」反查覆盖 links.proc 里全部工具",
+   "pass": true,
+   "detail": {
+    "ids": [
+     "powerpoint",
+     "fanzha"
+    ]
+   }
+  },
+  {
+   "name": "t79 真机几何（1024/1440）：#/process 与 #/tasks 无元素越界、文本容器无横向滚动（geom9.json）",
+   "pass": true,
+   "detail": [
+    [
+     "#/process",
+     390,
+     376,
+     376,
+     0,
+     0
+    ],
+    [
+     "#/process",
+     560,
+     546,
+     546,
+     0,
+     0
+    ],
+    [
+     "#/process",
+     800,
+     786,
+     786,
+     0,
+     0
+    ],
+    [
+     "#/process",
+     1024,
+     1010,
+     1010,
+     0,
+     0
+    ],
+    [
+     "#/process",
+     1440,
+     1440,
+     1440,
+     0,
+     0
+    ],
+    [
+     "#/tasks",
+     390,
+     376,
+     376,
+     0,
+     0
+    ],
+    [
+     "#/tasks",
+     560,
+     546,
+     546,
+     0,
+     0
+    ],
+    [
+     "#/tasks",
+     800,
+     786,
+     786,
+     0,
+     0
+    ],
+    [
+     "#/tasks",
+     1024,
+     1010,
+     1010,
+     0,
+     0
+    ],
+    [
+     "#/tasks",
+     1440,
+     1426,
+     1426,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "t83 主搜索全局化：六个词合计命中 > 0，banner 小事/流程数字与真实命中一致",
+   "pass": true,
+   "detail": {
+    "miss": [],
+    "rows": [
+     "PDF 转 Word 工具1/小事1/流程0 banner 1/0",
+     "PDF转Word 工具1/小事1/流程0 banner 1/0",
+     "网申 工具3/小事2/流程0 banner 2/0",
+     "社恐 工具1/小事1/流程1 banner 1/1",
+     "保研 工具1/小事0/流程1 banner 0/1",
+     "宿舍 工具10/小事5/流程2 banner 5/2"
+    ]
+   }
+  },
+  {
+   "name": "t83 空白归一化：「PDF 转 Word」「PDF转Word」「pdf 转word」命中数一致且 ≥1",
+   "pass": true,
+   "detail": {
+    "task": [
+     1,
+     1,
+     1
+    ],
+    "tool": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "name": "t83 banner 小事链接跳到 #/tasks?q= 且带上查询与命中",
+   "pass": true,
+   "detail": {
+    "view": "tasks",
+    "id": ""
+   }
+  },
+  {
+   "name": "t83 #/process?q= 路由带查询：流程输入框预填且只显示命中",
+   "pass": true,
+   "detail": {
+    "v": "助学贷款",
+    "n": 1
+   }
+  },
+  {
+   "name": "t88 计数：items 172 / tasks 176 / proc 31 条 5 组",
+   "pass": true,
+   "detail": {
+    "items": 172,
+    "tasks": 176,
+    "proc": 31,
+    "groups": 5
+   }
+  },
+  {
+   "name": "t88 proc 四要素齐全且不超 t77 字数上限（title 12 / when 51 / who 21 / where 30 / what 项 15 / pitfalls 项 26）",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "name": "t88 link 每条 stepTitle 非空（工具卡「出现在 N 条手册」不会渲染空步骤）",
+   "pass": true,
+   "detail": "links.index"
+  },
+  {
+   "name": "t88 四热词在工具页提示条都有计数（电脑卡/投屏/透视表→小事，五险一金→流程）",
+   "pass": true,
+   "detail": [
+    {
+     "w": "电脑卡",
+     "task": 1,
+     "proc": 0
+    },
+    {
+     "w": "投屏",
+     "task": 1,
+     "proc": 0
+    },
+    {
+     "w": "透视表",
+     "task": 1,
+     "proc": 0
+    },
+    {
+     "w": "五险一金",
+     "task": 0,
+     "proc": 1
+    }
+   ]
+  },
+  {
+   "name": "t88 288 词覆盖：全未命中 ≤ 8（与 .tmp/verify/cov220.cjs 同源口径）",
+   "pass": true,
+   "detail": "地图/导航/课堂派/收集表/在线考试"
+  },
+  {
+   "name": "t96产品版本号 = EXPECT_VERSION（手动维护，不参与自洽推导）",
+   "pass": true,
+   "detail": {
+    "dataVersion": "15",
+    "EXPECT_VERSION": "15"
+   }
+  },
+  {
+   "name": "t94①页面全文不含「打印版」「同目录 PDF」（PDF 已停发）",
+   "pass": true,
+   "detail": [
+    -1,
+    -1
+   ]
+  },
+  {
+   "name": "t94②左栏版本行 = v{version} · {N} 件 · 核验 {updated}（数字现算）",
+   "pass": true,
+   "detail": "v15 · 172 件 · 核验 2026-12-07"
+  },
+  {
+   "name": "t94③parseHash 解析 #/box?ids=：合法 2 件、跳过 1 件",
+   "pass": true,
+   "detail": {
+    "view": "box",
+    "ids": [
+     "zotero",
+     "kimi"
+    ],
+    "skipped": 1
+   }
+  },
+  {
+   "name": "t94④空收藏时分享类按钮 disabled、有收藏后恢复",
+   "pass": true,
+   "detail": [
+    "boxlink:false/undefined",
+    "boxtext:false/undefined",
+    "boxshare:false/undefined"
+   ]
+  },
+  {
+   "name": "t94⑥分享链接格式 #/box?ids=，只用当前收藏且 id 全在 items 里",
+   "pass": true,
+   "detail": "toolkit.html#/box?ids=anki,zotero"
+  },
+  {
+   "name": "t94⑤#/tool/<合法 id> 直接打开该件抽屉，抽屉含「复制这一件的链接」",
+   "pass": true,
+   "detail": [
+    "Kimi",
+    "☆ 加入工具箱+ 加入对比复制这一件的链接官网 ↗"
+   ]
+  },
+  {
+   "name": "t94⑤#/tool/<非法 id> 提示「这件已经不在清单里了」并回到工具清单",
+   "pass": true,
+   "detail": [
+    "这件已经不在清单里了",
+    null
+   ]
+  },
+  {
+   "name": "t94B分享视图：标题「别人分享的工具箱（2 件）」且不动访问者收藏",
+   "pass": true,
+   "detail": [
+    "分享 · 只读别人分享的工具箱（2 件）这是别人挑好的一组工具。收进你的工具箱只会新增，不会覆盖或清",
+    [
+     "anki",
+     "zotero",
+     "kimi"
+    ]
+   ]
+  },
+  {
+   "name": "t94B「全部收进」合并去重：3 件且无重复",
+   "pass": true,
+   "detail": [
+    "anki",
+    "zotero",
+    "kimi"
+   ]
+  },
+  {
+   "name": "t94B非法 id 跳过并提示「有 1 件已不在清单里，已跳过」",
+   "pass": true,
+   "detail": "分享 · 只读别人分享的工具箱（1 件）这是别人挑好的一组工具。收进你的工具箱只会新增，不会覆盖或清空你原来的收藏。有 "
+  },
+  {
+   "name": "t94B全非法显示空态「这个链接里的工具都不在清单里了」",
+   "pass": true,
+   "detail": "分享 · 只读别人分享的工具箱（0 件）这是别人挑好的一组工具。收进你的工具箱只会新增，不会覆盖或清空你原来的收藏。有 "
+  },
+  {
+   "name": "t94D点版本行打开「口径」抽屉，五段齐全",
+   "pass": true,
+   "detail": "收录标准只收「学生一天里真的会遇到的事」：某件事第一次要做时，你会想装什么。按 "
+  }
+ ],
+ "ok": true,
+ "errors": [],
+ "summary": {
+  "file": "site/工具清单.html",
+  "checks": 367,
+  "passed": 367,
+  "failed": 0,
+  "items": 172,
+  "bytes": 748315,
+  "kb": 730.8,
+  "stars": 17,
+  "categories": {
+   "ai": 15,
+   "study": 34,
+   "notes": 16,
+   "research": 22,
+   "collab": 17,
+   "time": 9,
+   "files": 25,
+   "slides": 15,
+   "campus": 19
+  },
+  "plans": {
+   "handbook": 21,
+   "study": 12,
+   "life": 9,
+   "trouble": 3,
+   "majors": 12,
+   "plansBytes": 43984
+  },
+  "v4": {
+   "studentUse": 172,
+   "steps": 172,
+   "pitfall": 172,
+   "pairing": 172,
+   "alternatives": 162
+  },
+  "wizard": {
+   "cases": 4,
+   "each": 20,
+   "tiers": [
+    6,
+    8,
+    6
+   ],
+   "budget": true,
+   "slots": [
+    "ai",
+    "study",
+    "notes",
+    "research",
+    "time",
+    "files"
+   ]
+  },
+  "combos": 9,
+  "catNote": true,
+  "toolsJsonIdentical": true
+ }
+}

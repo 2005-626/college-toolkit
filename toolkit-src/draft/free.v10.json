@@ -1,0 +1,2187 @@
+{
+ "version": "11",
+ "updated": "2026-12-07",
+ "schools": [
+  {
+   "id": "pku",
+   "providerKind": "综合",
+   "exampleSchool": "北京大学",
+   "entryPath": "学校官网 →「IT 服务」/ its.pku.edu.cn → 软件与授权下载",
+   "whatOffered": [
+    "Adobe 系列授权",
+    "微软系统与办公软件（见平台清单）",
+    "校园杀毒与终端安全",
+    "教学与实验室软件下载"
+   ],
+   "howToAuth": "校园网或校内信息门户（学号统一身份）",
+   "limits": "仅限教学科研使用，不可转借或商用",
+   "evidenceUrl": "https://its.pku.edu.cn/",
+   "evidenceStatus": 200,
+   "evidenceTitle": "IT Service@PKU",
+   "verified": true
+  },
+  {
+   "id": "fudan",
+   "providerKind": "综合",
+   "exampleSchool": "复旦大学",
+   "entryPath": "学校官网 → 机构设置 → 信息化办公室 → 下载专区 →「常用软件」",
+   "whatOffered": [
+    "Windows 与 Office",
+    "MATLAB",
+    "SPSS",
+    "Adobe 系列",
+    "WPS",
+    "Zoom"
+   ],
+   "howToAuth": "统一身份认证（学号）+ 校园网，部分需在线申请",
+   "limits": "按厂商授权协议限教学科研，毕业随学籍失效",
+   "evidenceUrl": "https://ecampus.fudan.edu.cn/31356/list.htm",
+   "evidenceStatus": 200,
+   "evidenceTitle": "常用软件",
+   "verified": true
+  },
+  {
+   "id": "zju",
+   "providerKind": "综合",
+   "exampleSchool": "浙江大学",
+   "entryPath": "学校官网 → 机构设置 → 信息技术中心 → 个人服务办理",
+   "whatOffered": [
+    "正版软件与工具下载",
+    "校园网络与 VPN 客户端",
+    "统一身份认证与邮箱",
+    "正版杀毒软件"
+   ],
+   "howToAuth": "校内统一身份认证（学号），校外需先连 VPN",
+   "limits": "仅限本校师生教学科研，不得转让授权",
+   "evidenceUrl": "https://zuits.zju.edu.cn/",
+   "evidenceStatus": 200,
+   "evidenceTitle": "信息技术中心",
+   "verified": true
+  },
+  {
+   "id": "sjtu",
+   "providerKind": "工科强",
+   "exampleSchool": "上海交通大学",
+   "entryPath": "学校官网 → 网络信息中心 → 信息服务 → 正版软件（另有「通关手册｜正版软件篇」公告）",
+   "whatOffered": [
+    "ChemDraw（已上线公告）",
+    "WPS 办公",
+    "Windows 与 Office",
+    "正版软件申请与下载"
+   ],
+   "howToAuth": "jAccount 统一身份 + 校园网或 VPN",
+   "limits": "限教学科研；部分软件需院系审批",
+   "evidenceUrl": "https://net.sjtu.edu.cn/",
+   "evidenceStatus": 200,
+   "evidenceTitle": "上海交通大学网络信息中心",
+   "verified": true
+  },
+  {
+   "id": "tju",
+   "providerKind": "工科强",
+   "exampleSchool": "天津大学",
+   "entryPath": "学校官网 → 机构设置 → 信息与网络中心 → 下载/服务栏目",
+   "whatOffered": [
+    "WPS 办公",
+    "微软系统与办公（见平台清单）",
+    "正版杀毒",
+    "教学软件下载"
+   ],
+   "howToAuth": "校园网 + 统一身份认证",
+   "limits": "限教学科研，不可转借",
+   "evidenceUrl": "https://its.tju.edu.cn/",
+   "evidenceStatus": 200,
+   "evidenceTitle": "天津大学信息与网络中心",
+   "verified": true
+  },
+  {
+   "id": "seu",
+   "providerKind": "工科强",
+   "exampleSchool": "东南大学",
+   "entryPath": "学校官网 → 机构设置 → 网络与信息中心 → 下载专区",
+   "whatOffered": [
+    "正版软件下载专区",
+    "Windows 与 Office",
+    "MATLAB 等学科软件",
+    "正版杀毒"
+   ],
+   "howToAuth": "校园网或 VPN + 统一身份认证",
+   "limits": "仅限本校师生教学科研使用",
+   "evidenceUrl": "https://nic.seu.edu.cn/",
+   "evidenceStatus": 200,
+   "evidenceTitle": "东南大学网络与信息中心",
+   "verified": true
+  },
+  {
+   "id": "scu",
+   "providerKind": "综合",
+   "exampleSchool": "四川大学",
+   "entryPath": "学校官网 → 机构设置 → 信息化建设与管理办公室 → 常用下载",
+   "whatOffered": [
+    "常用软件下载",
+    "正版办公软件",
+    "学科专业软件",
+    "校园网与 VPN 工具"
+   ],
+   "howToAuth": "统一身份认证（学号）",
+   "limits": "限教学科研；毕业失效",
+   "evidenceUrl": "https://info.scu.edu.cn/",
+   "evidenceStatus": 200,
+   "evidenceTitle": "信息化建设与管理办公室",
+   "verified": true
+  },
+  {
+   "id": "bnu",
+   "providerKind": "师范",
+   "exampleSchool": "北京师范大学",
+   "entryPath": "学校官网 → 机构设置 → 信息化建设办公室/信息网络中心 → 下载中心",
+   "whatOffered": [
+    "Microsoft 系统与 Office",
+    "WPS 办公",
+    "正版杀毒",
+    "教学工具与插件"
+   ],
+   "howToAuth": "校园网 + 统一身份认证",
+   "limits": "限教学科研，不得用于经营性用途",
+   "evidenceUrl": "https://info.bnu.edu.cn/",
+   "evidenceStatus": 200,
+   "evidenceTitle": "北京师范大学信息化建设办公室/信息网络中心",
+   "verified": true
+  },
+  {
+   "id": "shu",
+   "providerKind": "综合",
+   "exampleSchool": "上海大学",
+   "entryPath": "学校官网 → 信息化工作办公室 → 下载专区（software.shu.edu.cn）",
+   "whatOffered": [
+    "正版杀毒软件",
+    "Windows 与 Office",
+    "专业软件下载",
+    "正版化政策与通知"
+   ],
+   "howToAuth": "校园网 + 学号统一身份",
+   "limits": "限教学科研；部分软件按院系分配名额",
+   "evidenceUrl": "https://its.shu.edu.cn/",
+   "evidenceStatus": 200,
+   "evidenceTitle": "上海大学信息化工作办公室",
+   "verified": true
+  },
+  {
+   "id": "cumt",
+   "providerKind": "工科强",
+   "exampleSchool": "中国矿业大学",
+   "entryPath": "学校官网 → 机构设置 → 信息化建设与管理处 → 服务/下载",
+   "whatOffered": [
+    "Windows 系统",
+    "WPS 办公",
+    "福昕 PDF",
+    "正版杀毒"
+   ],
+   "howToAuth": "校园网或 VPN + 统一身份认证",
+   "limits": "仅限本校师生教学科研使用",
+   "evidenceUrl": "https://nic.cumt.edu.cn/",
+   "evidenceStatus": 200,
+   "evidenceTitle": "中国矿业大学-信息化建设与管理处",
+   "verified": true
+  },
+  {
+   "id": "suda",
+   "providerKind": "综合",
+   "exampleSchool": "苏州大学",
+   "entryPath": "学校官网 → 机构设置 → 数据资源与信息化建设管理处 → 服务栏目",
+   "whatOffered": [
+    "Microsoft 系统与办公",
+    "正版软件申请",
+    "校园网与 VPN",
+    "教学平台工具"
+   ],
+   "howToAuth": "统一身份认证（学号）",
+   "limits": "限教学科研，毕业失效",
+   "evidenceUrl": "https://its.suda.edu.cn/",
+   "evidenceStatus": 200,
+   "evidenceTitle": "数据资源与信息化建设管理处",
+   "verified": true
+  },
+  {
+   "id": "ccmu",
+   "providerKind": "医科",
+   "exampleSchool": "首都医科大学",
+   "entryPath": "学校官网 → 机构设置 → 信息中心 →「正版化软件服务」/ 下载专区",
+   "whatOffered": [
+    "Windows 系统",
+    "Office 办公",
+    "WPS",
+    "正版授权申请"
+   ],
+   "howToAuth": "校园网 + 学号/校园邮箱，部分需提交申请",
+   "limits": "仅限教学科研，不得转借校外人员",
+   "evidenceUrl": "https://icc.ccmu.edu.cn/xywfw_13781/94e49c3bb8a64accb8b4623fc7636a0e.htm",
+   "evidenceStatus": 200,
+   "evidenceTitle": "首都医科大学信息中心",
+   "verified": true
+  },
+  {
+   "id": "ncepu",
+   "providerKind": "工科强",
+   "exampleSchool": "华北电力大学",
+   "entryPath": "学校官网 → 机构设置 → 数智工作处 →「正版化平台」（msca.ncepu.edu.cn）",
+   "whatOffered": [
+    "正版化平台（校内访问）",
+    "WPS 办公",
+    "Windows 与 Office",
+    "正版杀毒"
+   ],
+   "howToAuth": "必须先连校园网或 VPN；平台对校外 IP 直接拒绝",
+   "limits": "仅限校内网络与本校师生，平台有访问策略限制",
+   "evidenceUrl": "https://its.ncepu.edu.cn/",
+   "evidenceStatus": 200,
+   "evidenceTitle": "华北电力大学数智工作处",
+   "verified": true,
+   "note": "首页可链到正版化平台 https://msca.ncepu.edu.cn/，但该平台直连返回 403 访问策略拒绝，印证「有入口不等于校外能下」"
+  }
+ ],
+ "howToFind": {
+  "steps": [
+   "进学校官网，看页面底部或「机构设置」里有没有「信息化办公室」「网络信息中心」「信息化建设与管理处」「数智工作处」这类部门，正版软件通常挂在它的「下载专区/服务」下。",
+   "在官网搜索框直接搜「正版软件」「软件正版化」「正版化平台」，比翻三级菜单快。",
+   "问图书馆：不少学校的 MATLAB、EndNote、统计软件授权由图书馆统一采购并发布安装说明。",
+   "问网络中心/信息化办公室的服务台，或在新生入学教育材料、信息化服务手册、学校信息化公众号里找「正版软件」专题。",
+   "在外网搜索引擎搜「学校全名 + 正版软件 申请」，注意只点学校自有域名（.edu.cn）的结果。"
+  ],
+  "caveats": [
+   "有授权不等于人人能下：部分学校只给实验室机房安装，或只给教师/研究生，或按学院分配名额。",
+   "多数平台要求先连校园网或 VPN，校外直连会被访问策略拒绝（本次实测有学校平台返回 403）。",
+   "部分软件需要在线申请或院系审批，提交后等一两天是常态。",
+   "授权随学籍走：毕业或离职后 Office、OneDrive、部分专业软件会失效或被回收。",
+   "授权只限本人教学科研使用，不得转借同学、亲友，更不能用于经营性或商业项目。",
+   "不要下载来路不明的「校园版安装包」或代装服务，走学校官方平台最安全。"
+  ],
+  "unverifiedNote": "本次尝试过财经类院校（中央财经、上海财经、西南财经、对外经贸等）与多所医科院校的信息化站点，多数域名不存在或页面无法访问，未能取得可公开验证的入口页面，因此未列入，避免编造 entryPath。财经类院校可套用上面的通用找法自行确认。",
+  "askTemplate": "同学你好，我是 XX 学院 XX 级本科生。想问学校是否有正版软件平台，能给学生下载 MATLAB／SPSS／Office／EndNote 这类软件？如果有，入口在哪、需要什么身份验证、毕业之后还能不能用？"
+ },
+ "licenses": [
+  {
+   "id": "m365-edu",
+   "name": "Microsoft 365 教育版",
+   "refIds": [
+    "cloud-drive"
+   ],
+   "appliesTo": "在校学生/教师，需学校邮箱或学籍验证；机构授权由学校信息中心开通",
+   "how": "用学校邮箱在 microsoft.com/zh-cn/education/products/office 注册学生版；若学校已购 A1/A3/A5，凭学号由信息中心分配账号",
+   "scope": "Office 网页版与桌面版（A3/A5）、OneDrive 云存储、Teams、学校邮箱",
+   "limits": "仅在校期间有效，毕业/离校后账号与存储被回收；不得商用",
+   "status": "active",
+   "evidenceUrl": "https://www.microsoft.com/zh-cn/education/products/office",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "页面现行（title「面向学校的免费 Microsoft Office 365 | Microsoft 教育版」）。分「机构版入门」「学生版入门」两个入口：A1 免费，A3/A5 需学校购买。",
+   "evidence": "HTTP 200 · 面向学校的免费 Microsoft Office 365 | Microsoft 教育版"
+  },
+  {
+   "id": "onedrive-edu",
+   "name": "OneDrive 教育版（含毕业回收）",
+   "refIds": [
+    "cloud-drive"
+   ],
+   "appliesTo": "持有学校 Microsoft 365 教育版账号的在校生",
+   "how": "随学校 M365 教育账号自动开通，无需单独申请",
+   "scope": "教育版 OneDrive 存储（额度取决于学校 A1/A3/A5 许可证）",
+   "limits": "离校/毕业后账号停用，文件不可再访问；须提前导出到个人网盘",
+   "status": "changed",
+   "evidenceUrl": "https://learn.microsoft.com/zh-cn/microsoft-365/education/",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "毕业回收条款的原文页已 404：https://learn.microsoft.com/zh-cn/microsoft-365/education/deploy/office-365-education-graduation 与 microsoft.com/zh-cn/microsoft-365/education 均 404。现存官方入口是 Microsoft 365 教育版文档目录（200），毕业回收的具体时限需以本校通知为准，未能核验原文。",
+   "evidence": "HTTP 200 · Microsoft 365 教育版文档 - M365 Education | Microsoft Learn（回收条款页 404）"
+  },
+  {
+   "id": "jetbrains-edu",
+   "name": "JetBrains 学生授权（Student Pack）",
+   "refIds": [
+    "ide-student"
+   ],
+   "appliesTo": "在校学生与教师，需学籍证明",
+   "how": "在 jetbrains.com/community/education 提交申请，用学校邮箱/学信网学籍/国际学生证任一验证，审核通过后授权按年续期",
+   "scope": "JetBrains 全家桶（IntelliJ IDEA Ultimate、PyCharm、WebStorm、CLion 等）免费",
+   "limits": "仅限学习与非商业项目；到期需重新验证学籍",
+   "status": "active",
+   "evidenceUrl": "https://www.jetbrains.com/community/education/",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "页面在线（title「Free JetBrains Student Pack」）。t56 的 caveat「需学生认证并按年续」与官网一致。",
+   "evidence": "HTTP 200 · Free JetBrains Student Pack"
+  },
+  {
+   "id": "github-student",
+   "name": "GitHub Student Developer Pack",
+   "refIds": [],
+   "appliesTo": "在校学生（需学籍证明，通常要求 13 岁以上）",
+   "how": "在 education.github.com/pack 提交申请，用学校邮箱或学生证/学信网材料验证",
+   "scope": "GitHub Pro 权益 + 一批合作方资源（云服务额度、域名、开发工具等）",
+   "limits": "各合作方权益单独设限，商业用途受限",
+   "status": "active",
+   "evidenceUrl": "https://education.github.com/pack",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "页面在线（title「GitHub Student Developer Pack - GitHub Education」），页面自述学生用正版工具成本过高，故提供打包权益。",
+   "evidence": "HTTP 200 · GitHub Student Developer Pack - GitHub Education"
+  },
+  {
+   "id": "figma-edu",
+   "name": "Figma 教育版",
+   "refIds": [],
+   "appliesTo": "通过验证的学生与教育工作者",
+   "how": "在 figma.com/education 用学校邮箱验证身份",
+   "scope": "Figma 教育版免费席位，含 AI 工具（Figma Make 等）",
+   "limits": "仅教育用途，团队规模与席位受限",
+   "status": "active",
+   "evidenceUrl": "https://www.figma.com/education/",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "页面原文「Verified students and educators get free access to Figma.」，并注明教育用户可用 Figma AI 工具包。",
+   "evidence": "HTTP 200 · Figma for Education | Free tools"
+  },
+  {
+   "id": "canva-edu",
+   "name": "Canva 教育版",
+   "refIds": [],
+   "appliesTo": "学生与教师（需教育邮箱或教师资格证明）",
+   "how": "官网教育版入口申请（以教育邮箱验证）",
+   "scope": "Canva 教育版模板与素材（具体范围未能核验）",
+   "limits": "仅教育用途",
+   "status": "unknown",
+   "evidenceUrl": null,
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "未能核验：https://www.canva.cn/education/ 与 https://www.canva.com/education/ 均返回 HTTP 403（WAF 拦截自动请求），读不到正文。",
+   "evidence": "HTTP 403 · Canva"
+  },
+  {
+   "id": "notion-edu",
+   "name": "Notion 教育版",
+   "refIds": [
+    "notes-db"
+   ],
+   "appliesTo": "在校学生与教师，需学校邮箱",
+   "how": "在 notion.com/product/notion-for-education 用学校邮箱申请，个人 workspace 免费升级",
+   "scope": "Notion Plus 教育版（个人 workspace），含 AI 与无限块",
+   "limits": "教育用途；商业用途需付费版；毕业后需转个人版",
+   "status": "active",
+   "evidenceUrl": "https://www.notion.com/product/notion-for-education",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "页面在线（title「Notion for Education」）。现行界限：个人版本身免费（块数/历史受限），教育版把个人 workspace 升到 Plus 级功能；团队/企业场景需付费。",
+   "evidence": "HTTP 200 · Notion for Education"
+  },
+  {
+   "id": "miro-edu",
+   "name": "Miro 教育版",
+   "refIds": [
+    "map-whiteboard"
+   ],
+   "appliesTo": "学生、教师或学校，需提交申请并审核",
+   "how": "在 miro.com/education-whiteboard 选择学生身份申请，审核通过后开通",
+   "scope": "学生方案：小团队、限定期限内免费（页面原文 Student / Free Apply as student）",
+   "limits": "需申请审核，期满需重新申请；教育用途",
+   "status": "active",
+   "evidenceUrl": "https://miro.com/education-whiteboard/",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "教育入口已由 miro.com/education 302 到 /education-whiteboard/（域名合规但路径变更）。页面原文「If you're a student, an educator, or a school, you can apply for a Miro account.」，确认仍需申请审核。",
+   "evidence": "HTTP 200 · Whiteboard for online education | Miro"
+  },
+  {
+   "id": "autocad-edu",
+   "name": "Autodesk 教育版（AutoCAD 等）",
+   "refIds": [
+    "cad-draw"
+   ],
+   "appliesTo": "年满 18 岁的在读大专及以上学生（页面原文「All users must be post-secondary students age 18 or older.」）",
+   "how": "在 autodesk.com/education 注册教育账号，提交在读证明/学校邮箱，审核后下载",
+   "scope": "AutoCAD、Revit、Navisworks、ReCap、Robot 等教育版软件",
+   "limits": "仅限教学与非商业用途；不得用于商业项目",
+   "status": "active",
+   "evidenceUrl": "https://www.autodesk.com/education/edu-software/overview",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "AutoCAD 子页 302 到教育软件总览页（200），教育版对在校生仍开放，年龄与学段门槛写在页面原文里。DWG 格式与商业版互通，但教育版仅授权学习用途。",
+   "evidence": "HTTP 200 · Autodesk Student Access to Education Downloads"
+  },
+  {
+   "id": "matlab-edu",
+   "name": "MATLAB 学生版 / 校园版",
+   "refIds": [],
+   "appliesTo": "在校学生；校园版需学校已购 Campus-Wide License",
+   "how": "校园版：用学校邮箱在 MathWorks 账号激活（学校有全校授权时）；无校园版则购买 Student Version",
+   "scope": "MATLAB、Simulink 及工具箱（范围取决于学校许可证）",
+   "limits": "学生版仅学习用途；校园版随学籍失效",
+   "status": "active",
+   "evidenceUrl": "https://www.mathworks.com/academia/student_version.html",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "页面在线（title「MATLAB for Students」）。要区分两条路：学校全校授权（免费给学生）与个人 Student Version（付费低价），正文别混为一谈。",
+   "evidence": "HTTP 200 · MATLAB for Students - MATLAB & Simulink"
+  },
+  {
+   "id": "spss-school",
+   "name": "SPSS 学校正版授权 / GradPack",
+   "refIds": [
+    "stat-school"
+   ],
+   "appliesTo": "在校学生与教师；学校采购版由信息中心分发",
+   "how": "校内：到学校软件中心/信息中心下载并领授权码；个人：购买 IBM SPSS Statistics GradPack",
+   "scope": "SPSS Statistics Base 及按授权附带的高级模块",
+   "limits": "校园授权毕业失效；GradPack 限个人学习使用",
+   "status": "active",
+   "evidenceUrl": "https://www.ibm.com/products/spss-statistics/gradpack",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "GradPack 页面现行（title「Gradpack and Faculty Packs - IBM SPSS Statistics」），明确面向学生与教师。另注意 ibm.com/academic 已改版为 SkillsBuild 入口（200），学校采购信息应查本校软件中心，不在该页。",
+   "evidence": "HTTP 200 · Gradpack and Faculty Packs - IBM SPSS Statistics"
+  },
+  {
+   "id": "endnote-edu",
+   "name": "EndNote 校园版",
+   "refIds": [],
+   "appliesTo": "在校学生与教师；需学校图书馆订阅",
+   "how": "从学校图书馆数据库页面下载安装包与机构授权码，安装后输入机构码激活",
+   "scope": "EndNote 桌面版与在线同步（订阅期内）",
+   "limits": "仅订阅期内有效；离校后失效",
+   "status": "active",
+   "evidenceUrl": "https://endnote.com/product-details/",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "产品页在线（200）。Clarivate 学术页 https://www.clarivate.com/endnote/ 返回 403（反爬），故以 endnote.com 为准；页面有「Need EndNote for your research team or academic institution?」入口。",
+   "evidence": "HTTP 200 · EndNote Product details"
+  },
+  {
+   "id": "tableau-student",
+   "name": "Tableau 学生版",
+   "refIds": [],
+   "appliesTo": "在校学生（需验证）",
+   "how": "在 tableau.com/academic/students 申请免费 Tableau Desktop",
+   "scope": "Tableau Desktop Public Edition（公开数据版）",
+   "limits": "Public Edition 只能连接公开数据源，不能连私有数据库/服务器",
+   "status": "active",
+   "evidenceUrl": "https://www.tableau.com/academic/students",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "页面原文「Download your free software with Tableau Desktop: Public Edition.」——是 Public Edition，不是完整 Professional，正文要写清这个限制。",
+   "evidence": "HTTP 200 · Tableau for Students | Tableau"
+  },
+  {
+   "id": "overleaf-edu",
+   "name": "Overleaf 学校版 / 免费版",
+   "refIds": [],
+   "appliesTo": "学生与教师；学校订阅时可用 SSO",
+   "how": "学校有站点许可时用学校邮箱 SSO 登录；否则免费注册个人账号",
+   "scope": "免费版可协作与编译；学校版解锁 Pro（无限协作、SSO、AI 额度）",
+   "limits": "免费版协作人数与编译时长受限",
+   "status": "active",
+   "evidenceUrl": "https://www.overleaf.com/for/universities",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "页面在线（title「LaTeX editor for universities & institutes」），列出 Pro 含 SSO、无限协作者、更大 AI 额度。",
+   "evidence": "HTTP 200 · LaTeX editor for universities & institutes"
+  },
+  {
+   "id": "zotero",
+   "name": "Zotero",
+   "refIds": [],
+   "appliesTo": "全体用户，无需学生身份",
+   "how": "直接到官网下载，免费开源；注册账号可同步",
+   "scope": "文献管理、PDF 标注、引文插入；含免费同步空间（额度以官网为准）",
+   "limits": "同步空间超额需付费；软件本身永久免费",
+   "status": "active",
+   "evidenceUrl": "https://www.zotero.org/download/",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "非「教育版」而是永久免费开源，学生身份不影响权限；正文应写成「免费」而不是「教育版」。",
+   "evidence": "HTTP 200 · Zotero | Your personal research assistant"
+  },
+  {
+   "id": "davinci",
+   "name": "DaVinci Resolve 免费版",
+   "refIds": [],
+   "appliesTo": "全体用户",
+   "how": "在 blackmagicdesign.com 直接下载免费版安装",
+   "scope": "剪辑、调色、Fusion 特效、Fairlight 音频（免费版）",
+   "limits": "Studio 版为付费升级，部分高级功能（如降噪、多人协作）仅 Studio 有",
+   "status": "active",
+   "evidenceUrl": "https://www.blackmagicdesign.com/products/davinciresolve",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "页面原文「there's a free version of DaVinci Resolve」，免费版与 Studio 并列展示。",
+   "evidence": "HTTP 200 · DaVinci Resolve | Blackmagic Design"
+  },
+  {
+   "id": "octave",
+   "name": "GNU Octave",
+   "refIds": [],
+   "appliesTo": "全体用户",
+   "how": "官网下载，免费开源（GPL）",
+   "scope": "MATLAB 语法的数值计算与 2D/3D 绘图",
+   "limits": "工具箱生态不如 MATLAB 全",
+   "status": "active",
+   "evidenceUrl": "https://octave.org/",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "页面原文「Octave is free software licensed under the GNU General Public License (GPL)」。",
+   "evidence": "HTTP 200 · GNU Octave"
+  },
+  {
+   "id": "scilab",
+   "name": "Scilab",
+   "refIds": [],
+   "appliesTo": "学生、教师、工程师",
+   "how": "官网下载，免费开源",
+   "scope": "数值分析、数据可视化、算法开发、仿真",
+   "limits": "与 MATLAB 语法有差异，需迁移成本",
+   "status": "active",
+   "evidenceUrl": "https://www.scilab.org/",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "页面原文「Scilab is a free and open source software for students, academics, engineers & scientists.」。",
+   "evidence": "HTTP 200 · Scilab"
+  },
+  {
+   "id": "jasp",
+   "name": "JASP",
+   "refIds": [],
+   "appliesTo": "学生与研究者",
+   "how": "官网下载桌面版（免费开源）",
+   "scope": "贝叶斯/频率学派统计分析、可视化",
+   "limits": "功能覆盖不如 SPSS 全",
+   "status": "active",
+   "evidenceUrl": "https://jasp-stats.org/",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "captain 实测 https://jasp-stats.org/ 返回 200，页面自述为 open-source statistics program；可替代 SPSS 做 t 检验、方差分析、回归，坑是高级模型与语法不如 SPSS 全。",
+   "evidence": "HTTP 200 · JASP（captain 实测）"
+  },
+  {
+   "id": "jamovi",
+   "name": "jamovi",
+   "refIds": [],
+   "appliesTo": "学生与研究者",
+   "how": "官网下载桌面版；云版免费使用",
+   "scope": "统计分析电子表格，含常用检验与可视化",
+   "limits": "高级模块需装扩展",
+   "status": "active",
+   "evidenceUrl": "https://www.jamovi.org/",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "页面原文「jamovi is a free and open statistical spreadsheet.」「Desktop is always free.」。",
+   "evidence": "HTTP 200 · jamovi — open statistical software"
+  },
+  {
+   "id": "photopea",
+   "name": "Photopea",
+   "refIds": [],
+   "appliesTo": "全体用户",
+   "how": "浏览器打开即用，无需安装注册",
+   "scope": "在线 PSD 编辑、图层、蒙版、滤镜",
+   "limits": "免费版含广告；大文件吃内存",
+   "status": "active",
+   "evidenceUrl": "https://www.photopea.com/",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "页面原文「free online photo editor that works right in your browser」。",
+   "evidence": "HTTP 200 · Photopea | Online Photo Editor"
+  },
+  {
+   "id": "drawio",
+   "name": "draw.io（diagrams.net）",
+   "refIds": [],
+   "appliesTo": "全体用户",
+   "how": "浏览器打开或下载桌面版，无需注册",
+   "scope": "流程图、架构图、UML；支持导出与本地存储",
+   "limits": "团队协作版（付费）才有共享工作区",
+   "status": "active",
+   "evidenceUrl": "https://www.drawio.com/",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "页面原文「Desktop App Free forever • No sign-up required • No lock-in」，Apache 2.0 授权。",
+   "evidence": "HTTP 200 · Security-first diagramming for teams | draw.io"
+  },
+  {
+   "id": "libreoffice",
+   "name": "LibreOffice",
+   "refIds": [],
+   "appliesTo": "全体用户",
+   "how": "官网下载各平台安装包",
+   "scope": "Writer/Calc/Impress 等完整办公套件，兼容 docx/xlsx/pptx",
+   "limits": "复杂排版与协作体验不如 Office；无云端协作",
+   "status": "active",
+   "evidenceUrl": "https://www.libreoffice.org/",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "页面原文「It's free and open source software」，并强调「no forced AI」。",
+   "evidence": "HTTP 200 · Free and private office suite"
+  },
+  {
+   "id": "handbrake",
+   "name": "HandBrake",
+   "refIds": [],
+   "appliesTo": "全体用户",
+   "how": "官网下载，免费开源",
+   "scope": "视频转码、压缩、批量队列；Win/mac/Linux",
+   "limits": "无剪辑功能，只做转码压缩",
+   "status": "active",
+   "evidenceUrl": "https://handbrake.fr/",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "页面原文「Convert video from nearly any format · Free and Open Source · Multi-Platform」。",
+   "evidence": "HTTP 200 · HandBrake: Open Source Video Transcoder"
+  },
+  {
+   "id": "obs",
+   "name": "OBS Studio",
+   "refIds": [],
+   "appliesTo": "全体用户",
+   "how": "官网下载，免费开源",
+   "scope": "录屏、直播推流、场景与音频混流",
+   "limits": "学习曲线偏高；不内置剪辑",
+   "status": "active",
+   "evidenceUrl": "https://obsproject.com/",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "页面原文「Free and open source software for video recording and live streaming.」。",
+   "evidence": "HTTP 200 · Open Broadcaster Software | OBS"
+  },
+  {
+   "id": "mendeley",
+   "name": "Mendeley",
+   "refIds": [],
+   "appliesTo": "学生与研究者",
+   "how": "官网注册下载，免费账号",
+   "scope": "文献管理、PDF 阅读标注、引文插入；含免费存储空间（额度以官网为准）",
+   "limits": "存储与协作人数超限需付费；曾被并入 Elsevier 生态",
+   "status": "active",
+   "evidenceUrl": "https://www.mendeley.com/",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "页面自述为免费的一体化文献管理器；免费存储额度以官网为准。",
+   "evidence": "HTTP 200 · Mendeley | Homepage"
+  },
+  {
+   "id": "geogebra",
+   "name": "GeoGebra",
+   "refIds": [],
+   "appliesTo": "学生与教师",
+   "how": "浏览器直接用或下载 App，免费",
+   "scope": "函数绘图、几何、3D、统计与 CAS 计算",
+   "limits": "高级课堂管理功能需学校账号",
+   "status": "active",
+   "evidenceUrl": "https://www.geogebra.org/",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "页面原文「GeoGebra 并非仅仅是一套免费的数学工具」，中文界面可用。",
+   "evidence": "HTTP 200 · GeoGebra"
+  },
+  {
+   "id": "zcool-font",
+   "name": "站酷字库（免费字体/商用授权）",
+   "refIds": [
+    "font-display"
+   ],
+   "appliesTo": "全体用户；免费字体无需学生身份",
+   "how": "在站酷字库专区下载免费字体，安装后即可用；付费字体需按企业规模购买授权",
+   "scope": "免费字体可商用（页面原文「免费授权全社会使用（包括商用）」）",
+   "limits": "付费字体需购买授权（数量以官网为准）；免费字体也不得转售字体文件本身",
+   "status": "active",
+   "evidenceUrl": "https://www.zcool.com.cn/special/zcoolfonts/",
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "页面把字体分为「付费字体」与「免费字体」两栏，免费字体逐款标注「授权范围：商业用途」；有字体标注「免费授权全社会使用（包括商用）」。正文应写「免费字体可商用、付费字体需授权」这条界限。",
+   "evidence": "HTTP 200 · 站酷字库 - 付费字体 & 免费字体 - 站酷 (ZCOOL)"
+  },
+  {
+   "id": "exam-online",
+   "name": "学校考试平台账号（雨课堂/学习通等）",
+   "refIds": [
+    "exam-online"
+   ],
+   "appliesTo": "本校选课学生；账号由学校或任课教师开通",
+   "how": "按学校通知用学号登录（雨课堂/学习通），无需自行注册",
+   "scope": "课程测验、作业提交、课堂互动、成绩查询（视学校开通模块）",
+   "limits": "仅本校课程有效；毕业/退课后账号停用",
+   "status": "unknown",
+   "evidenceUrl": null,
+   "checkedAt": "2026-12-06T23:58:00+08:00",
+   "note": "未能核验：学校考试平台没有统一官网，账号由教务处或任课教师发放，各校开通模块不同，无法用单一 URL 取证；不要猜具体学校。",
+   "evidence": "no single official site"
+  }
+ ],
+ "alt": [
+  {
+   "id": "office-suite",
+   "need": "写课程论文和做表格",
+   "paid": "Microsoft 365 订阅",
+   "why": "机房外电脑常没正版 Office",
+   "freeAlt": [
+    "LibreOffice",
+    "Microsoft 365 教育版"
+   ],
+   "altToolIds": [
+    null,
+    null
+   ],
+   "freeKind": "开源免费",
+   "caveat": "复杂排版偶尔跑版，交稿转 PDF",
+   "difficulty": "低"
+  },
+  {
+   "id": "office-excel",
+   "need": "做实验数据表和图",
+   "paid": "Excel 订阅",
+   "why": "函数和图表课上都按它教",
+   "freeAlt": [
+    "LibreOffice Calc",
+    "WPS 表格"
+   ],
+   "altToolIds": [
+    null,
+    null
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "宏与高级函数可能不兼容",
+   "difficulty": "低"
+  },
+  {
+   "id": "office-thesis",
+   "need": "按学校模板排学位论文",
+   "paid": "Word 高级排版插件",
+   "why": "目录页码样式总对不上",
+   "freeAlt": [
+    "LibreOffice Writer",
+    "WPS 文字"
+   ],
+   "altToolIds": [
+    null,
+    null
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "样式与题注要逐一核对",
+   "difficulty": "中"
+  },
+  {
+   "id": "office-formula",
+   "need": "文档里写多行公式并编号",
+   "paid": "MathType",
+   "why": "Word 自带编辑器编不动多行",
+   "freeAlt": [
+    "LaTeX（Overleaf）",
+    "Word 内置公式编辑器"
+   ],
+   "altToolIds": [
+    "overleaf",
+    null
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "中文期刊模板要自己调",
+   "difficulty": "中"
+  },
+  {
+   "id": "ref-manager",
+   "need": "管几百篇文献并自动排文献表",
+   "paid": "EndNote",
+   "why": "学校只给部分院系装，换机就断",
+   "freeAlt": [
+    "Zotero",
+    "EndNote 校园版"
+   ],
+   "altToolIds": [
+    "zotero",
+    "endnote"
+   ],
+   "freeKind": "开源免费",
+   "caveat": "中文样式要另装 csl 文件",
+   "difficulty": "低"
+  },
+  {
+   "id": "ref-citation",
+   "need": "按 GB/T 7714 插引文",
+   "paid": "NoteExpress",
+   "why": "国内期刊格式细，手改容易错",
+   "freeAlt": [
+    "Zotero + GB/T 7714 样式"
+   ],
+   "altToolIds": [
+    "zotero"
+   ],
+   "freeKind": "开源免费",
+   "caveat": "样式库要更新到最新版",
+   "difficulty": "低"
+  },
+  {
+   "id": "ref-read",
+   "need": "读 PDF 时摘录做卡片",
+   "paid": "Readcube / Papers",
+   "why": "读文献要边摘边存",
+   "freeAlt": [
+    "Zotero 内置阅读器",
+    "Marginnote"
+   ],
+   "altToolIds": [
+    "zotero",
+    "marginnote"
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "同步容量有限",
+   "difficulty": "低"
+  },
+  {
+   "id": "ref-sync",
+   "need": "多台设备同步文献库",
+   "paid": "EndNote 云同步",
+   "why": "换电脑文献和笔记全丢",
+   "freeAlt": [
+    "Zotero + 坚果云 WebDAV"
+   ],
+   "altToolIds": [
+    "zotero"
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "按网盘免费额度算",
+   "difficulty": "中"
+  },
+  {
+   "id": "stat-analysis",
+   "need": "跑问卷数据的方差分析与回归",
+   "paid": "SPSS",
+   "why": "文科课只教 SPSS 点菜单",
+   "freeAlt": [
+    "JASP",
+    "jamovi"
+   ],
+   "altToolIds": [
+    "jasp",
+    null
+   ],
+   "freeKind": "开源免费",
+   "caveat": "高级模块比 SPSS 少",
+   "difficulty": "低"
+  },
+  {
+   "id": "stat-plot",
+   "need": "画误差线与统计图",
+   "paid": "GraphPad Prism",
+   "why": "生物医学出图默认用它",
+   "freeAlt": [
+    "jamovi 出图",
+    "R + ggplot2"
+   ],
+   "altToolIds": [
+    null,
+    null
+   ],
+   "freeKind": "开源免费",
+   "caveat": "要写几行代码",
+   "difficulty": "中"
+  },
+  {
+   "id": "stat-school",
+   "need": "课程要求必须交 SPSS 结果",
+   "paid": "SPSS 个人订阅",
+   "why": "老师按 SPSS 输出格式批改",
+   "freeAlt": [
+    "学校正版 SPSS（软件中心）"
+   ],
+   "altToolIds": [
+    "spss"
+   ],
+   "freeKind": "学校正版授权",
+   "caveat": "仅校内授权，毕业失效，以官网为准，需核验",
+   "difficulty": "低"
+  },
+  {
+   "id": "sci-plot",
+   "need": "画论文级折线柱状图",
+   "paid": "Origin",
+   "why": "实验室默认 Origin 出图",
+   "freeAlt": [
+    "SciDAVis",
+    "Python matplotlib"
+   ],
+   "altToolIds": [
+    null,
+    null
+   ],
+   "freeKind": "开源免费",
+   "caveat": "默认样式要自己调",
+   "difficulty": "中"
+  },
+  {
+   "id": "sci-schematic",
+   "need": "画实验流程与机理示意图",
+   "paid": "BioRender 订阅",
+   "why": "免费额度不够画完整机制图",
+   "freeAlt": [
+    "Inkscape",
+    "draw.io"
+   ],
+   "altToolIds": [
+    null,
+    null
+   ],
+   "freeKind": "开源免费",
+   "caveat": "图标要自己找开源素材",
+   "difficulty": "中"
+  },
+  {
+   "id": "sci-table",
+   "need": "排三线表与对齐数据",
+   "paid": "Excel 排版插件",
+   "why": "论文表格格式要求严",
+   "freeAlt": [
+    "LaTeX 三线表",
+    "WPS 表格"
+   ],
+   "altToolIds": [
+    "overleaf",
+    null
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "跨页表头要手动设",
+   "difficulty": "低"
+  },
+  {
+   "id": "mol-draw",
+   "need": "画分子结构式交报告",
+   "paid": "ChemDraw",
+   "why": "药化有机课都按它画结构",
+   "freeAlt": [
+    "KingDraw",
+    "MarvinSketch"
+   ],
+   "altToolIds": [
+    "kingdraw",
+    null
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "复杂立体结构支持弱",
+   "difficulty": "低"
+  },
+  {
+   "id": "mol-3d",
+   "need": "看蛋白与分子的三维结构",
+   "paid": "PyMOL 商业版",
+   "why": "做结构作业要转着看",
+   "freeAlt": [
+    "PyMOL 开源版",
+    "ChimeraX 学术版"
+   ],
+   "altToolIds": [
+    null,
+    null
+   ],
+   "freeKind": "开源免费",
+   "caveat": "学术版禁商用",
+   "difficulty": "低"
+  },
+  {
+   "id": "mol-file",
+   "need": "打开同学发的 cdx 与 mol 文件",
+   "paid": "ChemDraw 正版",
+   "why": "邮件里的结构文件打不开",
+   "freeAlt": [
+    "MarvinSketch",
+    "KingDraw"
+   ],
+   "altToolIds": [
+    null,
+    "kingdraw"
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "cdx 高版本可能不兼容",
+   "difficulty": "低"
+  },
+  {
+   "id": "circuit-sim",
+   "need": "仿真模电数电电路",
+   "paid": "Multisim",
+   "why": "实验前想先跑一遍波形",
+   "freeAlt": [
+    "LTspice",
+    "KiCad"
+   ],
+   "altToolIds": [
+    null,
+    null
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "元件库要自己建",
+   "difficulty": "中"
+  },
+  {
+   "id": "cad-draw",
+   "need": "画机械零件与建筑平面图",
+   "paid": "AutoCAD",
+   "why": "制图课作业要交 dwg",
+   "freeAlt": [
+    "FreeCAD",
+    "AutoCAD 教育版"
+   ],
+   "altToolIds": [
+    null,
+    null
+   ],
+   "freeKind": "开源免费",
+   "caveat": "dwg 兼容要转换，以官网为准，需核验",
+   "difficulty": "中"
+  },
+  {
+   "id": "design-raster",
+   "need": "修图抠图做海报",
+   "paid": "Photoshop",
+   "why": "社团海报和照片都要修",
+   "freeAlt": [
+    "GIMP",
+    "Photopea 网页版"
+   ],
+   "altToolIds": [
+    null,
+    null
+   ],
+   "freeKind": "开源免费",
+   "caveat": "快捷键与 PS 不同要适应",
+   "difficulty": "中"
+  },
+  {
+   "id": "design-vector",
+   "need": "画矢量 LOGO 与图标",
+   "paid": "Illustrator",
+   "why": "标志与图标要无限放大",
+   "freeAlt": [
+    "Inkscape",
+    "Figma 免费档"
+   ],
+   "altToolIds": [
+    null,
+    "figma"
+   ],
+   "freeKind": "开源免费",
+   "caveat": "印刷导出要设出血",
+   "difficulty": "中"
+  },
+  {
+   "id": "design-layout",
+   "need": "排册子海报与画册",
+   "paid": "InDesign",
+   "why": "多页排版 Word 撑不住",
+   "freeAlt": [
+    "Scribus",
+    "Canva 免费档"
+   ],
+   "altToolIds": [
+    null,
+    "canva"
+   ],
+   "freeKind": "开源免费",
+   "caveat": "中文排版细节要调",
+   "difficulty": "中"
+  },
+  {
+   "id": "design-poster",
+   "need": "做社团招新海报",
+   "paid": "Canva Pro",
+   "why": "模板好看但会员素材锁住",
+   "freeAlt": [
+    "Canva 免费档",
+    "稿定设计免费档"
+   ],
+   "altToolIds": [
+    "canva",
+    "gaoding"
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "付费素材带水印，换免费素材",
+   "difficulty": "低"
+  },
+  {
+   "id": "video-edit",
+   "need": "剪 vlog 和课程视频",
+   "paid": "Premiere Pro",
+   "why": "作业和社团视频都要剪",
+   "freeAlt": [
+    "DaVinci Resolve 免费版",
+    "剪映"
+   ],
+   "altToolIds": [
+    null,
+    "obs-jianying"
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "Resolve 吃显卡，老机器用剪映",
+   "difficulty": "中"
+  },
+  {
+   "id": "video-vfx",
+   "need": "做片头特效与合成",
+   "paid": "After Effects",
+   "why": "社团视频要片头和转场",
+   "freeAlt": [
+    "DaVinci Fusion",
+    "Blender"
+   ],
+   "altToolIds": [
+    null,
+    null
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "学习曲线陡，先套模板",
+   "difficulty": "高"
+  },
+  {
+   "id": "video-3d",
+   "need": "做三维动画演示",
+   "paid": "C4D / Maya",
+   "why": "课程演示要立体的东西",
+   "freeAlt": [
+    "Blender"
+   ],
+   "altToolIds": [
+    null
+   ],
+   "freeKind": "开源免费",
+   "caveat": "渲染慢，机房机器更好",
+   "difficulty": "高"
+  },
+  {
+   "id": "video-encode",
+   "need": "压小视频方便提交",
+   "paid": "专业转换软件订阅",
+   "why": "平台限制上传体积",
+   "freeAlt": [
+    "HandBrake",
+    "ffmpeg"
+   ],
+   "altToolIds": [
+    "handbrake",
+    null
+   ],
+   "freeKind": "开源免费",
+   "caveat": "参数按平台要求设",
+   "difficulty": "中"
+  },
+  {
+   "id": "audio-edit",
+   "need": "剪录音去口误降噪",
+   "paid": "Audition",
+   "why": "采访与课堂录音要清理",
+   "freeAlt": [
+    "Audacity",
+    "剪映音轨"
+   ],
+   "altToolIds": [
+    null,
+    "obs-jianying"
+   ],
+   "freeKind": "开源免费",
+   "caveat": "界面朴素，效果器自己加",
+   "difficulty": "低"
+  },
+  {
+   "id": "audio-music",
+   "need": "给作业视频做背景音乐",
+   "paid": "FL Studio",
+   "why": "找免费 BGM 总撞版权",
+   "freeAlt": [
+    "LMMS",
+    "Cakewalk 免费版"
+   ],
+   "altToolIds": [
+    null,
+    null
+   ],
+   "freeKind": "开源免费",
+   "caveat": "音源要另找免费包",
+   "difficulty": "中"
+  },
+  {
+   "id": "audio-tts",
+   "need": "给视频配音",
+   "paid": "配音软件会员",
+   "why": "自己声音不好听想换",
+   "freeAlt": [
+    "剪映朗读",
+    "通义听悟转写后朗读"
+   ],
+   "altToolIds": [
+    "obs-jianying",
+    "tingwu"
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "长文本要分段生成",
+   "difficulty": "低"
+  },
+  {
+   "id": "screen-record",
+   "need": "录屏做微课与演示",
+   "paid": "Camtasia",
+   "why": "课程作业要录操作过程",
+   "freeAlt": [
+    "OBS Studio",
+    "PowerPoint 录屏"
+   ],
+   "altToolIds": [
+    "obs-jianying",
+    "powerpoint"
+   ],
+   "freeKind": "开源免费",
+   "caveat": "剪辑要另配工具",
+   "difficulty": "低"
+  },
+  {
+   "id": "screen-edit",
+   "need": "录完加字幕与标注",
+   "paid": "Camtasia 编辑套件",
+   "why": "录完还要剪和打字幕",
+   "freeAlt": [
+    "剪映",
+    "DaVinci Resolve"
+   ],
+   "altToolIds": [
+    "obs-jianying",
+    null
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "字幕识别要逐句校",
+   "difficulty": "低"
+  },
+  {
+   "id": "screen-meeting",
+   "need": "线上上课与共享屏幕",
+   "paid": "Zoom 付费版",
+   "why": "小组讨论要开长会",
+   "freeAlt": [
+    "腾讯会议免费版",
+    "飞书会议"
+   ],
+   "altToolIds": [
+    "tencent-meeting",
+    null
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "免费版有时长与人数限制",
+   "difficulty": "低"
+  },
+  {
+   "id": "pdf-edit",
+   "need": "改 PDF 里的字和页",
+   "paid": "Acrobat Pro",
+   "why": "老师发的 PDF 要改错字",
+   "freeAlt": [
+    "PDFgear",
+    "PDF24"
+   ],
+   "altToolIds": [
+    "pdfgear",
+    "pdf24"
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "复杂版式改完要核对",
+   "difficulty": "低"
+  },
+  {
+   "id": "pdf-sign",
+   "need": "PDF 加签名与盖章",
+   "paid": "Acrobat 签名功能",
+   "why": "承诺书要签了再交",
+   "freeAlt": [
+    "PDF24 签名",
+    "WPS PDF 免费档"
+   ],
+   "altToolIds": [
+    "pdf24",
+    "wps-pdf"
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "手写签名要自己拍",
+   "difficulty": "低"
+  },
+  {
+   "id": "pdf-tools",
+   "need": "合并拆分压缩 PDF",
+   "paid": "PDF 工具箱会员",
+   "why": "交材料要按页合并",
+   "freeAlt": [
+    "PDF24",
+    "PDFgear"
+   ],
+   "altToolIds": [
+    "pdf24",
+    "pdfgear"
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "批量处理注意页序",
+   "difficulty": "低"
+  },
+  {
+   "id": "pdf-annotate",
+   "need": "读文献做批注",
+   "paid": "Acrobat 批注",
+   "why": "看论文要标重点写想法",
+   "freeAlt": [
+    "PDFgear 批注",
+    "Zotero 阅读器"
+   ],
+   "altToolIds": [
+    "pdfgear",
+    "zotero"
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "批注导出格式有限",
+   "difficulty": "低"
+  },
+  {
+   "id": "notes-app",
+   "need": "做课堂笔记与复习",
+   "paid": "印象笔记会员",
+   "why": "上课记的东西要能找回",
+   "freeAlt": [
+    "Obsidian",
+    "OneNote"
+   ],
+   "altToolIds": [
+    "obsidian",
+    "onenote"
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "多端同步要自己配",
+   "difficulty": "低"
+  },
+  {
+   "id": "notes-db",
+   "need": "做带数据库的知识库",
+   "paid": "Notion Plus",
+   "why": "课程资料想按表管",
+   "freeAlt": [
+    "Notion 教育版",
+    "飞书多维表格"
+   ],
+   "altToolIds": [
+    "notion",
+    "feishu-bitable"
+   ],
+   "freeKind": "教育版免费",
+   "caveat": "需学校邮箱，以官网为准，需核验",
+   "difficulty": "中"
+  },
+  {
+   "id": "notes-clip",
+   "need": "剪藏网页与摘录",
+   "paid": "Notion 付费集成",
+   "why": "看到好文章要存下来",
+   "freeAlt": [
+    "Obsidian Web Clipper",
+    "flomo"
+   ],
+   "altToolIds": [
+    "obsidian",
+    "flomo"
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "剪藏样式要调模板",
+   "difficulty": "低"
+  },
+  {
+   "id": "notes-sync",
+   "need": "笔记多端同步与备份",
+   "paid": "印象笔记同步会员",
+   "why": "手机电脑要看到同一份",
+   "freeAlt": [
+    "Obsidian + 坚果云",
+    "语雀免费档"
+   ],
+   "altToolIds": [
+    "obsidian",
+    "yuque"
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "容量有限，注意冲突",
+   "difficulty": "中"
+  },
+  {
+   "id": "map-mind",
+   "need": "画思维导图梳理框架",
+   "paid": "Xmind 会员",
+   "why": "复习要按章节拉框架",
+   "freeAlt": [
+    "Xmind 免费档",
+    "FreeMind"
+   ],
+   "altToolIds": [
+    "xmind",
+    null
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "免费版导出限格式",
+   "difficulty": "低"
+  },
+  {
+   "id": "map-flow",
+   "need": "画流程图与系统架构图",
+   "paid": "Visio",
+   "why": "课设要画数据流图",
+   "freeAlt": [
+    "draw.io",
+    "Excalidraw"
+   ],
+   "altToolIds": [
+    null,
+    "excalidraw"
+   ],
+   "freeKind": "开源免费",
+   "caveat": "导出 SVG 再进 Word",
+   "difficulty": "低"
+  },
+  {
+   "id": "map-whiteboard",
+   "need": "小组在线白板讨论",
+   "paid": "Miro 付费版",
+   "why": "远程讨论要一起画",
+   "freeAlt": [
+    "Miro 教育版",
+    "Excalidraw"
+   ],
+   "altToolIds": [
+    "miro",
+    "excalidraw"
+   ],
+   "freeKind": "教育版免费",
+   "caveat": "需学校邮箱，以官网为准，需核验",
+   "difficulty": "低"
+  },
+  {
+   "id": "cloud-drive",
+   "need": "存课程资料并多端取用",
+   "paid": "百度网盘会员",
+   "why": "资料要随时能取",
+   "freeAlt": [
+    "OneDrive 教育版",
+    "阿里云盘免费档"
+   ],
+   "altToolIds": [
+    "onedrive",
+    "aliyunpan"
+   ],
+   "freeKind": "教育版免费",
+   "caveat": "教育版毕业回收，以官网为准，需核验",
+   "difficulty": "低"
+  },
+  {
+   "id": "cloud-transfer",
+   "need": "把大文件传给同学",
+   "paid": "网盘会员加速",
+   "why": "微信传不了大文件",
+   "freeAlt": [
+    "LocalSend",
+    "坚果云免费档"
+   ],
+   "altToolIds": [
+    "localsend",
+    "nutstore"
+   ],
+   "freeKind": "开源免费",
+   "caveat": "LocalSend 需同一局域网",
+   "difficulty": "低"
+  },
+  {
+   "id": "survey-create",
+   "need": "做问卷收数据",
+   "paid": "问卷星会员",
+   "why": "论文要发问卷收样本",
+   "freeAlt": [
+    "腾讯问卷",
+    "问卷星免费档"
+   ],
+   "altToolIds": [
+    null,
+    "wjx"
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "免费版限题量与回收量",
+   "difficulty": "低"
+  },
+  {
+   "id": "survey-analyze",
+   "need": "问卷结果出交叉表",
+   "paid": "问卷星分析会员",
+   "why": "要按性别年级交叉看",
+   "freeAlt": [
+    "问卷星免费统计",
+    "导出 Excel 自己做透视"
+   ],
+   "altToolIds": [
+    "wjx",
+    null
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "高级交叉分析要手工做",
+   "difficulty": "中"
+  },
+  {
+   "id": "survey-collect",
+   "need": "收集报名信息与文件",
+   "paid": "金数据会员",
+   "why": "社团报名要收表收图",
+   "freeAlt": [
+    "腾讯文档收集表",
+    "飞书表单"
+   ],
+   "altToolIds": [
+    "tencent-docs",
+    "feishu-bitable"
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "文件上传有大小限制",
+   "difficulty": "低"
+  },
+  {
+   "id": "exam-online",
+   "need": "线上测验与自动判分",
+   "paid": "考试系统年费",
+   "why": "随堂测想立刻看结果",
+   "freeAlt": [
+    "雨课堂",
+    "学习通"
+   ],
+   "altToolIds": [
+    "yuketang",
+    "chaoxing"
+   ],
+   "freeKind": "学校正版授权",
+   "caveat": "要学校账号，以官网为准，需核验",
+   "difficulty": "低"
+  },
+  {
+   "id": "exam-lms",
+   "need": "自建课程与题库",
+   "paid": "Blackboard",
+   "why": "要做一门完整的在线课",
+   "freeAlt": [
+    "Moodle"
+   ],
+   "altToolIds": [
+    null
+   ],
+   "freeKind": "开源免费",
+   "caveat": "要自己部署和维护",
+   "difficulty": "高"
+  },
+  {
+   "id": "exam-proctor",
+   "need": "线上监考防作弊",
+   "paid": "监考系统",
+   "why": "期末线上考要防替考",
+   "freeAlt": [
+    "学习通考试",
+    "雨课堂监考"
+   ],
+   "altToolIds": [
+    "chaoxing",
+    "yuketang"
+   ],
+   "freeKind": "学校正版授权",
+   "caveat": "按学校统一安排",
+   "difficulty": "低"
+  },
+  {
+   "id": "slide-soft",
+   "need": "做答辩 PPT",
+   "paid": "PowerPoint 订阅",
+   "why": "答辩和汇报都用 PPT",
+   "freeAlt": [
+    "WPS 演示",
+    "LibreOffice Impress"
+   ],
+   "altToolIds": [
+    "wps-presentation",
+    null
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "动画与字体兼容要检查",
+   "difficulty": "低"
+  },
+  {
+   "id": "slide-template",
+   "need": "找好看的 PPT 模板",
+   "paid": "iSlide 会员",
+   "why": "自己排版太慢",
+   "freeAlt": [
+    "51PPT 模板网",
+    "第一PPT"
+   ],
+   "altToolIds": [
+    "ppt-template-sites",
+    "ppt-template-sites"
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "模板字体版权要自查",
+   "difficulty": "低"
+  },
+  {
+   "id": "slide-beautify",
+   "need": "一键美化排得丑的 PPT",
+   "paid": "iSlide 设计工具",
+   "why": "排版与图示不好看",
+   "freeAlt": [
+    "Canva 免费档",
+    "Gamma 免费档"
+   ],
+   "altToolIds": [
+    "canva",
+    "gamma"
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "导出带平台水印要留意",
+   "difficulty": "低"
+  },
+  {
+   "id": "sub-subtitle",
+   "need": "给视频加字幕",
+   "paid": "讯飞听见字幕会员",
+   "why": "作业视频要字幕才看得清",
+   "freeAlt": [
+    "剪映识别字幕",
+    "网易见外免费档"
+   ],
+   "altToolIds": [
+    "obs-jianying",
+    null
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "专业术语要逐句改",
+   "difficulty": "低"
+  },
+  {
+   "id": "sub-translate",
+   "need": "看外文网页与论文",
+   "paid": "DeepL Pro",
+   "why": "外文材料读得慢",
+   "freeAlt": [
+    "沉浸式翻译",
+    "知云文献翻译"
+   ],
+   "altToolIds": [
+    "immersive-translate",
+    "zhiyun"
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "免费档有字数上限",
+   "difficulty": "低"
+  },
+  {
+   "id": "sub-doc-translate",
+   "need": "整篇文档翻译并保留格式",
+   "paid": "DeepL 文档翻译",
+   "why": "整篇论文和附件都要看",
+   "freeAlt": [
+    "沉浸式翻译 文档翻译",
+    "腾讯翻译君"
+   ],
+   "altToolIds": [
+    "immersive-translate",
+    null
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "表格与公式易错位",
+   "difficulty": "中"
+  },
+  {
+   "id": "ide-python",
+   "need": "写 Python 作业与数据分析",
+   "paid": "PyCharm 专业版",
+   "why": "课程用 Python 交作业",
+   "freeAlt": [
+    "VS Code",
+    "PyCharm 社区版"
+   ],
+   "altToolIds": [
+    "vs-code",
+    null
+   ],
+   "freeKind": "开源免费",
+   "caveat": "调试配置要自己搭",
+   "difficulty": "低"
+  },
+  {
+   "id": "ide-student",
+   "need": "课程要求用 IDEA 等专业 IDE",
+   "paid": "JetBrains 全家桶",
+   "why": "老师指定用 IDEA 交作业",
+   "freeAlt": [
+    "JetBrains 学生授权"
+   ],
+   "altToolIds": [
+    null
+   ],
+   "freeKind": "教育版免费",
+   "caveat": "需学生认证并按年续，以官网为准，需核验",
+   "difficulty": "低"
+  },
+  {
+   "id": "ide-notebook",
+   "need": "跑数据与写实验报告",
+   "paid": "MATLAB Live Script",
+   "why": "边算边写图文报告",
+   "freeAlt": [
+    "Jupyter Notebook",
+    "VS Code + Jupyter"
+   ],
+   "altToolIds": [
+    null,
+    "vs-code"
+   ],
+   "freeKind": "开源免费",
+   "caveat": "环境要自己装包",
+   "difficulty": "中"
+  },
+  {
+   "id": "db-client",
+   "need": "连数据库看表写 SQL",
+   "paid": "Navicat",
+   "why": "课设要连库查数据",
+   "freeAlt": [
+    "DBeaver",
+    "MySQL Workbench"
+   ],
+   "altToolIds": [
+    null,
+    null
+   ],
+   "freeKind": "开源免费",
+   "caveat": "驱动要单独配",
+   "difficulty": "中"
+  },
+  {
+   "id": "db-server",
+   "need": "本地装数据库做课设",
+   "paid": "SQL Server 授权",
+   "why": "课程要求能建库建表",
+   "freeAlt": [
+    "MySQL",
+    "PostgreSQL"
+   ],
+   "altToolIds": [
+    null,
+    null
+   ],
+   "freeKind": "开源免费",
+   "caveat": "安装配置按教程来",
+   "difficulty": "中"
+  },
+  {
+   "id": "math-matrix",
+   "need": "做矩阵运算与数值计算",
+   "paid": "MATLAB",
+   "why": "工科作业按 MATLAB 写",
+   "freeAlt": [
+    "GNU Octave",
+    "Python NumPy"
+   ],
+   "altToolIds": [
+    null,
+    null
+   ],
+   "freeKind": "开源免费",
+   "caveat": "工具箱函数不全",
+   "difficulty": "中"
+  },
+  {
+   "id": "math-sim",
+   "need": "搭控制系统仿真",
+   "paid": "Simulink",
+   "why": "控制课要出响应曲线",
+   "freeAlt": [
+    "Scilab/Xcos",
+    "OpenModelica"
+   ],
+   "altToolIds": [
+    null,
+    null
+   ],
+   "freeKind": "开源免费",
+   "caveat": "模块库覆盖有限",
+   "difficulty": "中"
+  },
+  {
+   "id": "math-symbolic",
+   "need": "做符号推导与公式化简",
+   "paid": "Mathematica",
+   "why": "推导题不想手算",
+   "freeAlt": [
+    "Maxima",
+    "SymPy"
+   ],
+   "altToolIds": [
+    null,
+    null
+   ],
+   "freeKind": "开源免费",
+   "caveat": "界面老，结果要验证",
+   "difficulty": "中"
+  },
+  {
+   "id": "math-optimize",
+   "need": "做优化拟合与参数估计",
+   "paid": "MATLAB 优化工具箱",
+   "why": "实验数据要拟合曲线",
+   "freeAlt": [
+    "Python SciPy",
+    "R"
+   ],
+   "altToolIds": [
+    null,
+    null
+   ],
+   "freeKind": "开源免费",
+   "caveat": "要会写脚本",
+   "difficulty": "中"
+  },
+  {
+   "id": "check-plagiarism",
+   "need": "查论文重复率",
+   "paid": "知网个人查重",
+   "why": "学校只给一次免费名额",
+   "freeAlt": [
+    "学校指定查重入口",
+    "维普（校内入口）"
+   ],
+   "altToolIds": [
+    null,
+    "vp"
+   ],
+   "freeKind": "学校正版授权",
+   "caveat": "以学校通知为准，勿用来源不明服务",
+   "difficulty": "低"
+  },
+  {
+   "id": "check-rewrite",
+   "need": "降重改写到能过",
+   "paid": "人工降重服务",
+   "why": "重复率高不知道怎么改",
+   "freeAlt": [
+    "自己重写句子",
+    "Grammarly 免费档查语法"
+   ],
+   "altToolIds": [
+    null,
+    "grammarly"
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "改完自己读一遍别丢原意",
+   "difficulty": "中"
+  },
+  {
+   "id": "check-ai",
+   "need": "检测文本 AI 生成比例",
+   "paid": "AI 检测平台",
+   "why": "担心被判 AI 代写",
+   "freeAlt": [
+    "学校指定的检测渠道"
+   ],
+   "altToolIds": [
+    null
+   ],
+   "freeKind": "学校正版授权",
+   "caveat": "仅供参考，以学校认定为准",
+   "difficulty": "中"
+  },
+  {
+   "id": "ocr-scan",
+   "need": "把纸质资料转成文字",
+   "paid": "ABBYY FineReader",
+   "why": "扫描件要能复制和检索",
+   "freeAlt": [
+    "夸克扫描王",
+    "Tesseract"
+   ],
+   "altToolIds": [
+    "quark-scanner",
+    null
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "手写与公式识别差",
+   "difficulty": "低"
+  },
+  {
+   "id": "ocr-table",
+   "need": "把图片表格转成 Excel",
+   "paid": "表格识别付费服务",
+   "why": "数据在图片里录得手酸",
+   "freeAlt": [
+    "夸克扫描王表格识别",
+    "PDF24 OCR"
+   ],
+   "altToolIds": [
+    "quark-scanner",
+    "pdf24"
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "合并单元格要手工修",
+   "difficulty": "中"
+  },
+  {
+   "id": "ocr-batch",
+   "need": "批量识别一堆扫描页",
+   "paid": "ABBYY 批量 OCR",
+   "why": "整本资料要可检索",
+   "freeAlt": [
+    "OCRmyPDF（Tesseract）",
+    "PDF24 OCR"
+   ],
+   "altToolIds": [
+    null,
+    "pdf24"
+   ],
+   "freeKind": "开源免费",
+   "caveat": "要命令行，中文包另装",
+   "difficulty": "高"
+  },
+  {
+   "id": "conv-doc",
+   "need": "文档格式互转",
+   "paid": "在线转换会员",
+   "why": "doc 与 docx 打不开",
+   "freeAlt": [
+    "LibreOffice",
+    "PDF24"
+   ],
+   "altToolIds": [
+    null,
+    "pdf24"
+   ],
+   "freeKind": "开源免费",
+   "caveat": "复杂排版转换会跑版",
+   "difficulty": "低"
+  },
+  {
+   "id": "conv-media",
+   "need": "视频音频格式转换",
+   "paid": "专业转换软件",
+   "why": "播放器和平台格式不认",
+   "freeAlt": [
+    "HandBrake",
+    "ffmpeg"
+   ],
+   "altToolIds": [
+    "handbrake",
+    null
+   ],
+   "freeKind": "开源免费",
+   "caveat": "参数不熟先选预设",
+   "difficulty": "中"
+  },
+  {
+   "id": "conv-ebook",
+   "need": "电子书格式互转",
+   "paid": "电子书转换工具会员",
+   "why": "阅读器之间格式不认",
+   "freeAlt": [
+    "Calibre"
+   ],
+   "altToolIds": [
+    "calibre"
+   ],
+   "freeKind": "开源免费",
+   "caveat": "有版权保护的书转不了",
+   "difficulty": "低"
+  },
+  {
+   "id": "remote-desktop",
+   "need": "远程连宿舍或实验室电脑",
+   "paid": "TeamViewer 商业版",
+   "why": "放假要用实验室的软件",
+   "freeAlt": [
+    "RustDesk",
+    "ToDesk 免费版"
+   ],
+   "altToolIds": [
+    null,
+    null
+   ],
+   "freeKind": "开源免费",
+   "caveat": "免费版画质与时长有限",
+   "difficulty": "中"
+  },
+  {
+   "id": "remote-file",
+   "need": "远程传文件到另一台机器",
+   "paid": "远程工具会员",
+   "why": "两台机器要互传大文件",
+   "freeAlt": [
+    "LocalSend",
+    "RustDesk 文件传输"
+   ],
+   "altToolIds": [
+    "localsend",
+    null
+   ],
+   "freeKind": "开源免费",
+   "caveat": "要能连上同一网络",
+   "difficulty": "低"
+  },
+  {
+   "id": "font-free",
+   "need": "作业海报用可商用字体",
+   "paid": "方正汉仪商用授权",
+   "why": "模板字体不敢商用",
+   "freeAlt": [
+    "思源黑体",
+    "思源宋体"
+   ],
+   "altToolIds": [
+    null,
+    null
+   ],
+   "freeKind": "开源免费",
+   "caveat": "字重有限，标题另配",
+   "difficulty": "低"
+  },
+  {
+   "id": "font-display",
+   "need": "做标题艺术字",
+   "paid": "字库会员",
+   "why": "标题想要手写或书法感",
+   "freeAlt": [
+    "站酷系列免费字体",
+    "思源系列"
+   ],
+   "altToolIds": [
+    null,
+    null
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "商用前核授权，以官网为准，需核验",
+   "difficulty": "低"
+  },
+  {
+   "id": "asset-photo",
+   "need": "找免费可商用配图",
+   "paid": "摄图网会员",
+   "why": "海报和推送要配图",
+   "freeAlt": [
+    "Unsplash",
+    "Pexels"
+   ],
+   "altToolIds": [
+    null,
+    null
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "境外站点访问需条件，注意署名",
+   "difficulty": "低"
+  },
+  {
+   "id": "asset-icon",
+   "need": "找图标与插画",
+   "paid": "iconfont 会员素材",
+   "why": "界面与图示要图标",
+   "freeAlt": [
+    "iconfont 免费图标",
+    "Lucide 图标集"
+   ],
+   "altToolIds": [
+    null,
+    null
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "部分图标要署名",
+   "difficulty": "低"
+  },
+  {
+   "id": "asset-illustration",
+   "need": "找免费插画做 PPT",
+   "paid": "插画素材会员",
+   "why": "PPT 与海报要配插画",
+   "freeAlt": [
+    "illlustrations",
+    "unDraw"
+   ],
+   "altToolIds": [
+    null,
+    null
+   ],
+   "freeKind": "免费档够用",
+   "caveat": "境外站点访问需条件",
+   "difficulty": "低"
+  }
+ ],
+ "pitfalls": [
+  {
+   "id": "watermark",
+   "title": "免费档导出带水印",
+   "what": "图片、视频、模板类工具的免费档，预览看不出水印，一导出四角就多出平台标识，交作业直接被扣分。",
+   "how": "导出前先免费导一版完整的看四角；有水印就换免费素材，或改用 WPS、Canva 免费档确认导出设置，必要时用 PDF24 或 LibreOffice 二次处理。",
+   "tip": "交作业统一转 PDF 再看一遍水印与页脚。"
+  },
+  {
+   "id": "export-limit",
+   "title": "导出限页、限格式、限清晰度",
+   "what": "免费版只让导出前几页、只给图片不给可编辑文件、或把分辨率压到看不清，往往卡在最后一步。",
+   "how": "分段导出再合并；或用 LibreOffice、PDF24、PDFgear 这类不限页的工具顶上；答辩材料提前一周完整试导一次。",
+   "tip": "别等交稿当天才发现只能导前几页。"
+  },
+  {
+   "id": "speed-limit",
+   "title": "网盘免费账号限速",
+   "what": "几百 MB 的课程视频用免费账号下一晚上，宿舍断网就前功尽弃。",
+   "how": "同一局域网用 LocalSend 直传；日常同步换坚果云、OneDrive 教育版；大文件错峰下载或借校园网。",
+   "tip": "大文件优先本地传，不要指望网盘。"
+  },
+  {
+   "id": "trial-charge",
+   "title": "免费试用到期静默转订阅",
+   "what": "注册时绑了支付方式，试用期一过自动扣费，等发现已经扣了几个月。",
+   "how": "注册当天就在日历里加一条「到期前一天取消」的提醒；试用结束前手动关掉自动续费，别只删 App。",
+   "tip": "凡是要求先绑卡的试用，一律当订阅对待。"
+  },
+  {
+   "id": "edu-commercial",
+   "title": "教育版只能教学科研用",
+   "what": "用学校授权或学生认证版接私活、给社团做商单、放到接单平台的作品集里，属于违反授权条款。",
+   "how": "商用场景换开源工具或购买个人版；拿不准就问信息中心或看授权页的「Commercial use」条款。",
+   "tip": "接单前先问一句：这个授权允许商用吗。"
+  },
+  {
+   "id": "graduation-recycle",
+   "title": "毕业回收：账号与文件一起消失",
+   "what": "学校邮箱、OneDrive 教育版、M365 教育版、JetBrains 学生授权都在离校后陆续停用，云盘里的毕设与资料不可再访问。",
+   "how": "每学期导出一次到个人网盘；毕设至少三处备份（本地、个人云、移动硬盘）；离校前一个月做一次全量导出。",
+   "tip": "学校云盘只当同步盘，不当仓库。"
+  },
+  {
+   "id": "quota-per-use",
+   "title": "按次、按量计的免费额度",
+   "what": "AI 问答、语音转写、文档翻译常按次或按字符计，批量任务跑到一半额度耗尽，结果只做了一半。",
+   "how": "先用小样本试跑估次数；长文切段提交；关键任务用本地开源工具（如 Whisper、LibreOffice）兜底。",
+   "tip": "批量任务先算次数，再决定用哪家。"
+  },
+  {
+   "id": "collab-cap",
+   "title": "协作人数与历史版本受限",
+   "what": "免费档限制同时协作人数、历史版本回溯天数，小组作业到截止前发现别人改不进来，或改错了退不回去。",
+   "how": "小组协作优先用腾讯文档、飞书文档、WPS 的免费协作；重要节点手动另存带日期的副本。",
+   "tip": "每周五存一版带日期的副本，比版本历史可靠。"
+  },
+  {
+   "id": "service-stop",
+   "title": "停更、被收购、直接关站",
+   "what": "免费小工具说停就停，数据锁在平台里导不出来，或者新版改得不会用。",
+   "how": "数据定期导出通用格式（md、docx、pdf、csv）；不把唯一副本放在单一平台；主力工具选有长期维护记录的开源项目。",
+   "tip": "选工具时先看它最近一年有没有更新。"
+  }
+ ],
+ "warnings": [
+  {
+   "id": "cracked",
+   "title": "破解版与「绿色版」",
+   "harm": "安装包常带挖矿程序、后门或勒索病毒，学校终端安全系统会拦；论文与毕设文件被加密勒索的案例每年都有。",
+   "why": "正版要花钱，网上教程又多，看起来只是「省一步激活」。",
+   "instead": "先查学校正版软件平台，再找开源替代（第 15.3 节），最后才考虑买学生版。"
+  },
+  {
+   "id": "shared-account",
+   "title": "共享账号与合租会员",
+   "harm": "平台条款明确禁止，封号是随时的；文献库、笔记、云盘一旦封号就全丢，还无法申诉。",
+   "why": "几个人平摊看起来最省，注册也最快。",
+   "instead": "用学生认证或教育版拿到自己的账号；文献与笔记本地留一份备份。"
+  },
+  {
+   "id": "proxy-register",
+   "title": "代注册、代认证、代抢课",
+   "harm": "学号、身份证、校园邮箱交给陌生人，身份被冒用的风险最高；代抢课还违反校规，可能被记过。",
+   "why": "认证流程繁琐、抢课靠手速，看起来花钱能省事。",
+   "instead": "按学校官方流程自己认证；抢课问学长学姐的经验，或用学校允许的选课工具。"
+  },
+  {
+   "id": "ghostwriting",
+   "title": "论文代写与代降重",
+   "harm": "一旦被认定学术不端，轻则课程零分，重则取消学位；代写稿还会被二次转卖，查重直接撞车。",
+   "why": "截止日期逼近，降重改到崩溃。",
+   "instead": "自己写完用学校指定查重入口自查；降重靠重写句子，语法问题用 Grammarly 免费档。"
+  },
+  {
+   "id": "activator",
+   "title": "非官方「激活工具」与 KMS 脚本",
+   "harm": "这类脚本常驻后台改系统设置、劫持更新通道，轻则 Office 反复掉激活，重则账号密码被窃。",
+   "why": "Office 弹出激活提示时，搜到的第一条往往是它。",
+   "instead": "用学校正版平台或 M365 教育版；没有授权就用 LibreOffice、WPS 免费档。"
+  }
+ ]
+}

@@ -1,11 +1,332 @@
 (function(){
 "use strict";
+// ---------- 错误边界 + 离线检测 ----------
+window.addEventListener('error', function (e) {
+  var grid = document.getElementById('grid');
+  if (grid && !document.body.getAttribute('data-ready')) {
+    var fb = document.createElement('div');
+    fb.className = 'error-fallback';
+    var h2 = document.createElement('h2'); h2.textContent = '页面加载出错';
+    var p = document.createElement('p'); p.textContent = '数据解析或渲染时遇到问题。请刷新重试，或检查浏览器控制台获取详情。';
+    var btn = document.createElement('button'); btn.textContent = '刷新页面';
+    btn.onclick = function () { location.reload(); };
+    fb.appendChild(h2); fb.appendChild(p); fb.appendChild(btn);
+    while (grid.firstChild) grid.removeChild(grid.firstChild);
+    grid.appendChild(fb);
+  }
+});
+window.addEventListener('unhandledrejection', function (e) {
+  if (typeof console !== 'undefined') console.warn('Unhandled rejection:', e.reason);
+});
+function setupOffline() {
+  var bar = document.createElement('div');
+  bar.className = 'offline-bar';
+  bar.textContent = '⚠ 当前处于离线状态 · 数据来自本地缓存，功能正常可用';
+  document.body.appendChild(bar);
+  function update() {
+    if (!navigator.onLine) bar.classList.add('show');
+    else bar.classList.remove('show');
+  }
+  window.addEventListener('online', update);
+  window.addEventListener('offline', update);
+  update();
+}
+setupOffline();
+
+// ---------- 启动特效 ----------
+function setupEntrance() {
+  // 1. 品牌闪屏：600ms 后淡出
+  var splash = document.getElementById('splash');
+  if (splash) {
+    setTimeout(function () {
+      splash.classList.add('hide');
+      setTimeout(function () { if (splash.parentNode) splash.parentNode.removeChild(splash); }, 600);
+    }, 600);
+  }
+  // 2. Hero 交错入场
+  try {
+    var hero = document.querySelector ? document.querySelector('.hero') : null;
+    if (hero) setTimeout(function () { hero.classList.add('ready'); }, 200);
+  } catch (e) {}
+  // 3. 卡片瀑布入场（首次渲染后 stagger）
+  var firstRender = true;
+  var _renderGrid = renderGrid;
+  renderGrid = function () {
+    _renderGrid();
+    try {
+      var cards = document.querySelectorAll ? document.querySelectorAll('#grid .card') : [];
+      if (firstRender) {
+        firstRender = false;
+        for (var i = 0; i < cards.length; i++) {
+          (function (c, idx) { setTimeout(function () { c.classList.add('ready'); }, idx * 30); })(cards[i], i);
+        }
+      } else {
+        for (var j = 0; j < cards.length; j++) { cards[j].classList.add('ready'); }
+      }
+    } catch (e) {}
+  };
+  // 4. 滚动揭示
+  try {
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+      }, { threshold: 0.15 });
+      var reveals = document.querySelectorAll ? document.querySelectorAll('.reveal') : [];
+      for (var k = 0; k < reveals.length; k++) { io.observe(reveals[k]); }
+    }
+  } catch (e) {}
+}
+
+// ---------- PWA 安装提示 ----------
+var pwaDeferred = null;
+function setupPWAInstall() {
+  if (!('serviceWorker' in navigator) && !('BeforeInstallPromptEvent' in window)) return;
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault();
+    pwaDeferred = e;
+    if (document.querySelector('.pwa-install')) return;
+    var bar = document.createElement('div');
+    bar.className = 'pwa-install';
+    var sp = document.createElement('span'); sp.textContent = '安装到桌面，离线可用';
+    var ok = document.createElement('button'); ok.id = 'pwa-ok'; ok.textContent = '安装';
+    var no = document.createElement('button'); no.id = 'pwa-no'; no.className = 'dismiss'; no.textContent = '以后再说';
+    bar.appendChild(sp); bar.appendChild(ok); bar.appendChild(no);
+    document.body.appendChild(bar);
+    document.getElementById('pwa-ok').onclick = function () {
+      if (!pwaDeferred) return;
+      pwaDeferred.prompt();
+      pwaDeferred.userChoice.then(function () { bar.remove(); pwaDeferred = null; });
+    };
+    document.getElementById('pwa-no').onclick = function () { bar.remove(); };
+  });
+  // Service Worker 注册（仅 http/https 环境，单文件本地打开跳过）
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js').catch(function () {});
+    });
+  }
+}
+
+// ---------- 创新功能 ----------
+// 0. 密度切换
+var S_density = 'standard';
+function renderDensity() {
+  var grid = document.getElementById('grid');
+  if (grid) grid.className = grid.className.replace(/\sdensity-\w+/, '') + (S_density !== 'standard' ? ' density-' + S_density : '');
+  var dt = document.getElementById('density-toggle');
+  if (dt) {
+    var btns = dt.querySelectorAll ? dt.querySelectorAll('button') : [];
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].className = btns[i].getAttribute('data-d') === S_density ? 'on' : '';
+    }
+  }
+}
+
+// 1. 搜索自动补全
+var acActive = -1, acItems = [];
+function buildAutocomplete(q) {
+  var ac = document.getElementById('autocomplete');
+  if (!ac) return;
+  clear(ac);
+  acItems = [];
+  if (!q || q.length < 1) { ac.className = 'autocomplete'; return; }
+  var nq = norm(q), hits = [];
+  ITEMS.forEach(function (it) {
+    var h = hayOf(it);
+    if (h.toLowerCase().indexOf(nq) >= 0) {
+      hits.push({ id: it.id, name: it.name, cat: CATNAME[it.category] || it.category, score: h.toLowerCase().indexOf(nq) });
+    }
+  });
+  hits.sort(function (a, b) { return a.score - b.score; });
+  hits = hits.slice(0, 8);
+  if (!hits.length) { ac.className = 'autocomplete'; return; }
+  hits.forEach(function (h, i) {
+    var div = E('div', 'ac-item');
+    div.setAttribute('data-id', h.id);
+    var nm = E('span', null, h.name);
+    var ct = E('span', 'ac-cat', h.cat);
+    div.appendChild(nm); div.appendChild(ct);
+    div.addEventListener('click', function () { S.q = h.name; var qi = document.getElementById('q'); if (qi) qi.value = h.name; ac.className = 'autocomplete'; renderAll(); });
+    ac.appendChild(div);
+    acItems.push(div);
+  });
+  ac.className = 'autocomplete show';
+  acActive = -1;
+}
+function acMove(dir) {
+  if (!acItems.length) return;
+  if (acActive >= 0) acItems[acActive].classList.remove('active');
+  acActive += dir;
+  if (acActive < 0) acActive = acItems.length - 1;
+  if (acActive >= acItems.length) acActive = 0;
+  acItems[acActive].classList.add('active');
+  acItems[acActive].scrollIntoView({ block: 'nearest' });
+}
+function acPick() {
+  if (acActive < 0 || !acItems[acActive]) return false;
+  var id = acItems[acActive].getAttribute('data-id');
+  if (id && BYID[id]) { S.q = BYID[id].name; var qi = document.getElementById('q'); if (qi) qi.value = BYID[id].name; }
+  var ac = document.getElementById('autocomplete'); if (ac) ac.className = 'autocomplete';
+  return true;
+}
+
+// 2. 键盘导航
+var kbdFocusIdx = -1;
+function kbdFocus(dir) {
+  var cards = document.querySelectorAll ? document.querySelectorAll('#grid .card') : [];
+  if (!cards.length) return;
+  if (kbdFocusIdx >= 0 && cards[kbdFocusIdx]) cards[kbdFocusIdx].classList.remove('kbd-focus');
+  kbdFocusIdx += dir;
+  if (kbdFocusIdx < 0) kbdFocusIdx = cards.length - 1;
+  if (kbdFocusIdx >= cards.length) kbdFocusIdx = 0;
+  cards[kbdFocusIdx].classList.add('kbd-focus');
+  try { cards[kbdFocusIdx].scrollIntoView({ block: 'center' }); } catch (e) {}
+}
+function kbdOpen() {
+  var cards = document.querySelectorAll ? document.querySelectorAll('#grid .card') : [];
+  if (kbdFocusIdx >= 0 && cards[kbdFocusIdx]) {
+    var id = cards[kbdFocusIdx].getAttribute('data-id');
+    if (id && BYID[id]) openDrawer(id);
+  }
+}
+
+// 3. 最近浏览
+var RECENT_KEY = 'tk.recent.v1';
+var recentViewed = [];
+function readRecent() {
+  try { var a = safeLS(RECENT_KEY, []); recentViewed = Array.isArray(a) ? a.filter(function (id) { return BYID[id]; }).slice(0, 8) : []; }
+  catch (e) { recentViewed = []; }
+}
+function writeRecent() {
+  try { if (window.localStorage) localStorage.setItem(RECENT_KEY, JSON.stringify(recentViewed)); } catch (e) {}
+}
+function pushRecent(id) {
+  if (!BYID[id]) return;
+  recentViewed = recentViewed.filter(function (x) { return x !== id; });
+  recentViewed.unshift(id);
+  recentViewed = recentViewed.slice(0, 8);
+  writeRecent();
+  renderRecent();
+}
+function renderRecent() {
+  var bar = document.getElementById('recentbar');
+  if (!bar) return;
+  clear(bar);
+  if (!recentViewed.length) { bar.className = 'recent-bar'; return; }
+  bar.className = 'recent-bar show';
+  add(bar, E('span', 'recent-label', '最近看过：'));
+  recentViewed.forEach(function (id) {
+    var it = BYID[id]; if (!it) return;
+    var chip = E('span', 'recent-chip');
+    chip.setAttribute('data-id', id);
+    chip.appendChild(document.createTextNode(it.name));
+    var x = E('span', 'x', '×');
+    x.addEventListener('click', function (ev) { stop(ev); recentViewed = recentViewed.filter(function (r) { return r !== id; }); writeRecent(); renderRecent(); });
+    chip.appendChild(x);
+    chip.addEventListener('click', function () { openDrawer(id); });
+    add(bar, chip);
+  });
+}
+
+// 6. 快捷收藏栏
+function renderQuickbar() {
+  var bar = document.getElementById('quickbar');
+  if (!bar) return;
+  if (!S.fav.length) { bar.className = 'quickbar'; return; }
+  bar.className = 'quickbar show';
+  clear(bar);
+  add(bar, E('span', 'quickbar-label', '★ 我的工具箱'));
+  var items = E('div', 'quickbar-items');
+  S.fav.slice(0, 12).forEach(function (id) {
+    var it = BYID[id]; if (!it) return;
+    var chip = E('span', 'qb-chip');
+    chip.appendChild(E('span', 'star', '★'));
+    chip.appendChild(document.createTextNode(it.name));
+    chip.addEventListener('click', function () { openDrawer(id); });
+    add(items, chip);
+  });
+  add(bar, items);
+  var clr = E('button', 'qb-clear', '收起');
+  clr.addEventListener('click', function () { bar.className = 'quickbar'; });
+  add(bar, clr);
+}
+
+// 7. 数据导出（当前筛选结果 → JSON / CSV）
+function exportData(fmt) {
+  var list = filtered();
+  if (!list.length) { toast('当前没有可导出的工具'); return; }
+  var rows = list.map(function (it) {
+    return { id: it.id, name: it.name, category: CATNAME[it.category] || it.category, level: it.level, free: (it.free || {}).personal || '—', difficulty: it.difficulty, mainland: it.mainland, positioning: it.positioning };
+  });
+  var content, mime, ext;
+  if (fmt === 'csv') {
+    var keys = Object.keys(rows[0]);
+    content = keys.join(',') + '\n' + rows.map(function (r) { return keys.map(function (k) { return '"' + String(r[k] || '').replace(/"/g, '""') + '"'; }).join(','); }).join('\n');
+    mime = 'text/csv'; ext = 'csv';
+  } else {
+    content = JSON.stringify(rows, null, 2);
+    mime = 'application/json'; ext = 'json';
+  }
+  var blob = new Blob([content], { type: mime });
+  var url = URL.createObjectURL(blob);
+  var a = document.createElement('a');
+  a.href = url; a.download = '工具清单_' + ext;
+  document.body.appendChild(a); a.click();
+  setTimeout(function () { document.body.removeChild(a); URL.revokeObjectURL(url); }, 100);
+  toast('已导出 ' + list.length + ' 件工具（' + ext + '）');
+}
+
+// 8. localStorage 容错恢复
+function safeLS(key, fallback) {
+  try { var raw = localStorage.getItem(key); return raw ? JSON.parse(raw) : fallback; }
+  catch (e) { try { localStorage.removeItem(key); } catch (e2) {} return fallback; }
+}
+
+// 9. Swipe 手势（移动端卡片左右滑动）
+var touchStartX = 0, touchCard = null;
+function setupSwipe() {
+  if (!('ontouchstart' in window)) return;
+  document.addEventListener('touchstart', function (e) {
+    var t = e.touches[0]; if (!t) return;
+    var card = t.target && t.target.closest ? t.target.closest('.card') : null;
+    if (!card) return;
+    touchCard = card; touchStartX = t.clientX;
+  }, { passive: true });
+  document.addEventListener('touchend', function (e) {
+    if (!touchCard) return;
+    var t = e.changedTouches[0]; if (!t) return;
+    var dx = t.clientX - touchStartX;
+    if (Math.abs(dx) > 60) {
+      var id = touchCard.getAttribute('data-id');
+      if (dx < 0 && typeof openDrawer === 'function' && id && BYID[id]) openDrawer(id);
+    }
+    touchCard = null;
+  }, { passive: true });
+}
+
 // ---------- 数据与常量 ----------
-var DATA = JSON.parse(document.getElementById('data').textContent);
-var META = JSON.parse(document.getElementById('meta').textContent);
-var ITEMS = DATA.items || [];
-var CATS = META.cats || [];
-var COMBOS = META.combos || [];
+var DATA, META, ITEMS, CATS, COMBOS, CATNAME, CATEM, BYID;
+try {
+  DATA = JSON.parse(document.getElementById('data').textContent);
+  META = JSON.parse(document.getElementById('meta').textContent);
+} catch (e) {
+  var grid = document.getElementById('grid');
+  if (grid) {
+    while (grid.firstChild) grid.removeChild(grid.firstChild);
+    var fb = document.createElement('div');
+    fb.className = 'error-fallback';
+    var h2 = document.createElement('h2'); h2.textContent = '数据加载失败';
+    var p = document.createElement('p'); p.textContent = '请刷新重试或检查文件完整性。';
+    var btn = document.createElement('button'); btn.textContent = '刷新页面';
+    btn.onclick = function () { location.reload(); };
+    fb.appendChild(h2); fb.appendChild(p); fb.appendChild(btn);
+    grid.appendChild(fb);
+  }
+  throw e;
+}
+ITEMS = DATA.items || [];
+CATS = META.cats || [];
+COMBOS = META.combos || [];
 var CATNAME = {}, CATEM = {};
 CATS.forEach(function (c) { CATNAME[c.id] = c.name; CATEM[c.id] = c.em; });
 var BYID = {};
@@ -18,7 +339,7 @@ var LV_NOTE = { '首选': '首选', '备选': '备选', '特定场景': '特定�
 var DIFF_DOTS = { '低': ['on', 'off', 'off'], '中': ['on', 'on', 'off'], '高': ['on', 'on', 'on'] };
 
 var S = { cat: 'all', q: '', tq: '', f: { p: [], fp: [], fe: [], d: [], m: [], l: [] }, fav: [], cmp: [], wiz: { dev: '', major: '', pref: '', budget: '', ask5: '' }, fold: true, theme: 'auto', combo: '', intent: null, trouble: false };
-var openId = null, boxOpen = false, cmpOpen = false, stdsOpen = false;
+var openId = null, boxOpen = false, cmpOpen = false, stdsOpen = false, keysOpen = false;
 
 // ---------- 首屏意图入口（t38）：三个大按钮 ----------
 var INTENTS = [
@@ -65,9 +386,7 @@ function toggleIn(arr, v) { var i = arr.indexOf(v); if (i < 0) arr.push(v); else
 var FAV_KEY = 'tk.favs.v1';
 function readFav() {
   try {
-    var W = window;
-    var raw = W.localStorage && W.localStorage.getItem(FAV_KEY);
-    var a = raw ? JSON.parse(raw) : [];
+    var a = safeLS(FAV_KEY, []);
     if (!Array.isArray(a)) a = [];
     S.fav = a.filter(function (id) { return BYID[id]; });
   } catch (e) { S.fav = []; }
@@ -192,7 +511,12 @@ function renderNav() {
     var e = E('span', 'em', em); add(b, e);
     add(b, E('span', null, name));
     add(b, E('span', 'n', n));
-    b.addEventListener('click', function () { S.cat = id; S.cmp = []; S.intent = null; renderAll(); });
+    b.addEventListener('click', function () {
+      S.cat = id; S.cmp = []; S.intent = null; renderAll();
+      // 从作战手册/专业包等全屏视图点分类时，切回工具清单视图
+      var rt = (typeof window !== 'undefined' && window.__tk && window.__tk.getRoute) ? window.__tk.getRoute() : null;
+      if (typeof navTo === 'function' && rt && rt.view !== 'tools') navTo('#/tools');
+    });
     add(box, b);
   }
   mk('all', '◎', '全部工具', cnt.all);
@@ -360,6 +684,7 @@ function cardOf(it) {
   var q = S.q;
   var art = E('article', 'card');
   art.setAttribute('data-id', it.id);
+  art.setAttribute('data-cat', it.category);
   art.setAttribute('tabindex', '0');
 
   var top = E('div', 'top');
@@ -377,7 +702,15 @@ function cardOf(it) {
   add(top, fav);
   add(art, top);
 
-  var h = E('h3'); markInto(h, it.name, q); add(art, h);
+  var titleRow = E('div', 'title-row');
+  var ico = document.createElement(it.logo ? 'img' : 'span');
+  ico.className = 'tool-icon' + (it.logo ? ' has-logo' : '');
+  if (it.logo) { ico.src = it.logo; ico.alt = ''; }
+  else ico.textContent = it.icon || CATEM[it.category] || '🔧';
+  ico.setAttribute('aria-hidden', 'true');
+  add(titleRow, ico);
+  var h = E('h3'); markInto(h, it.name, q); add(titleRow, h);
+  add(art, titleRow);
   var pos = E('p', 'pos'); markInto(pos, it.positioning, q); add(art, pos);
   var use = E('p', 'use'); markInto(use, it.studentUse || it.takeawayShort || '', q); add(art, use);
 
@@ -430,6 +763,26 @@ function renderGrid() {
   if (!grid) return;
   clear(grid);
   var list = filtered();
+  // 搜索统计条
+  if (S.q && list.length > 0) {
+    var ssbar = E('div', 'search-stats-bar');
+    add(ssbar, document.createTextNode('搜索「'));
+    add(ssbar, E('b', null, S.q));
+    add(ssbar, document.createTextNode('」命中 '));
+    add(ssbar, E('b', null, String(list.length)));
+    add(ssbar, document.createTextNode(' 件 · 按场景：'));
+    var byCat = {};
+    list.forEach(function (it) { byCat[it.category] = (byCat[it.category] || 0) + 1; });
+    CATS.forEach(function (c) {
+      if (byCat[c.id]) {
+        var span = E('span', 'ss-cat');
+        add(span, document.createTextNode(c.em + ' '));
+        add(span, E('em', null, String(byCat[c.id])));
+        add(ssbar, span);
+      }
+    });
+    add(grid, ssbar);
+  }
   if (typeof troubleBlock === 'function') {
     var tb = troubleBlock();
     if (tb) add(grid, tb);
@@ -454,9 +807,41 @@ function renderGrid() {
     var shits = searchPlanCards();
     if (shits) add(grid, shits);
   }
-  list.forEach(function (it) { add(grid, cardOf(it)); });
+  // DocumentFragment 批量渲染 172 卡片（1 次 DOM 插入代替 172 次）
+  var frag = document.createDocumentFragment ? document.createDocumentFragment() : null;
+  list.forEach(function (it) { var c = cardOf(it); if (frag) frag.appendChild(c); else add(grid, c); });
+  if (frag && frag.appendChild) grid.appendChild(frag);
   var empty = document.getElementById('empty');
-  if (empty) { if (list.length) empty.className = 'empty'; else empty.className = 'empty show'; }
+  if (empty) {
+    if (list.length) { empty.className = 'empty'; }
+    else {
+      empty.className = 'empty show';
+      // 空状态智能建议
+      var suggBox = empty.querySelector('.empty-sugg');
+      if (!suggBox && empty.querySelector) {
+        suggBox = document.createElement('div');
+        suggBox.className = 'empty-sugg';
+        var h4 = document.createElement('h4'); h4.textContent = '试试这些常见需求';
+        var ul = document.createElement('ul');
+        var tips = [
+          { t: '文献检索与管理', q: '文献' },
+          { t: 'PDF 处理与合并', q: 'PDF' },
+          { t: '笔记与知识管理', q: '笔记' },
+          { t: '背单词与记忆', q: '背单词' },
+          { t: 'PPT 制作与美化', q: 'PPT' },
+          { t: '时间规划与 DDL', q: '时间' },
+        ];
+        tips.forEach(function (tp) {
+          var li = document.createElement('li');
+          li.textContent = tp.t;
+          li.addEventListener('click', function () { S.q = tp.q; var qel = document.getElementById('q'); if (qel) qel.value = tp.q; S.fold = false; renderAll(); });
+          add(ul, li);
+        });
+        suggBox.appendChild(h4); suggBox.appendChild(ul);
+        empty.appendChild(suggBox);
+      }
+    }
+  }
   var sugg = document.getElementById('sugg');
   if (sugg) {
     clear(sugg);
@@ -501,7 +886,7 @@ function renderStatus(n) {
 }
 
 function renderAll() {
-  renderNav(); renderCombos(); renderCatNote(); renderIntents(); renderChips(); renderGrid(); renderBox(); renderCmpBar();
+  renderNav(); renderCombos(); renderCatNote(); renderIntents(); renderChips(); renderGrid(); renderBox(); renderCmpBar(); renderRecent(); renderQuickbar(); renderDensity();
   var qp = document.getElementById('q'); if (qp && qp.value !== S.q) qp.value = S.q;
   updateURL();
 }
@@ -537,17 +922,25 @@ function readURL() {
   } catch (e) {}
 }
 
-// ---------- toast ----------
-var toastTimer = null;
+// ---------- toast（堆叠版） ----------
+var toastTimers = [];
 function toast(msg) {
-  var t = document.getElementById('toast');
-  if (!t) return;
+  var wrap = document.getElementById('toastwrap');
+  if (!wrap) return;
+  var t = document.createElement('div');
+  t.className = 'toast';
   t.textContent = msg;
-  t.className = 'toast on';
-  if (toastTimer) { try { window.clearTimeout(toastTimer); } catch (e) {} }
-  try {
-    toastTimer = window.setTimeout(function () { t.className = 'toast'; }, 1800);
-  } catch (e) {}
+  wrap.appendChild(t);
+  setTimeout(function () { t.classList.add('on'); }, 10);
+  var timer = setTimeout(function () {
+    t.classList.remove('on');
+    setTimeout(function () { if (t.parentNode) t.parentNode.removeChild(t); }, 300);
+  }, 1800);
+  toastTimers.push(timer);
+  if (toastTimers.length > 4) {
+    var old = toastTimers.shift();
+    clearTimeout(old);
+  }
 }
 
 // ---------- 抽屉 ----------
@@ -562,6 +955,9 @@ var focusBack = null;
 function openDrawer(id, keepFocus) {
   var it = BYID[id];
   if (!it) return;
+  pushRecent(id);
+  if (!keepFocus) { try { focusBack = document.activeElement; } catch (e0) { focusBack = null; } }
+  document.body.classList.add('modal-open');
   if (!keepFocus) { try { focusBack = document.activeElement; } catch (e0) { focusBack = null; } }
   openId = id;
   var dr = document.getElementById('drawer');
@@ -569,6 +965,17 @@ function openDrawer(id, keepFocus) {
   var lv = document.getElementById('dlvl');
   if (lv) { lv.className = 'lvl ' + (LV_CLS[it.level] || 'circle'); lv.textContent = LV_SYM[it.level] + ' ' + LV_NOTE[it.level]; }
   var ti = document.getElementById('dtitle'); if (ti) ti.textContent = it.name;
+  var di = document.getElementById('dicon');
+  if (di) {
+    clear(di);
+    if (it.logo) {
+      var img = document.createElement('img'); img.src = it.logo; img.alt = '';
+      di.appendChild(img); di.classList.add('has-logo');
+    } else {
+      di.textContent = it.icon || CATEM[it.category] || '🔧';
+      di.classList.remove('has-logo');
+    }
+  }
   var sb = document.getElementById('dsub');
   if (sb) {
     sb.textContent = (it.alias ? it.alias + ' · ' : '') + (CATNAME[it.category] || '') + ' · ' + (it.positioning || '');
@@ -693,8 +1100,18 @@ function closeDrawer() {
   var dr = document.getElementById('drawer'); if (dr) dr.className = 'drawer';
   var sc = document.getElementById('scrim'); if (sc) sc.className = 'scrim';
   focusBack = null;
+  updateModalState();
   if (back && back.focus) { try { back.focus(); } catch (e2) {} }
   updateURL();
+}
+function anyModalOpen() { return !!(openId || cmpOpen || boxOpen || stdsOpen || keysOpen); }
+function updateModalState() {
+  var any = anyModalOpen();
+  if (any) document.body.classList.add('modal-open');
+  else document.body.classList.remove('modal-open');
+  // 遮罩状态跟随：任一弹层打开就显示，全关才隐藏
+  var sc = document.getElementById('scrim');
+  if (sc) sc.className = any ? 'scrim on' : 'scrim';
 }
 
 // ---------- 收藏 ----------
@@ -713,7 +1130,7 @@ function boxMarkdown() {
     if (it.pairing && it.pairing.length) lines.push('   - 搭档：' + pairNames(it));
     if (it.site) lines.push('   - 官网：' + it.site);
   });
-  lines.push('', '> 来自《大学生工具清单》单文件网页版。免费口径：个人版／教育版分开，价格与额度以官网为准。');
+  lines.push('', '> 来自《工具清单》单文件网页版。免费口径：个人版／教育版分开，价格与额度以官网为准。');
   return lines.join('\n');
 }
 function renderBox() {
@@ -838,7 +1255,7 @@ function boxPlainText() {
     var it = BYID[id];
     out.push((i + 1) + '. ' + it.name + ' — ' + (it.positioning || '') + '（' + freeLine(it) + '）');
   });
-  out.push('', '来自《大学生工具清单》单文件网页版 · 免费口径与价格以官网为准');
+  out.push('', '来自《工具清单》单文件网页版 · 免费口径与价格以官网为准');
   return out.join('\n');
 }
 function parseShareIds(str) {
@@ -1030,26 +1447,27 @@ function openCompare() {
   renderCompare();
   var s = document.getElementById('cmpsheet'); if (s) s.className = 'sheet open';
   var sc = document.getElementById('scrim'); if (sc) sc.className = 'scrim on';
-  cmpOpen = true;
-  updateURL();
+  cmpOpen = true; updateModalState(); updateURL();
 }
 function closeCompare() {
   cmpOpen = false;
   var s = document.getElementById('cmpsheet'); if (s) s.className = 'sheet';
   var sc = document.getElementById('scrim');
   if (sc && !openId && !boxOpen) sc.className = 'scrim';
+  updateModalState();
 }
 function openBox() {
   renderBox();
   var s = document.getElementById('boxsheet'); if (s) s.className = 'sheet open';
   var sc = document.getElementById('scrim'); if (sc) sc.className = 'scrim on';
-  boxOpen = true;
+  boxOpen = true; updateModalState();
 }
 function closeBox() {
   boxOpen = false;
   var s = document.getElementById('boxsheet'); if (s) s.className = 'sheet';
   var sc = document.getElementById('scrim');
   if (sc && !openId && !cmpOpen) sc.className = 'scrim';
+  updateModalState();
 }
 function closeAll() { closeDrawer(); closeCompare(); closeBox(); closeKeys(); closeStds(); }
 function applyTheme() {
@@ -1076,6 +1494,28 @@ function onKey(ev) {
     if (tag === 'input' || tag === 'textarea') return;
     var q = document.getElementById('q');
     if (q && q.focus) { q.focus(); if (ev.preventDefault) ev.preventDefault(); }
+    return;
+  }
+  // 自动补全键盘导航
+  var ac = document.getElementById('autocomplete');
+  if (ac && ac.className.indexOf('show') >= 0) {
+    if (ev.key === 'ArrowDown') { acMove(1); if (ev.preventDefault) ev.preventDefault(); return; }
+    if (ev.key === 'ArrowUp') { acMove(-1); if (ev.preventDefault) ev.preventDefault(); return; }
+    if (ev.key === 'Enter') { if (acPick()) { renderAll(); if (ev.preventDefault) ev.preventDefault(); return; } }
+    if (ev.key === 'Escape') { if (ac) ac.className = 'autocomplete'; return; }
+  }
+  // 卡片键盘导航（非输入框时）
+  if (tag !== 'input' && tag !== 'textarea') {
+    if (ev.key === 'ArrowDown') { kbdFocus(1); if (ev.preventDefault) ev.preventDefault(); return; }
+    if (ev.key === 'ArrowUp') { kbdFocus(-1); if (ev.preventDefault) ev.preventDefault(); return; }
+    if (ev.key === 'Enter') { kbdOpen(); return; }
+    // 单键快捷
+    if (ev.ctrlKey || ev.metaKey || ev.altKey) return;
+    if (ev.key === 'g' || ev.key === 'G') { if (typeof navTo === 'function') navTo('#/tools'); return; }
+    if (ev.key === 'f' || ev.key === 'F') { openBox(); return; }
+    if (ev.key === 'c' || ev.key === 'C') { openCompare(); return; }
+    if (ev.key === 'd' || ev.key === 'D') { S_density = S_density === 'standard' ? 'compact' : 'standard'; renderDensity(); return; }
+    if (ev.key === 't' || ev.key === 'T') { cycleTheme(); return; }
   }
   if (ev.key === 'Escape') closeAll();
 }
@@ -1094,7 +1534,7 @@ function shareData() {
     title: '我的大学生工具组合',
     sub: items.length + ' 件 · 从 8 大场景里挑出来的',
     items: items,
-    foot: '大学生工具清单 · 单文件网页版 · 免费口径与价格以官网为准'
+    foot: '工具清单 · 单文件网页版 · 免费口径与价格以官网为准'
   };
 }
 function drawShare(cv, d) {
@@ -1157,20 +1597,40 @@ function openShare() {
 }
 
 // ---------- 快捷键面板 ----------
-var KEYS = [['/', '聚焦搜索框'], ['?', '打开 / 收起这个面板'], ['Esc', '关闭抽屉、对比与面板'], ['Enter', '打开当前聚焦的卡片'], ['Tab', '在卡片之间移动焦点']];
+var KEYS = [
+  ['/', '聚焦搜索框'],
+  ['?', '打开 / 收起快捷键面板'],
+  ['Esc', '关闭抽屉、对比与面板'],
+  ['Enter', '打开当前聚焦的卡片 / 确认自动补全'],
+  ['Tab', '在卡片之间移动焦点'],
+  ['↑ / ↓', '在卡片间移动焦点（高亮描边）'],
+  ['↑ / ↓ (搜索时)', '在自动补全列表中选择'],
+  ['Space', '展开 / 收起筛选条'],
+  ['G', '回到工具清单'],
+  ['F', '打开我的工具箱'],
+  ['C', '打开并排对比'],
+  ['D', '切换标准 / 紧凑密度'],
+  ['T', '切换主题（浅色 / 深色 / 跟随系统）'],
+  ['/', '搜索（再次按下聚焦搜索框）']
+];
 function renderKeys() {
   var box = document.getElementById('keysbody');
   if (!box) return;
   clear(box);
-  var dl = E('dl', 'keylist');
+  var table = E('table', 'keysheet');
+  var thead = E('thead'); var hr = E('tr');
+  add(hr, E('th', null, '按键')); add(hr, E('th', null, '做什么'));
+  add(thead, hr); add(table, thead);
+  var tb = E('tbody');
   KEYS.forEach(function (p) {
-    var row = E('div', 'keyrow');
-    add(row, E('kbd', null, p[0]));
-    add(row, E('span', null, p[1]));
-    add(dl, row);
+    var tr = E('tr');
+    var td1 = E('td'); add(td1, E('kbd', null, p[0])); add(tr, td1);
+    add(tr, E('td', null, p[1]));
+    add(tb, tr);
   });
-  add(box, dl);
-  add(box, E('p', 'boxempty', '清单里的每个工具都能用键盘走完：Tab 到卡片、Enter 展开、Esc 关闭。'));
+  add(table, tb);
+  add(box, table);
+  add(box, E('p', 'boxempty', '清单里的每个工具都能用键盘走完：Tab 到卡片、↑↓ 移动焦点、Enter 展开、Esc 关闭。'));
 }
 // ---------- 口径抽屉（t94）：左栏版本行点开 ----------
 function renderStds() {
@@ -1195,7 +1655,7 @@ function renderStds() {
 }
 function openStds() {
   renderStds();
-  stdsOpen = true;
+  stdsOpen = true; updateModalState();
   var s = document.getElementById('stdssheet'); if (s) s.className = 'sheet open';
   var sc = document.getElementById('scrim'); if (sc) sc.className = 'scrim on';
 }
@@ -1204,16 +1664,20 @@ function closeStds() {
   var s = document.getElementById('stdssheet'); if (s) s.className = 'sheet';
   var sc = document.getElementById('scrim');
   if (sc && !openId && !cmpOpen && !boxOpen) sc.className = 'scrim';
+  updateModalState();
 }
 function openKeys() {
   renderKeys();
   var s = document.getElementById('keyssheet'); if (s) s.className = 'sheet open';
   var sc = document.getElementById('scrim'); if (sc) sc.className = 'scrim on';
+  keysOpen = true; updateModalState();
 }
 function closeKeys() {
+  keysOpen = false;
   var s = document.getElementById('keyssheet'); if (s) s.className = 'sheet';
   var sc = document.getElementById('scrim');
   if (sc && !openId && !cmpOpen && !boxOpen) sc.className = 'scrim';
+  updateModalState();
 }
 
 // ---------- 移动端底部 tab ----------
@@ -1248,7 +1712,7 @@ function bindTabs() {
 // ---------- 绑定 ----------
 function bindUI() {
   var q = document.getElementById('q');
-  if (q) q.addEventListener('input', function () { S.q = q.value || ''; renderAll(); });
+  if (q) q.addEventListener('input', function () { S.q = q.value || ''; buildAutocomplete(S.q); renderAll(); });
   var qc = document.getElementById('qclear');
   if (qc) qc.addEventListener('click', function () { S.q = ''; if (q) q.value = ''; renderAll(); });
   var ca = document.getElementById('clearall');
@@ -1304,6 +1768,15 @@ function bindUI() {
   if (sc) sc.addEventListener('click', closeAll);
   var bs = document.getElementById('boxshare');
   if (bs) bs.addEventListener('click', openShare);
+  // Web Share API（移动端原生分享）
+  var shareBtn = document.getElementById('share-native');
+  if (shareBtn) shareBtn.addEventListener('click', function () {
+    if (navigator.share) {
+      navigator.share({ title: '工具清单', text: '我的大学生工具组合', url: location.href }).catch(function () {});
+    } else {
+      copyText(location.href, '已复制链接，可粘贴到任意应用分享');
+    }
+  });
   var nv = document.getElementById('nfver');
   if (nv) nv.addEventListener('click', openStds);
   var sdc = document.getElementById('stdsclose');
@@ -1313,7 +1786,34 @@ function bindUI() {
   var kb = document.getElementById('keysbtn');
   if (kb) kb.addEventListener('click', openKeys);
   bindTabs();
+  // 点遮罩关闭当前弹层
+  var scrimEl = document.getElementById('scrim');
+  if (scrimEl) scrimEl.addEventListener('click', function () { closeAll(); });
   document.addEventListener('keydown', onKey);
+  // 密度切换
+  var dt = document.getElementById('density-toggle');
+  if (dt) {
+    var btns = dt.querySelectorAll ? dt.querySelectorAll('button') : [];
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].addEventListener('click', function () {
+        S_density = this.getAttribute('data-d');
+        renderDensity();
+      });
+    }
+  }
+  // 点击外部关闭自动补全
+  document.addEventListener('click', function (ev) {
+    var ac = document.getElementById('autocomplete');
+    var q = document.getElementById('q');
+    if (ac && ac.className.indexOf('show') >= 0 && q) {
+      if (!ac.contains(ev.target) && ev.target !== q) ac.className = 'autocomplete';
+    }
+  });
+  // 数据导出
+  var ej = document.getElementById('export-json');
+  if (ej) ej.addEventListener('click', function () { exportData('json'); });
+  var ec = document.getElementById('export-csv');
+  if (ec) ec.addEventListener('click', function () { exportData('csv'); });
 }
 
 // ---------- 五问向导（t98）：规则全部读 wizard2 配置，代码不写死口径 ----------
@@ -2062,6 +2562,17 @@ function bindWizard() {
 
 // ---------- 启动 ----------
 function boot() {
+  if (typeof setupEntrance === 'function') setupEntrance();
+  if (typeof readRecent === 'function') readRecent();
+  if (typeof setupSwipe === 'function') setupSwipe();
+  // 滚动位置恢复
+  try {
+    var scrollY = safeLS('tk.scroll.v1', 0);
+    if (scrollY && scrollY > 100) window.scrollTo(0, scrollY);
+    window.addEventListener('scroll', function () {
+      try { localStorage.setItem('tk.scroll.v1', String(window.scrollY)); } catch (e) {}
+    }, { passive: true });
+  } catch (e) {}
   readFav();
   if (typeof readPlanFav === 'function') readPlanFav();
   readURL();
@@ -2076,6 +2587,11 @@ function boot() {
   if (typeof route === 'function') route(true);
   if (openId) openDrawer(openId, true);
   document.body.setAttribute('data-ready', '1');
+  // 移除骨架屏
+  var sk = document.getElementById('skeleton');
+  if (sk && sk.parentNode) sk.parentNode.removeChild(sk);
+  // PWA 安装提示
+  setupPWAInstall();
   window.__tk = {
     state: S, items: ITEMS, byId: BYID, data: DATA, links: LINKS,
     openDrawer: openDrawer, closeDrawer: closeDrawer, closeAll: closeAll,
@@ -2116,26 +2632,26 @@ function boot() {
 
 
 // ---------- 作战手册 / 专业包：数据、路由、页面 ----------
+var _plansRaw = null, _plansParsed = false;
+function getPlans() {
+  if (_plansParsed) return PLANS;
+  _plansParsed = true;
+  try { var el = document.getElementById('plans'); _plansRaw = el ? el.textContent : null; PLANS = _plansRaw ? JSON.parse(_plansRaw) : null; } catch (e) { PLANS = null; }
+  return PLANS;
+}
 var PLANS = null;
-var plansEl = document.getElementById('plans');
-try { PLANS = plansEl ? JSON.parse(plansEl.textContent) : null; } catch (e) { PLANS = null; }
-var HB = (PLANS && PLANS.handbook) || [];
-var MJ = (PLANS && PLANS.majors) || [];
-var HBS = HB.filter(function (t) { return (t.group || 'study') !== 'life'; });
-var HBL = HB.filter(function (t) { return t.group === 'life'; });
-var TROUBLE = HB.filter(function (t) { return t.kind === 'trouble'; });
-var HBID = {}, MJID = {};
-HB.forEach(function (t) { HBID[t.id] = t; });
-MJ.forEach(function (m) { MJID[m.id] = m; });
-
-// ---------- 办事流程（t79）：数据、路由、页面 ----------
-var PROC = null;
-try { var procEl = document.getElementById('proc'); PROC = procEl ? JSON.parse(procEl.textContent) : null; } catch (e) { PROC = null; }
-var PROC_ITEMS = (PROC && PROC.items) || [];
-var PROC_GROUPS = (PROC && PROC.groups) || [];
-var PROC_PROT = (PROC && PROC) || {};
-var PROCID = {};
-PROC_ITEMS.forEach(function (p) { PROCID[p.id] = p; });
+var HB = [], MJ = [], HBS = [], HBL = [], TROUBLE = [], HBID = {}, MJID = {};
+var PROC = null, _procRaw = null, _procParsed = false;
+function getProc() {
+  if (_procParsed) return PROC;
+  _procParsed = true;
+  try { var el = document.getElementById('proc'); _procRaw = el ? el.textContent : null; PROC = _procRaw ? JSON.parse(_procRaw) : null; } catch (e) { PROC = null; }
+  return PROC;
+}
+var PROC_ITEMS = [], PROC_GROUPS = [], PROC_PROT = {}, PROCID = {};
+// 延迟初始化：首次访问手册/流程时再解析
+function initPlans() { if (!PLANS) getPlans(); HB = (PLANS && PLANS.handbook) || []; MJ = (PLANS && PLANS.majors) || []; HBS = HB.filter(function (t) { return (t.group || 'study') !== 'life'; }); HBL = HB.filter(function (t) { return t.group === 'life'; }); TROUBLE = HB.filter(function (t) { return t.kind === 'trouble'; }); HB.forEach(function (t) { HBID[t.id] = t; }); MJ.forEach(function (m) { MJID[m.id] = m; }); }
+function initProc() { if (!PROC) getProc(); PROC_ITEMS = (PROC && PROC.items) || []; PROC_GROUPS = (PROC && PROC.groups) || []; PROC_PROT = (PROC && PROC) || {}; PROC_ITEMS.forEach(function (p) { PROCID[p.id] = p; }); }
 
 var ROUTE = { view: 'tools', id: '' };
 var PROG_PREFIX = 'toolkit.progress.';
@@ -2226,10 +2742,11 @@ function navTo(h) {
 }
 function showView(v) {
   var map = { tools: 'main', handbook: 'view-handbook', majors: 'view-majors', tasks: 'view-tasks', process: 'view-process', free: 'view-free', box: 'view-box' };
+  var shownId = map[v] || 'main';
   Object.keys(map).forEach(function (k) {
     var n = document.getElementById(map[k]);
     if (!n) return;
-    if (k === v) { n.removeAttribute('hidden'); if (n.style) n.style.display = ''; }
+    if (k === v) { n.removeAttribute('hidden'); if (n.style) n.style.display = ''; n.classList.remove('view-fade'); void n.offsetWidth; n.classList.add('view-fade'); }
     else { n.setAttribute('hidden', ''); if (n.style) n.style.display = 'none'; }
   });
 }
@@ -2239,6 +2756,8 @@ function announce(msg) {
 }
 function route(force) {
   var r = parseHash();
+  if (typeof initPlans === 'function') initPlans();
+  if (typeof initProc === 'function') initProc();
   var same = !force && ROUTE.drawn && r.view === ROUTE.view && r.id === ROUTE.id && r.sub === ROUTE.sub && (r.q || '') === (ROUTE.q || '') && (r.ids || '') === (ROUTE.ids || '');
   ROUTE = { view: r.view, id: r.id, sub: r.sub || '', q: r.q || '', ids: r.ids || '', drawn: true };
   if (same) { renderSidePlans(); updateURL(); return; }
@@ -3412,7 +3931,7 @@ function taskMarkdown(t) {
   }
   if ((t.pitfalls || []).length) { out.push(''); out.push('## 坑'); t.pitfalls.forEach(function (x) { out.push('- ' + x); }); }
   out.push('');
-  out.push('> 来自《大学生工具清单》网页版 · ' + (t.group === 'life' ? '生活手册' : '作战手册') + ' · 免费口径与价格以官网为准');
+  out.push('> 来自《工具清单》网页版 · ' + (t.group === 'life' ? '生活手册' : '作战手册') + ' · 免费口径与价格以官网为准');
   return out.join('\n');
 }
 function exportPlanMd(t) {

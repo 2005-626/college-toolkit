@@ -193,6 +193,11 @@ node toolkit-src/build/dist/dist_check.mjs  # 22 项站点自检
 | 卡片瀑布入场 | app.css + ui-core.js | 首次 30ms stagger + hover 微浮 |
 | 视图切换过渡 | ui-plans.js | view-fade 动画 |
 | 滚动揭示 | ui-core.js | IntersectionObserver .reveal |
+| 搜索自动补全 | ui-core.js + template.html | 输入即显示 8 条匹配，上下键选择 |
+| 键盘导航 | ui-panel.js | 卡片上下键移动焦点，Enter 打开 |
+| 最近浏览 | ui-core.js | localStorage 记录最近 8 件，chip 显示 |
+| 快捷收藏栏 | ui-core.js + template.html | 底部固定栏，点击直达详情 |
+| 对比表增强 | app.css | cmp-table CSS 表格样式 |
 
 ### 功能矩阵（改进前 → 改进后）
 

@@ -665,6 +665,26 @@ function renderGrid() {
   if (!grid) return;
   clear(grid);
   var list = filtered();
+  // 搜索统计条
+  if (S.q && list.length > 0) {
+    var ssbar = E('div', 'search-stats-bar');
+    add(ssbar, document.createTextNode('搜索「'));
+    add(ssbar, E('b', null, S.q));
+    add(ssbar, document.createTextNode('」命中 '));
+    add(ssbar, E('b', null, String(list.length)));
+    add(ssbar, document.createTextNode(' 件 · 按场景：'));
+    var byCat = {};
+    list.forEach(function (it) { byCat[it.category] = (byCat[it.category] || 0) + 1; });
+    CATS.forEach(function (c) {
+      if (byCat[c.id]) {
+        var span = E('span', 'ss-cat');
+        add(span, document.createTextNode(c.em + ' '));
+        add(span, E('em', null, String(byCat[c.id])));
+        add(ssbar, span);
+      }
+    });
+    add(grid, ssbar);
+  }
   if (typeof troubleBlock === 'function') {
     var tb = troubleBlock();
     if (tb) add(grid, tb);
@@ -691,7 +711,36 @@ function renderGrid() {
   }
   list.forEach(function (it) { add(grid, cardOf(it)); });
   var empty = document.getElementById('empty');
-  if (empty) { if (list.length) empty.className = 'empty'; else empty.className = 'empty show'; }
+  if (empty) {
+    if (list.length) { empty.className = 'empty'; }
+    else {
+      empty.className = 'empty show';
+      // 空状态智能建议
+      var suggBox = empty.querySelector('.empty-sugg');
+      if (!suggBox && empty.querySelector) {
+        suggBox = document.createElement('div');
+        suggBox.className = 'empty-sugg';
+        var h4 = document.createElement('h4'); h4.textContent = '试试这些常见需求';
+        var ul = document.createElement('ul');
+        var tips = [
+          { t: '文献检索与管理', q: '文献' },
+          { t: 'PDF 处理与合并', q: 'PDF' },
+          { t: '笔记与知识管理', q: '笔记' },
+          { t: '背单词与记忆', q: '背单词' },
+          { t: 'PPT 制作与美化', q: 'PPT' },
+          { t: '时间规划与 DDL', q: '时间' },
+        ];
+        tips.forEach(function (tp) {
+          var li = document.createElement('li');
+          li.textContent = tp.t;
+          li.addEventListener('click', function () { S.q = tp.q; var qel = document.getElementById('q'); if (qel) qel.value = tp.q; S.fold = false; renderAll(); });
+          add(ul, li);
+        });
+        suggBox.appendChild(h4); suggBox.appendChild(ul);
+        empty.appendChild(suggBox);
+      }
+    }
+  }
   var sugg = document.getElementById('sugg');
   if (sugg) {
     clear(sugg);

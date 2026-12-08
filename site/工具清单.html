@@ -1021,6 +1021,41 @@ body{-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain}
 /* ===== 搜索统计 ===== */
 .search-stats{margin:0 0 8px;font-size:12px;color:var(--ink2)}
 .search-stats b{color:var(--accent)}
+
+/* ===== 搜索统计条 ===== */
+.search-stats-bar{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 10px;padding:8px 14px;border-radius:var(--r-sm);background:var(--surface2);font-size:12.5px;color:var(--ink2)}
+.search-stats-bar b{color:var(--accent)}
+.search-stats-bar .ss-cat{display:inline-flex;align-items:center;gap:4px}
+.search-stats-bar .ss-cat em{font-style:normal;font-weight:600;color:var(--ink)}
+
+/* ===== 筛选计数 badge ===== */
+.chips .chip .chip-cnt{display:inline-block;min-width:18px;padding:0 5px;margin-left:4px;border-radius:999px;background:var(--accent);color:#fff;font-size:12px;line-height:16px;text-align:center;font-weight:600}
+.chips .chip.on .chip-cnt{background:var(--accent);opacity:.9}
+
+/* ===== 空状态智能建议 ===== */
+.empty-sugg{margin-top:16px;padding:14px 16px;border-radius:var(--radius);background:var(--surface2);border:1px solid var(--line)}
+.empty-sugg h4{margin:0 0 8px;font-size:14px;color:var(--ink)}
+.empty-sugg ul{margin:0;padding-left:18px;font-size:13px;color:var(--ink2);line-height:1.8}
+.empty-sugg li{cursor:pointer}
+.empty-sugg li:hover{color:var(--accent)}
+
+/* ===== 打印增强 ===== */
+@media print{
+  .nav,.tabbar,.quickbar,.cmpbar,.scrim,.drawer,.splash,.autocomplete,.recent-bar,.search-stats-bar,.herobar,.intents,.filterbar,.statusbar,.catnote,.nfver,.boxbtn,.pwa-install,.offline-bar{display:none!important}
+  .main{display:block!important;padding:0!important}
+  .grid{display:grid!important;grid-template-columns:1fr 1fr!important;gap:8px!important}
+  .card{break-inside:avoid;box-shadow:none!important;border:1px solid #ccc!important;page-break-inside:avoid}
+  .card.ready{opacity:1!important;transform:none!important}
+  .card .foot{display:none!important}
+  .card h3{font-size:13px!important}
+  .card .pos,.card .use{font-size:12px!important}
+  body{background:#fff!important;color:#000!important}
+  a{color:#000!important;text-decoration:none!important}
+}
+
+/* ===== 移动端 tabbar 同步 ===== */
+.tabbar.on .tab{color:var(--ink2)}
+.tabbar.on .tab.on{color:var(--accent)}
 </style>
 </head>
 <body>
@@ -1863,6 +1898,26 @@ function renderGrid() {
   if (!grid) return;
   clear(grid);
   var list = filtered();
+  // 搜索统计条
+  if (S.q && list.length > 0) {
+    var ssbar = E('div', 'search-stats-bar');
+    add(ssbar, document.createTextNode('搜索「'));
+    add(ssbar, E('b', null, S.q));
+    add(ssbar, document.createTextNode('」命中 '));
+    add(ssbar, E('b', null, String(list.length)));
+    add(ssbar, document.createTextNode(' 件 · 按场景：'));
+    var byCat = {};
+    list.forEach(function (it) { byCat[it.category] = (byCat[it.category] || 0) + 1; });
+    CATS.forEach(function (c) {
+      if (byCat[c.id]) {
+        var span = E('span', 'ss-cat');
+        add(span, document.createTextNode(c.em + ' '));
+        add(span, E('em', null, String(byCat[c.id])));
+        add(ssbar, span);
+      }
+    });
+    add(grid, ssbar);
+  }
   if (typeof troubleBlock === 'function') {
     var tb = troubleBlock();
     if (tb) add(grid, tb);
@@ -1889,7 +1944,36 @@ function renderGrid() {
   }
   list.forEach(function (it) { add(grid, cardOf(it)); });
   var empty = document.getElementById('empty');
-  if (empty) { if (list.length) empty.className = 'empty'; else empty.className = 'empty show'; }
+  if (empty) {
+    if (list.length) { empty.className = 'empty'; }
+    else {
+      empty.className = 'empty show';
+      // 空状态智能建议
+      var suggBox = empty.querySelector('.empty-sugg');
+      if (!suggBox && empty.querySelector) {
+        suggBox = document.createElement('div');
+        suggBox.className = 'empty-sugg';
+        var h4 = document.createElement('h4'); h4.textContent = '试试这些常见需求';
+        var ul = document.createElement('ul');
+        var tips = [
+          { t: '文献检索与管理', q: '文献' },
+          { t: 'PDF 处理与合并', q: 'PDF' },
+          { t: '笔记与知识管理', q: '笔记' },
+          { t: '背单词与记忆', q: '背单词' },
+          { t: 'PPT 制作与美化', q: 'PPT' },
+          { t: '时间规划与 DDL', q: '时间' },
+        ];
+        tips.forEach(function (tp) {
+          var li = document.createElement('li');
+          li.textContent = tp.t;
+          li.addEventListener('click', function () { S.q = tp.q; var qel = document.getElementById('q'); if (qel) qel.value = tp.q; S.fold = false; renderAll(); });
+          add(ul, li);
+        });
+        suggBox.appendChild(h4); suggBox.appendChild(ul);
+        empty.appendChild(suggBox);
+      }
+    }
+  }
   var sugg = document.getElementById('sugg');
   if (sugg) {
     clear(sugg);

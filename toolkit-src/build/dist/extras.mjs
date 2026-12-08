@@ -51,6 +51,9 @@ fs.writeFileSync('site/dist/_headers', [
   '/favicon.svg',
   '  Cache-Control: public, max-age=604800',
   '',
+  '/sw.js',
+  '  Cache-Control: public, max-age=0, must-revalidate',
+  '',
   '/robots.txt',
   '  Cache-Control: public, max-age=3600',
   '',
@@ -86,7 +89,7 @@ const nf = [
 ].join('\n');
 fs.writeFileSync('site/dist/404.html', nf, 'utf8');
 
-['index.html', '404.html', 'favicon.svg', 'robots.txt', 'sitemap.xml', '_headers', 'assets/app.css', 'assets/app.js', 'assets/og.png'].forEach(f => {
+['index.html', '404.html', 'favicon.svg', 'robots.txt', 'sitemap.xml', '_headers', 'sw.js', 'assets/app.css', 'assets/app.js', 'assets/og.png'].forEach(f => {
   console.log(f.padEnd(18), String(fs.statSync('site/dist/' + f).size).padStart(8));
 });
 console.log('SITE', SITE);

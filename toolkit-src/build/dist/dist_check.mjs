@@ -37,7 +37,7 @@ ck('除 canonical 外无外部 link/script 引用', extTags.length === 0, extTag
 ck('og:image 指向 SITE/assets/og.png 绝对地址', /property="og:image" content="https?:\/\/[^"]+\/assets\/og\.png"/.test(idx));
 
 // 5 引用资源存在
-const refs = [...idx.matchAll(/(?:href|src)="((?!https?:)[^"#]+)"/g)].map(m => m[1]);
+const refs = [...idx.matchAll(/(?:href|src)="((?!https?:|data:)[^"#]+)"/g)].map(m => m[1]);
 const missing = refs.filter(r => !fs.existsSync('site/dist/' + r.replace(/^\//, '')));
 ck('index.html 引用的本地资源全部存在', missing.length === 0, refs.join(',') + (missing.length ? ' missing ' + missing.join(',') : ''));
 
@@ -95,6 +95,9 @@ if (!fs.existsSync(ogJsonPath)) {
 // 9 favicon
 const svg = fs.readFileSync('site/dist/favicon.svg', 'utf8');
 ck('favicon.svg 合法 SVG', /^<svg[\s\S]*<\/svg>\s*$/.test(svg.trim()), svg.length + ' B');
+
+// 10 service worker
+ck('sw.js 存在', fs.existsSync('site/dist/sw.js'), 'sw.js not found');
 
 const fails = R.filter(r => !r.pass);
 const out = { passed: R.length - fails.length, total: R.length, checks: R, cacheBust: { css: md5(css).slice(0, 8), js: md5(js).slice(0, 8) } };

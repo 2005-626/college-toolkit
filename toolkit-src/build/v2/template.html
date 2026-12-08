@@ -4,8 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FAF7F0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171614" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="工具清单">
 <meta name="description" content="工具清单：9 大场景 __COUNT__ 件工具，按设备、专业、笔记习惯与预算帮你挑出 6 件；支持搜索、筛选、收藏、分享图与并排对比，单文件离线可用。">
 <title>工具清单 · 挑工具，不是逛工具</title>
+<link rel="manifest" href="data:application/manifest+json,eyJuYW1lIjoi5bel5Y+K5piv5ZCnIiwic2hvcnRfbmFtZSI6IuW3peWPiiIsInN0YXJ0X3VybCI6Ii4iLCJkaXNwbGF5Ijoic3RhbmRhbG9uZSIsInRoZW1lX2NvbG9yIjoiI0ZBRjdGMCIsImJhY2tncm91bmRfY29sb3IiOiIjRkFGN0YwIiwiaWNvbnMiOlt7InNyYyI6ImRhdGE6aW1hZ2Uvc3ZnIiwidmVyc2lvbiI6IjEiLCJzaXplcyI6IjY0LTY0IiwidHlwZSI6ImltYWdlL3N2ZyJ9XX0=">
 <style>/*__CSS__*/</style>
 </head>
 <body>
@@ -78,7 +84,15 @@
 
       <div class="catnote" id="catnote" aria-live="polite"></div>
 
-      <section id="grid" class="grid" aria-label="工具列表"></section>
+      <section id="grid" class="grid" aria-label="工具列表">
+        <div id="skeleton" style="padding:0 4px">
+          <div class="skeleton sk-card"></div>
+          <div class="skeleton sk-card"></div>
+          <div class="skeleton sk-card"></div>
+          <div class="skeleton sk-card"></div>
+          <div class="skeleton sk-card"></div>
+        </div>
+      </section>
       <div class="empty" id="empty">
         <div class="big">🔍</div>
         <h3>这个条件下没有工具</h3>

@@ -99,6 +99,7 @@ draft/*.json ──→ build.mjs ──→ site/工具清单.html + site/tools.j
 | F6 | 补 CI/CD | `.github/workflows/ci.yml` |
 | F7 | 产品名 site → 工具清单（7 文件 11 处） | template/ui-panel/ui-plans/dist.mjs/extras.mjs/og.py |
 | F8 | .gitignore 补构建产物排除 | `.gitignore` |
+| F9 | 反查索引自动生成 | `toolkit-src/build/v2/build.mjs` + `site/selfcheck.mjs` |
 
 ---
 
@@ -120,7 +121,7 @@ draft/*.json ──→ build.mjs ──→ site/工具清单.html + site/tools.j
 | R5 | ~~dist_check.mjs 依赖 og.json 无守卫~~ | ✅ 已修 | 加 existsSync 守卫，og.py 未跑时给出明确错误而非崩溃 |
 | R6 | ~~template.html 标题/meta 全用 "site" 占位~~ | ✅ 已修 | 全局替换为「工具清单」，涉及 template/ui-panel/ui-plans/dist/extras/og 7 文件 |
 | R7 | ~~无 CI/CD~~ | ✅ 已修 | 补 .github/workflows/ci.yml（build+selfcheck+dist 三步） |
-| R8 | link.v8.json 反查索引手工维护 | ⚠️ 待处理 | 112 件基线必须覆盖，新增靠任务层兜底 |
+| R8 | ~~link.v8.json 反查索引手工维护~~ | ✅ 已修 | build.mjs 自动从手册 toolIds 扫描 index，fallback 保留手工文案；REGEN_LINKS=1 可回写 |
 
 ### 🟢 低风险 / 已知边界
 
@@ -168,6 +169,7 @@ node toolkit-src/build/dist/dist_check.mjs  # 22 项站点自检
 # 新增工具：改 draft/tools.v13.json → npm run build → npm run selfcheck
 # 改文案：同上
 # 改样式：改 build/v2/app.css → npm run build → 验证 5 档宽度无横向滚动
+# 回写反查索引：REGEN_LINKS=1 node toolkit-src/build/v2/build.mjs
 ```
 
 ---

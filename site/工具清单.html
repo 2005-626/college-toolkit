@@ -4,8 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FAF7F0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#171614" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="工具清单">
 <meta name="description" content="工具清单：9 大场景 172 件工具，按设备、专业、笔记习惯与预算帮你挑出 6 件；支持搜索、筛选、收藏、分享图与并排对比，单文件离线可用。">
 <title>工具清单 · 挑工具，不是逛工具</title>
+<link rel="manifest" href="data:application/manifest+json,eyJuYW1lIjoi5bel5Y+K5piv5ZCnIiwic2hvcnRfbmFtZSI6IuW3peWPiiIsInN0YXJ0X3VybCI6Ii4iLCJkaXNwbGF5Ijoic3RhbmRhbG9uZSIsInRoZW1lX2NvbG9yIjoiI0ZBRjdGMCIsImJhY2tncm91bmRfY29sb3IiOiIjRkFGN0YwIiwiaWNvbnMiOlt7InNyYyI6ImRhdGE6aW1hZ2Uvc3ZnIiwidmVyc2lvbiI6IjEiLCJzaXplcyI6IjY0LTY0IiwidHlwZSI6ImltYWdlL3N2ZyJ9XX0=">
 <style>/* 大学生工具清单 v2 · 视觉系统
    底色 #FAF7F0 米白 / 主文字 #1C1B1A / 次要 #6B6560 / 强调 #E4682A / 次强调 #3F5B3B / 分隔线 #E6DFD2
    标题 Georgia + Songti SC 衬线栈，正文 system-ui；8px 基准间距；卡片 14px 圆角 */
@@ -902,6 +908,39 @@ main:focus{outline:none}
 .wizitem.missing{opacity:.6;border-style:dashed}
 .wizreslotnote{margin:8px 0 0;font-size:12px;line-height:1.7;color:var(--ink2)}
 @media print{.wizitem .badge-reslot,.wizreslotnote{display:none!important}}
+
+/* ===== 触摸优化 + 无障碍 + 离线 + 骨架屏 ===== */
+button,a[href],input,select,textarea{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.card,.pill,.chips span,.intents-row button{-webkit-user-select:none;user-select:none}
+body{-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain}
+
+/* prefers-reduced-motion: 禁用动画与过渡 */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+
+/* 骨架屏 */
+.skeleton{background:linear-gradient(90deg,var(--surface2) 25%,var(--surface) 50%,var(--surface2) 75%);background-size:200% 100%;animation:skel 1.4s ease infinite;border-radius:var(--r-sm)}
+@keyframes skel{0%{background-position:200% 0}100%{background-position:-200% 0}}
+.sk-card{height:120px;border-radius:var(--radius);margin-bottom:10px}
+.sk-line{height:14px;margin:8px 0;border-radius:4px}
+.sk-line.short{width:60%}
+
+/* 离线提示条 */
+.offline-bar{position:fixed;top:0;left:0;right:0;z-index:200;background:#B91C1C;color:#fff;font-size:13px;padding:8px 16px;text-align:center;display:none}
+.offline-bar.show{display:block}
+.offline-bar a{color:#FCD34D;text-decoration:underline}
+
+/* 错误边界 */
+.error-fallback{margin:40px auto;max-width:600px;text-align:center;padding:24px;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+.error-fallback h2{color:var(--accent);margin:0 0 12px}
+.error-fallback p{color:var(--ink2);font-size:14px;line-height:1.7}
+.error-fallback button{margin-top:16px;padding:8px 20px;border:1px solid var(--accent);border-radius:var(--r-sm);background:var(--accent);color:#fff;font:inherit;font-size:14px;cursor:pointer}
+
+/* PWA install prompt */
+.pwa-install{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);z-index:150;display:flex;gap:12px;align-items:center;padding:12px 18px;border-radius:var(--radius);background:var(--surface);box-shadow:0 8px 32px rgba(0,0,0,.18);font-size:14px}
+.pwa-install button{padding:6px 16px;border-radius:var(--r-sm);border:0;background:var(--accent);color:#fff;font:inherit;font-size:13px;cursor:pointer}
+.pwa-install .dismiss{border:1px solid var(--line);background:var(--surface2);color:var(--ink2)}
 </style>
 </head>
 <body>
@@ -974,7 +1013,15 @@ main:focus{outline:none}
 
       <div class="catnote" id="catnote" aria-live="polite"></div>
 
-      <section id="grid" class="grid" aria-label="工具列表"></section>
+      <section id="grid" class="grid" aria-label="工具列表">
+        <div id="skeleton" style="padding:0 4px">
+          <div class="skeleton sk-card"></div>
+          <div class="skeleton sk-card"></div>
+          <div class="skeleton sk-card"></div>
+          <div class="skeleton sk-card"></div>
+          <div class="skeleton sk-card"></div>
+        </div>
+      </section>
       <div class="empty" id="empty">
         <div class="big">🔍</div>
         <h3>这个条件下没有工具</h3>
@@ -1060,6 +1107,69 @@ main:focus{outline:none}
 <script id="proc" type="application/json">{"version":"13","updated":"2026-12-07","disclaimer":"以下流程为通用骨架，各校规定不同，一律以本校规定为准；具体时间、材料与窗口以本校学生手册和院系通知为准。","pageTitle":"校园办事流程","pageIntro":"什么时候办、找谁办、带什么、别踩哪个坑。","emptyText":"没找到这件事，换个说法再搜，比如「保研」「三方」「宿舍」。","searchPlaceholder":"搜一件事，如「保研」「三方」「宿舍」","noticeLines":["时间窗先记死：报名、确认、提交各有截止，错过多数不能补。","材料一次备齐：证件、成绩单、盖章件先复印扫描，别到窗口才发现少一张。","找对人：先看通知落款是哪个部门，再决定去教务处、资助中心还是后勤；跨部门的事从学院辅导员入手最快。","过程留痕：回执、单号、邮件和聊天记录都存好，出问题才说得清。"],"groups":[{"id":"study","name":"学业","icon":"📚","intro":"注册、选课、毕业，一条线走完才不慌。"},{"id":"career","name":"就业与身份","icon":"💼","intro":"从实习到档案，毕业前的手续都在这。"},{"id":"money","name":"钱","icon":"💰","intro":"奖助贷勤四条路，先看资格再看流程。"},{"id":"org","name":"组织","icon":"🏛️","intro":"入党、社团、军训体测，跟组织打交道。"},{"id":"life","name":"生活","icon":"🏠","intro":"卡、水电、宿舍、校医院，日子过得下去。"}],"items":[{"id":"proc-xuanke","group":"study","title":"选课与抢课","kw":["选课","抢课","补退选"],"when":"学期末预选下学期课程，开学前两周补退选；错过预选只剩冷门时段。","who":"教务处选课管理、学院教务办、任课教师","where":"本校教务系统选课模块、本专业培养方案","what":["培养方案与已修学分清单","课表与先修课要求","跨院选修审批表（如需要）"],"pitfalls":["只看课名不看考核方式，选到全勤加闭卷的课","必修限选任选学分混淆，毕业前才发现不够","补退选截止后退课，常按旷考或挂科处理"],"confidence":"low"},{"id":"proc-chongxiu","group":"study","title":"重修、辅修与转专业","kw":["重修","辅修","双学位","转专业","清考"],"when":"重修随开学或补考后报名；辅修与转专业多在大一至大二，转专业常只开一次。","who":"教务处学籍科、学院教务办、辅修开设学院","where":"本校学籍管理规定、转专业与辅修办法","what":["申请表（本人签字、学院意见）","成绩单与排名","无违纪处分证明","转专业考核通知与准备材料"],"pitfalls":["转专业后不办课程认定，已修学分等于白修","重修成绩是否覆盖原成绩各校不同，会影响评优","双学位与主修同名课程通常不能重复计学分"],"confidence":"low"},{"id":"proc-baoyan","group":"study","title":"保研（推免）","kw":["保研","推免","夏令营","九推","预推免"],"when":"大三下开始准备，夏令营多在暑期，9 至 10 月推免系统填报；别只盯夏令营漏了预推免。","who":"学院教务办、本科生院、研究生院招生办","where":"本校推免办法；研招网（yz.chsi.com.cn）","what":["成绩单（教务处盖章）","学院盖章的成绩排名证明","英语成绩与科研成果材料","个人陈述、简历与推荐信"],"pitfalls":["排名口径各院不同，务必用学院盖章的官方排名","公示期内有异议要及时申诉，过期不再受理","系统确认有时限，多个 offer 只能选一个"],"confidence":"high"},{"id":"proc-kaoyan","group":"study","title":"考研报名与复试","kw":["考研","复试","调剂","联系导师"],"when":"大四上 9 月预报名、10 月正式报名、11 月网上确认、12 月初试；次年 3 至 4 月复试调剂。","who":"目标院校研招办、报考点、本校教务或就业部门","where":"研招网（yz.chsi.com.cn）、目标院校研究生院","what":["身份证、学生证或毕业证学位证","学信网学籍或学历验证报告","报考点要求的户籍或工作证明","专项计划材料（如适用）"],"pitfalls":["招生单位、报考点、考试方式报名后不能改","报考点有属地限制，选错会被驳回","网上确认材料不合格要重传，逾期算放弃"],"confidence":"high"},{"id":"proc-jiaohuan","group":"study","title":"交换与留学申请","kw":["交换","交换生","留学","雅思","托福","GRE"],"when":"校级交换提前一学期到一年报名；自费留学提前一年到一年半准备语言和材料。","who":"国际交流处、港澳台办、学院外事秘书","where":"本校国际交流处公告、国家留学网、目标院校官网","what":["中英文成绩单与在读证明","语言成绩（注意有效期）","推荐信、个人陈述与课程对接表","有效护照与体检疫苗记录"],"pitfalls":["课程对接表没签字，回国学分不认可能延毕","语言成绩过期要重考，别掐着有效期申请","护照剩余有效期不足，签证办不下来"],"confidence":"medium"},{"id":"proc-lunwen","group":"study","title":"论文开题、查重与答辩","kw":["查重","开题","论文"],"when":"本科开题多在大三下至大四上，研究生入学一年内；查重在答辩前一两个月。","who":"学院教务办、研究生院培养办、导师、图书馆","where":"本校毕业论文管理办法、研究生院通知、图书馆查重服务","what":["开题报告（含文献综述与进度）","任务书（导师签字）","按学校格式排版的论文全文","学校指定系统的查重报告"],"pitfalls":["用非学校指定系统查重，结果学校不认","复制比与 AIGC 检测要求各校不同，先查规定","提交查重的版本与最终版不一致会作废"],"confidence":"low"},{"id":"proc-biye","group":"study","title":"毕业答辩与学位申请","kw":["答辩","学位","毕业"],"when":"答辩多在毕业学年春季，学位申请紧随其后；批次与材料以学院通知为准。","who":"学院教务办、研究生院学位办、导师、答辩秘书","where":"本校学位授予细则、学院答辩安排通知","what":["答辩申请表与学位申请书","论文定稿与查重报告","答辩 PPT 与答辩记录表","成绩单与学分完成证明"],"pitfalls":["学分或必修环节没修完，不能进答辩流程","答辩后修改稿没按时提交，学位审核会被卡","学位材料漏签字盖章，来回补办很费时"],"confidence":"low"},{"id":"proc-shixi","group":"career","title":"实习证明与实习协议","kw":["实习","实习证明","实习协议"],"when":"实习结束前向单位申请证明；实习协议在入职前签，别等结束再补。","who":"单位 HR、学院就业辅导员、就业指导中心","where":"本校就业信息网、学院实习管理办法","what":["实习协议（写明岗位与起止时间）","实习证明（单位公章）","实习周报或总结","单位联系人信息（备查）"],"pitfalls":["证明只写实习不写岗位时长，复试求职没说服力","协议不看补贴与保险条款，出事难维权","学校实习鉴定表漏盖章，返校要重跑"],"confidence":"medium"},{"id":"proc-sanfang","group":"career","title":"三方协议与去向登记","kw":["三方","就业协议","offer","群面","无领导小组"],"when":"秋招 9 至 12 月、春招 3 至 5 月签约；毕业当年上半年完成去向登记。","who":"就业指导中心、学院就业辅导员、单位 HR","where":"本校就业信息网、国家大学生就业服务平台（ncss.cn）","what":["三方协议（单位盖章）","录用通知或接收函","身份证与学生证","毁约时的解约函（如换签）"],"pitfalls":["三方含违约金条款，签前看清解约条件","毁约要原单位解约函并经学校同意，私下换签无效","去向登记漏填错填，会影响档案转递"],"confidence":"medium"},{"id":"proc-laodong","group":"career","title":"试用期、五险一金与个税","kw":["试用期","五险一金","公积金","社保","个税","违约金","劳动合同"],"when":"入职一个月内签合同并参保，试用期算在合同期内。","who":"单位 HR、社保与公积金中心、税务","where":"劳动合同、社保与公积金查询渠道","what":["劳动合同（写清薪酬）","社保与公积金缴费记录","个税 App 专项附加扣除","工资条与考勤记录"],"pitfalls":["试用期也得上社保，不缴可投诉","口头承诺不算数，写进合同才有效","试用期最长不得超过法定上限"],"confidence":"high"},{"id":"proc-baodao","group":"career","title":"就业报到手续与档案","kw":["档案","报到证","就业报到"],"when":"毕业当年上半年确定去向，离校前办完档案转递地址登记。","who":"就业指导中心、学校档案馆或学生处、辅导员","where":"本校就业网、档案馆、学信档案（my.chsi.com.cn）","what":["就业协议或劳动合同","档案接收单位全称与地址","升学录取通知书（转档用）","身份证与毕业证学位证"],"pitfalls":["档案不能自己拿在手里，必须学校统一转递","接收地址写错会被退回，重新转递耗时数月","报到证多数地方已不再签发，以本校与人社口径为准"],"confidence":"low"},{"id":"proc-hukou","group":"career","title":"户口迁移","kw":["户口","迁户口","户籍"],"when":"新生入学可自愿迁入；毕业时按去向迁出，迁移证有有效期。","who":"学校保卫处户籍科、当地派出所、辅导员","where":"本校新生入学须知、保卫处户籍办理通知","what":["户口迁移证（原籍派出所开具）","录取通知书或就业协议","身份证与证件照","迁入地准迁证明（如需要）"],"pitfalls":["入学不迁户口，毕业时再想迁通常办不了","迁出农村户籍后想迁回很困难，谨慎决定","迁移证过期要回原籍重开，别拖到入职前"],"confidence":"low"},{"id":"proc-juzhu","group":"career","title":"居住证、落户与学历认证","kw":["居住证","落户","学历认证","学信网","户口本"],"when":"毕业落户与学历认证在离校前办，居住证在异地租房后尽早办。","who":"就业指导中心、当地公安户政、学信网","where":"学信档案（my.chsi.com.cn）、当地户政窗口","what":["身份证与户口本","毕业证与学位证","劳动合同或社保记录","居住地址与房东材料"],"pitfalls":["多数城市居住证要社保或就读连续记录","学历认证只在学信网办，别找代办","落户材料以当地公安口径为准"],"confidence":"high"},{"id":"proc-zhengshen","group":"career","title":"政审与无犯罪记录","kw":["政审","无犯罪记录","证明"],"when":"考研复试、考公政审、入党与部分实习入职前办；提前一两周申请。","who":"学院党委或辅导员、保卫处、户籍地派出所","where":"本校政审表领取渠道、户籍地公安线上或窗口","what":["政审表（按要求盖章）","无犯罪记录证明申请材料","身份证与户口簿","单位或学校的调函（如需要）"],"pitfalls":["政审表盖章顺序错，来回跑学院与保卫处","无犯罪记录证明一般要在户籍地办，异地先问清","材料有效期短，别提前太久办到过期"],"confidence":"low"},{"id":"proc-jiangxuejin","group":"money","title":"奖学金与评奖评优","kw":["奖学金","评优","综测"],"when":"每学年秋季评定，评优与综合测评通常在学年末或开学初。","who":"学生处或资助中心、学院辅导员、班级评议小组","where":"本校学生手册、学院评奖评优通知","what":["学年成绩单与排名","综合测评表与加分材料","获奖证书与科研成果证明","申请表（本人签字）"],"pitfalls":["加分材料过期不候，证书要提前复印","部分奖项互斥，申报前看清能不能兼得","公示期有异议要书面提出，过期不补"],"confidence":"medium"},{"id":"proc-zhuxuejin","group":"money","title":"助学金与困难认定","kw":["助学金","困难认定","绿色通道"],"when":"困难认定多在开学初，助学金按学年评定；没认定就申请不了。","who":"学生资助管理中心、学院辅导员、班级认定小组","where":"本校资助中心通知、全国学生资助政策（xszz.edu.cn）","what":["家庭经济困难认定申请表","相关证明材料或承诺书","成绩单与在校表现材料","本人银行卡信息"],"pitfalls":["以为开个证明就行，认定要走班级评议与公示","材料造假会被取消资格并记入诚信记录","认定结果每年复核，情况变化要及时更新"],"confidence":"medium"},{"id":"proc-daikuan","group":"money","title":"助学贷款","kw":["助学贷款","生源地贷款","贷款"],"when":"生源地贷款暑假回户籍地办，校园地贷款开学后经学校办；错过集中期要等下一年。","who":"生源地县级资助部门、学校资助中心、财务处","where":"国家助学贷款入口（zwfw.moe.gov.cn）","what":["录取通知书或学生证","共同借款人身份材料","家庭经济困难认定材料","本人与共同借款人银行卡"],"pitfalls":["生源地与校园地贷款只能选一种，重复申请会被拒","毕业后按合同还本付息，逾期上征信","续贷要每年确认，忘了确认可能断贷"],"confidence":"high"},{"id":"proc-qingong","group":"money","title":"勤工俭学与志愿时长","kw":["勤工俭学","志愿时长","第二课堂"],"when":"勤工岗位开学初申请；志愿时长按学年累计，评优前会核查。","who":"校团委、资助中心、学院分团委、青志协","where":"本校勤工助学系统、团委志愿系统与学院通知","what":["勤工岗位申请表与课表","志愿活动签到与签退记录","服务证明（主办方盖章）","时长截图（申诉或补录用）"],"pitfalls":["活动没在系统签到签退，时长不予认定","校外志愿要学校认可的组织才计时长","时长提前攒，毕业前集中补来不及"],"confidence":"low"},{"id":"proc-rudang","group":"org","title":"入党","kw":["入党","积极分子","预备党员"],"when":"大一即可递交申请书；申请到转正常跨两三年，毕业前几个月一般不再发展。","who":"学院党委、学生党支部、辅导员（培养联系人）","where":"学院党委与学生党支部、本校发展党员工作细则","what":["入党申请书（一般手写）","按季度提交的思想汇报","党课培训结业证明","政审与团组织推优材料"],"pitfalls":["思想汇报断档会影响培养考察记录","材料代写或补签会被退回重来","升学和就业要转组织关系，别拖过半年"],"confidence":"low"},{"id":"proc-tuan","group":"org","title":"团员与党员组织关系转接","kw":["团员","团组织关系","党员","转正","组织关系"],"when":"毕业或升学离校前一个月办转接，新生入学一个月内接收。","who":"校团委、学院团委、党委组织部","where":"本校团委与智慧团建系统、学院党委","what":["团员证与转接介绍信","智慧团建系统账号","接收单位团组织全称","党员档案与介绍信"],"pitfalls":["团关系走智慧团建线上转，档案另走一条线，两件都要办","连续六个月不交团费、不过组织生活，可能按自行脱团处理","介绍信抬头写错要回原单位重开"],"confidence":"medium"},{"id":"proc-shetuan","group":"org","title":"学生会、社团与班委","kw":["学生会","学生会面试","自我介绍","班委","社团"],"when":"开学一个月内集中招新，班委与学生会竞选多在开学两周内。","who":"校团委、社团联合会、学院学生会与辅导员","where":"校团委与社团联合会公告、学院通知群","what":["报名表与个人简介","面试准备（作品或经历）","会费缴纳凭证（如收取）","任职证明或聘书（留任时开）"],"pitfalls":["会费与买装备要分清，强制高额收费可反映","同时进多个组织容易冲突，选一两个深耕","评优看学生工作经历的，记得留任职证明"],"confidence":"low"},{"id":"proc-tice","group":"org","title":"军训与体测","kw":["军训","体测","免测"],"when":"军训多在大一开学前两周；体测每学年一次，毕业年级还有毕业体测。","who":"体育部、武装部或学工部、校医院","where":"本校体育部体测通知、武装部军训安排","what":["入学体检表","免测申请与医院证明（伤病）","运动服与运动鞋","身份证或学生卡"],"pitfalls":["免测要提前申请附医院证明，事后补办不受理","体测不及格要补测，补测安排看体育部通知","有既往病史军训前要报备，别硬撑"],"confidence":"low"},{"id":"proc-shijian","group":"org","title":"社会实践、志愿与竞赛","kw":["社会实践","三下乡","支教","义工","志愿","挑战杯","大创","蓝桥杯","ACM","竞赛"],"when":"暑期实践与三下乡春季报名；竞赛按主办方通知，多在上半年。","who":"校团委、学院实践部、竞赛指导教师","where":"校团委实践与志愿系统、竞赛通知","what":["实践立项书与安全承诺","团队名单与指导教师","竞赛报名表与作品说明","盖章的服务或获奖证明"],"pitfalls":["大创与挑战杯认定口径各校不同","实践没立项，回来可能不认学分","志愿时长要在系统签到才算"],"confidence":"low"},{"id":"proc-xiaoyuanka","group":"life","title":"校园卡、水卡与饭卡","kw":["校园卡","水卡","饭卡","一卡通"],"when":"报到时领取或线上开通；丢失先挂失再补办，毕业前退卡退余额。","who":"后勤或一卡通中心、信息中心、财务处","where":"本校一卡通服务点、迎新系统与后勤通知","what":["身份证与学生证","校园卡（报到时发放）","绑定银行卡（充值用）","补办申请表（丢卡时）"],"pitfalls":["初始密码不改，丢卡容易被人刷","水卡与饭卡不通用，别充错账户","毕业不退卡，押金与余额可能取不回"],"confidence":"low"},{"id":"proc-sushe","group":"life","title":"宿舍报修、矛盾与调宿舍","kw":["报修","调宿舍","宿舍矛盾"],"when":"报修随时可提；调宿先沟通再申请，别私下换。","who":"宿管、后勤维修、辅导员、学工与公寓管理","where":"后勤报修系统、公寓通知；热水、洗衣、晾晒归后勤管","what":["报修单（楼栋房间与故障描述）","故障照片或视频","调宿申请表与理由说明","调解记录（矛盾时）"],"pitfalls":["只口头说，报修没单号就没人跟","宿舍矛盾先室友沟通，再宿管和辅导员，最后学院","私下换宿不报备，查寝与门禁都会出问题"],"confidence":"low"},{"id":"proc-duandian","group":"life","title":"断电、晚归与门禁","kw":["断电","晚归","门禁"],"when":"熄灯断电按楼栋规定；晚归要提前在宿管处登记，别等锁门。","who":"宿管、公寓管理中心、学院辅导员","where":"本校宿舍管理规定、楼栋公告与宿管值班点","what":["学生证或校园卡（核验身份）","晚归登记表（宿管处填）","请假条（外出过夜时）","临时门禁授权申请（如需要）"],"pitfalls":["断电前不存作业，第二天早八交不上","频繁晚归会进班级考勤，影响评优","门禁刷不开先查消磁，别硬刷或跟门较劲"],"confidence":"low"},{"id":"proc-xiaoyiyuan","group":"life","title":"校医院、体检与心理测评","kw":["校医院","体检","心理测评","社恐"],"when":"新生体检按学院通知集中去；平时看病先校医院首诊，外转要开单。","who":"校医院、学院辅导员、学校心理咨询中心","where":"本校校医院通知、学生医保与转诊规定","what":["身份证与校园卡","医保卡或电子医保凭证","转诊单（需外转时）","发票与病历（报销用）"],"pitfalls":["不去校医院首诊直接外转，报销可能不认","心理普查是常规筛查不是有病，结果一般不公开","社恐、情绪低落都可以约校心理中心，免费保密，不必硬扛"],"confidence":"medium"},{"id":"proc-jiankang","group":"life","title":"健康证、体检报告与献血","kw":["健康证","体检报告","疫苗","献血","校医院体检"],"when":"健康证按岗位要求办、有效期一年；入学体检按学院通知。","who":"校医院、指定体检机构、疾控中心","where":"本校校医院、当地疾控或指定体检点","what":["身份证与一寸照片","岗位要求的体检项目单","既往体检报告与疫苗记录","献血证（如已献血）"],"pitfalls":["健康证有效期一年，过期要重办","岗位指定机构，别自己随便找","献血有间隔期，别为加分硬上"],"confidence":"medium"},{"id":"proc-kuaidi","group":"life","title":"快递、外卖柜与驿站","kw":["快递","外卖柜","驿站"],"when":"到件当天取；超时会被退回或转驿站，外卖放柜后尽快取。","who":"学校后勤、快递驿站、外卖柜管理方","where":"驿站与外卖柜现场公告、后勤通知","what":["取件码或手机号","校园卡或身份证（大件核验）","小推车（大件自取）","退货单号（寄回时）"],"pitfalls":["不看取件码乱翻货架，越找越乱","外卖放地上或门口，丢了很难追责","代取要留凭证，别把取件码随手发群里"],"confidence":"low"},{"id":"proc-baodao-xin","group":"life","title":"银行卡、手机卡与开学报到","kw":["银行卡","手机卡","流量","报到"],"when":"报到按通知书日期；银行卡与手机卡在报到前后办，别信校门口代理。","who":"财务处、学生处、校内运营商营业厅","where":"本校迎新系统、录取通知书与财务缴费通知","what":["录取通知书与身份证","本人银行卡（学费代扣用）","手机卡、校园套餐与流量说明","党团关系与档案材料（如需）"],"pitfalls":["代扣卡没激活或余额不足，缴费失败影响注册","校门口代理卡合约不清，注销难","线上预报到没填，现场排队很久"],"confidence":"medium"},{"id":"proc-fangpian","group":"life","title":"校园贷、传销与网络安全","kw":["校园贷","传销","网络安全","密码管理","双因素","刷单","兼职诈骗"],"when":"遇到要先交钱、先扫码、先转账的，当场停手。","who":"校保卫处、辅导员、当地公安反诈","where":"校保卫处与辅导员、国家反诈中心","what":["可疑链接与聊天记录截图","转账与扫码凭证","对方账号与联系方式","报警回执（如已报警）"],"pitfalls":["先不转账、先不扫码、先不点链接，再打官方客服核","校园贷一律走银行与资助中心","刷单返利是骗局，别垫钱"],"confidence":"medium"}]}</script>
 <script>(function(){
 "use strict";
+// ---------- 错误边界 + 离线检测 ----------
+window.addEventListener('error', function (e) {
+  var grid = document.getElementById('grid');
+  if (grid && !document.body.getAttribute('data-ready')) {
+    var fb = document.createElement('div');
+    fb.className = 'error-fallback';
+    var h2 = document.createElement('h2'); h2.textContent = '页面加载出错';
+    var p = document.createElement('p'); p.textContent = '数据解析或渲染时遇到问题。请刷新重试，或检查浏览器控制台获取详情。';
+    var btn = document.createElement('button'); btn.textContent = '刷新页面';
+    btn.onclick = function () { location.reload(); };
+    fb.appendChild(h2); fb.appendChild(p); fb.appendChild(btn);
+    while (grid.firstChild) grid.removeChild(grid.firstChild);
+    grid.appendChild(fb);
+  }
+});
+window.addEventListener('unhandledrejection', function (e) {
+  if (typeof console !== 'undefined') console.warn('Unhandled rejection:', e.reason);
+});
+function setupOffline() {
+  var bar = document.createElement('div');
+  bar.className = 'offline-bar';
+  bar.textContent = '⚠ 当前处于离线状态 · 数据来自本地缓存，功能正常可用';
+  document.body.appendChild(bar);
+  function update() {
+    if (!navigator.onLine) bar.classList.add('show');
+    else bar.classList.remove('show');
+  }
+  window.addEventListener('online', update);
+  window.addEventListener('offline', update);
+  update();
+}
+setupOffline();
+
+// ---------- PWA 安装提示 ----------
+var pwaDeferred = null;
+function setupPWAInstall() {
+  if (!('serviceWorker' in navigator) && !('BeforeInstallPromptEvent' in window)) return;
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault();
+    pwaDeferred = e;
+    if (document.querySelector('.pwa-install')) return;
+    var bar = document.createElement('div');
+    bar.className = 'pwa-install';
+    var sp = document.createElement('span'); sp.textContent = '安装到桌面，离线可用';
+    var ok = document.createElement('button'); ok.id = 'pwa-ok'; ok.textContent = '安装';
+    var no = document.createElement('button'); no.id = 'pwa-no'; no.className = 'dismiss'; no.textContent = '以后再说';
+    bar.appendChild(sp); bar.appendChild(ok); bar.appendChild(no);
+    document.body.appendChild(bar);
+    document.getElementById('pwa-ok').onclick = function () {
+      if (!pwaDeferred) return;
+      pwaDeferred.prompt();
+      pwaDeferred.userChoice.then(function () { bar.remove(); pwaDeferred = null; });
+    };
+    document.getElementById('pwa-no').onclick = function () { bar.remove(); };
+  });
+  // Service Worker 注册（仅 http/https 环境，单文件本地打开跳过）
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js').catch(function () {});
+    });
+  }
+}
+
 // ---------- 数据与常量 ----------
 var DATA = JSON.parse(document.getElementById('data').textContent);
 var META = JSON.parse(document.getElementById('meta').textContent);
@@ -3136,6 +3246,11 @@ function boot() {
   if (typeof route === 'function') route(true);
   if (openId) openDrawer(openId, true);
   document.body.setAttribute('data-ready', '1');
+  // 移除骨架屏
+  var sk = document.getElementById('skeleton');
+  if (sk && sk.parentNode) sk.parentNode.removeChild(sk);
+  // PWA 安装提示
+  setupPWAInstall();
   window.__tk = {
     state: S, items: ITEMS, byId: BYID, data: DATA, links: LINKS,
     openDrawer: openDrawer, closeDrawer: closeDrawer, closeAll: closeAll,

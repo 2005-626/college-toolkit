@@ -758,6 +758,11 @@ function boot() {
   if (typeof route === 'function') route(true);
   if (openId) openDrawer(openId, true);
   document.body.setAttribute('data-ready', '1');
+  // 移除骨架屏
+  var sk = document.getElementById('skeleton');
+  if (sk && sk.parentNode) sk.parentNode.removeChild(sk);
+  // PWA 安装提示
+  setupPWAInstall();
   window.__tk = {
     state: S, items: ITEMS, byId: BYID, data: DATA, links: LINKS,
     openDrawer: openDrawer, closeDrawer: closeDrawer, closeAll: closeAll,

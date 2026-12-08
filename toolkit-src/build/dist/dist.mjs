@@ -1,6 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const SRC = 'site/工具清单.html';
 const OUT = 'site/dist';
 const SITE = process.env.SITE_URL || 'https://toolkit.example.com';
@@ -64,6 +66,7 @@ out = out.replace(/\n\n+<\/head>/, '\n</head>');
 fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
 fs.writeFileSync(path.join(OUT, 'assets/app.css'), css, 'utf8');
 fs.writeFileSync(path.join(OUT, 'assets/app.js'), js, 'utf8');
+fs.writeFileSync(path.join(OUT, 'sw.js'), fs.readFileSync(path.join(__dirname, 'sw.js'), 'utf8'), 'utf8');
 fs.writeFileSync(path.join(OUT, 'index.html'), out, 'utf8');
 
 // 结构等同性：body 部分除脚本外必须与单文件版逐字节一致

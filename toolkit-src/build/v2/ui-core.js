@@ -1,3 +1,66 @@
+// ---------- 错误边界 + 离线检测 ----------
+window.addEventListener('error', function (e) {
+  var grid = document.getElementById('grid');
+  if (grid && !document.body.getAttribute('data-ready')) {
+    var fb = document.createElement('div');
+    fb.className = 'error-fallback';
+    var h2 = document.createElement('h2'); h2.textContent = '页面加载出错';
+    var p = document.createElement('p'); p.textContent = '数据解析或渲染时遇到问题。请刷新重试，或检查浏览器控制台获取详情。';
+    var btn = document.createElement('button'); btn.textContent = '刷新页面';
+    btn.onclick = function () { location.reload(); };
+    fb.appendChild(h2); fb.appendChild(p); fb.appendChild(btn);
+    while (grid.firstChild) grid.removeChild(grid.firstChild);
+    grid.appendChild(fb);
+  }
+});
+window.addEventListener('unhandledrejection', function (e) {
+  if (typeof console !== 'undefined') console.warn('Unhandled rejection:', e.reason);
+});
+function setupOffline() {
+  var bar = document.createElement('div');
+  bar.className = 'offline-bar';
+  bar.textContent = '⚠ 当前处于离线状态 · 数据来自本地缓存，功能正常可用';
+  document.body.appendChild(bar);
+  function update() {
+    if (!navigator.onLine) bar.classList.add('show');
+    else bar.classList.remove('show');
+  }
+  window.addEventListener('online', update);
+  window.addEventListener('offline', update);
+  update();
+}
+setupOffline();
+
+// ---------- PWA 安装提示 ----------
+var pwaDeferred = null;
+function setupPWAInstall() {
+  if (!('serviceWorker' in navigator) && !('BeforeInstallPromptEvent' in window)) return;
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault();
+    pwaDeferred = e;
+    if (document.querySelector('.pwa-install')) return;
+    var bar = document.createElement('div');
+    bar.className = 'pwa-install';
+    var sp = document.createElement('span'); sp.textContent = '安装到桌面，离线可用';
+    var ok = document.createElement('button'); ok.id = 'pwa-ok'; ok.textContent = '安装';
+    var no = document.createElement('button'); no.id = 'pwa-no'; no.className = 'dismiss'; no.textContent = '以后再说';
+    bar.appendChild(sp); bar.appendChild(ok); bar.appendChild(no);
+    document.body.appendChild(bar);
+    document.getElementById('pwa-ok').onclick = function () {
+      if (!pwaDeferred) return;
+      pwaDeferred.prompt();
+      pwaDeferred.userChoice.then(function () { bar.remove(); pwaDeferred = null; });
+    };
+    document.getElementById('pwa-no').onclick = function () { bar.remove(); };
+  });
+  // Service Worker 注册（仅 http/https 环境，单文件本地打开跳过）
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js').catch(function () {});
+    });
+  }
+}
+
 // ---------- 数据与常量 ----------
 var DATA = JSON.parse(document.getElementById('data').textContent);
 var META = JSON.parse(document.getElementById('meta').textContent);

@@ -250,7 +250,7 @@
   },
   {
    "id": "quark-scanner",
-   "url": "https://quark.cn",
+   "url": "https://scan.quark.cn",
    "verdict": "ok",
    "checkedAt": "2026-12-07"
   },
@@ -358,7 +358,7 @@
   },
   {
    "id": "lepao",
-   "url": "https://www.lptiyu.com",
+   "url": "https://www.lepau.com",
    "verdict": "ok",
    "checkedAt": "2026-12-07"
   },

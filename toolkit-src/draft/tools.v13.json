@@ -4253,7 +4253,7 @@
    ],
    "pitfall": "拍歪了不重拍，OCR 全成乱码",
    "siteStatus": "ok",
-   "site": "https://quark.cn",
+   "site": "https://scan.quark.cn",
    "checkedAt": "2026-12-06"
   },
   {
@@ -5996,7 +5996,7 @@
    ],
    "pitfall": "代跑被查，体育成绩直接作废",
    "siteStatus": "ok",
-   "site": "https://www.lptiyu.com",
+   "site": "https://www.lepau.com",
    "checkedAt": "2026-12-06"
   },
   {
@@ -7033,7 +7033,7 @@
    "pitfall": "接龙里直接收班费，没有凭证也难对账",
    "siteStatus": "ok",
    "checkedAt": "2026-12-07",
-   "site": "https://jielong.com"
+   "site": "https://www.jielong.com"
   },
   {
    "id": "flowus",

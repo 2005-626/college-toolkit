@@ -115,32 +115,60 @@ MJ.forEach(m => {
   mjIds.add(m.id);
   (m.mustHave || []).forEach(x => { if (!byId[x.toolId]) problems.push('majors ' + m.id + ' 引用不存在的工具 ' + x.toolId); });
 });
-// 卡片反查自检：每件工具（v7 共 112 件）必须都有「出现在哪条手册」或「什么时候用」一句
-const LK_INDEX = link.index || {};
-const LK_FB = link.fallbackNote || link.fallback || {};
+// 卡片反查：index 从手册数据自动生成（真引用），fallback 保留手工文案
 const hbTitle = {};
 HB.forEach(t => { hbTitle[t.id] = t.title; });
 const hbSteps = {};
 HB.forEach(t => { hbSteps[t.id] = (t.steps || []).length; });
-Object.keys(LK_INDEX).forEach(tid => {
-  if (!byId[tid]) problems.push('links.index 指向不存在的工具 ' + tid);
-  const arr = LK_INDEX[tid];
-  if (!Array.isArray(arr) || !arr.length) problems.push('links.index ' + tid + ' 为空');
-  (arr || []).forEach((e, i) => {
-    const tag = 'links.index ' + tid + '[' + i + '] ' + e.planId + '/' + e.stepNo;
-    if (!hbTitle[e.planId]) problems.push(tag + ' 指向不存在的手册 ' + e.planId);
-    if (!e.stepTitle || !String(e.stepTitle).trim()) problems.push(tag + ' 缺 stepTitle');
-    const n = hbSteps[e.planId];
-    if (n !== undefined && !(Number(e.stepNo) >= 1 && Number(e.stepNo) <= n)) problems.push(tag + ' stepNo 越界 1..' + n);
+
+// ★ 自动生成 index：扫描每条手册步骤的 toolIds
+const AUTO_INDEX = {};
+HB.forEach(t => {
+  (t.steps || []).forEach((s, i) => {
+    (s.toolIds || []).forEach(id => {
+      if (!byId[id]) return; // 已在上面报过
+      if (!AUTO_INDEX[id]) AUTO_INDEX[id] = [];
+      AUTO_INDEX[id].push({ planId: t.id, stepNo: i + 1, stepTitle: (s.do || s.title || s.t || ''), day: s.day || '' });
+    });
   });
 });
-Object.keys(LK_FB).forEach(tid => { if (!byId[tid]) problems.push('links.fallback 指向不存在的工具 ' + tid); });
-const newIds = new Set(items.filter(it => !baseById[it.id]).map(it => it.id));
-// 反查只要求覆盖 112 件基线工具；新增 8 件由任务层「能做」兜底
+
+// ★ fallback：未被任何手册引用的工具，保留 link.v8.json 里的手工文案
+const manualIndex = link.index || {};
+const manualFB = link.fallbackNote || link.fallback || {};
+const AUTO_FB = {};
+items.forEach(it => {
+  if (!AUTO_INDEX[it.id] && manualFB[it.id]) AUTO_FB[it.id] = manualFB[it.id];
+});
+
+// 校验：自动 index 与手工 index 对比（只报告差异，不阻断）
+const manualOnly = Object.keys(manualIndex).filter(tid => !AUTO_INDEX[tid]);
+const autoOnly = Object.keys(AUTO_INDEX).filter(tid => !manualIndex[tid]);
+if (manualOnly.length) problems.push('links.index 手工有但自动生成无（手册未引用）：' + manualOnly.join(','));
+if (autoOnly.length) problems.push('links.index 自动生成有但手工无（新增引用未同步）：' + autoOnly.join(','));
+
+const LK_INDEX = AUTO_INDEX;
+const LK_FB = AUTO_FB;
+
+// 校验：基线 112 件必须全覆盖
 const uncovered = items.filter(it => baseById[it.id] && !(LK_INDEX[it.id] || LK_FB[it.id])).map(it => it.id);
 if (uncovered.length) problems.push('links 未覆盖 ' + uncovered.length + ' 件：' + uncovered.join(','));
 const both = items.filter(it => LK_INDEX[it.id] && LK_FB[it.id]).map(it => it.id);
 if (both.length) problems.push('links 同时有 index 与 fallback：' + both.join(','));
+
+// ★ REGEN_LINKS=1 时回写自动生成的 link 文件
+if (process.env.REGEN_LINKS === '1') {
+  const regen = {
+    version: (link.version || 8) + 1,
+    generatedAt: new Date().toISOString().slice(0, 10),
+    source: 'build.mjs 自动生成（index 从手册 toolIds 扫描，fallback 保留手工文案）',
+    rule: '真引用优先：凡被任一手册步骤引用的工具进 index；未被引用的才留 fallbackNote',
+    index: LK_INDEX,
+    fallbackNote: LK_FB,
+  };
+  fs.writeFileSync(LINK_SRC, JSON.stringify(regen, null, 1), 'utf8');
+  console.log('REGEN_LINKS: 已回写 ' + LINK_SRC + ' (index ' + Object.keys(LK_INDEX).length + ' · fallback ' + Object.keys(LK_FB).length + ')');
+}
 
 // 112 件基线逐字段一致（白名单：site / siteStatus / siteNote 允许变化；checkedAt 是核验日期这类维护元数据，不算内容变更）
 function stab(v) {
@@ -342,7 +370,7 @@ fs.writeFileSync(path.join(OUT, 'tools.json'), safeJSON(data), 'utf8');
 const bytes = Buffer.byteLength(html, 'utf8');
 const nLinked = items.filter(it => LK_INDEX[it.id]).length;
 console.log('工具清单.html:', (bytes / 1024).toFixed(1) + 'KB', '· items', items.length, '· stars', stars, '· 手册', HB.length, '（作战', HBS.length, '+ 生活', HBL.length, '）· majors', MJ.length);
-console.log('links · index', nLinked, '· fallback', Object.keys(LK_FB).length, '· 任务层兜底', newIds.size, '· 覆盖', items.length, '· 流程反查', Object.keys(LK_PROC).length + ' 件工具');
+console.log('links · index', nLinked, '· fallback', Object.keys(LK_FB).length, '· 覆盖', items.length, '· 流程反查', Object.keys(LK_PROC).length + ' 件工具');
 
 // 三方工具数一致：数据源 / HTML 内嵌 / tools.json / Markdown 条目（PDF 由 cross_check.mjs 核）
 const tjCount = (JSON.parse(fs.readFileSync(path.join(OUT, 'tools.json'), 'utf8')).items || []).length;

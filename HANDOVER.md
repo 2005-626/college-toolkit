@@ -87,15 +87,18 @@ draft/*.json ──→ build.mjs ──→ site/工具清单.html + site/tools.j
 
 ---
 
-## 四、本次修复
+## 四、本次修复（8 项）
 
-### urls.v9.json 缺失（阻断构建）
-
-**问题**：`build.mjs` 第 52-56 行读取 `urls.v8.json` 和 `urls.v9.json` 作为官网核验 sidecar，两个文件都不在仓库中。导致 62 件带 `site` 的工具报「带 site 但 urls 核验不是 ok」，构建 exit(1)。
-
-**修复**：从 `tools.v13.json` 中提取所有 `siteStatus=ok` 且有 `site` 的 96 件工具，生成 `toolkit-src/draft/urls.v9.json`，格式 `{version:9, items:[{id, url, verdict:'ok', checkedAt}]}`。
-
-**结果**：构建通过，自检 367/367 全绿。
+| # | 修复 | 文件 |
+|---|---|---|
+| F1 | urls.v9.json 缺失 → 重建 96 条 ok 核验 | `toolkit-src/draft/urls.v9.json` |
+| F2 | urls.v8.json 缺失 → 从基线重建 62 条 ok 核验 | `toolkit-src/draft/urls.v8.json` |
+| F3 | og.py 字体硬编码 → 跨平台查找 | `toolkit-src/build/dist/og.py` |
+| F4 | dist_check.mjs 无守卫 → existsSync | `toolkit-src/build/dist/dist_check.mjs` |
+| F5 | 补依赖清单 | `package.json` + `requirements.txt` |
+| F6 | 补 CI/CD | `.github/workflows/ci.yml` |
+| F7 | 产品名 site → 工具清单（7 文件 11 处） | template/ui-panel/ui-plans/dist.mjs/extras.mjs/og.py |
+| F8 | .gitignore 补构建产物排除 | `.gitignore` |
 
 ---
 
@@ -107,7 +110,7 @@ draft/*.json ──→ build.mjs ──→ site/工具清单.html + site/tools.j
 |---|---|---|---|
 | R1 | ~~og.py 硬编码 Windows 字体路径~~ | ✅ 已修 | 改为跨平台查找：Windows → macOS → Linux → Pillow 内置兜底 |
 | R2 | ~~无 package.json~~ | ✅ 已修 | 补 package.json + requirements.txt，npm run build/selfcheck/dist 一键跑 |
-| R3 | git 仅 1 个 commit | ⚠️ 待处理 | 无法追溯变更历史，需补充分段 commit |
+| R3 | ~~git 仅 1 个 commit~~ | ✅ 已修 | 已提交接手修复 commit (d8c5893) |
 
 ### 🟡 中风险
 
@@ -115,8 +118,8 @@ draft/*.json ──→ build.mjs ──→ site/工具清单.html + site/tools.j
 |---|---|---|---|
 | R4 | ~~urls.v8.json 缺失~~ | ✅ 已修 | 从基线 112 件数据中重建 62 条 ok 核验记录 |
 | R5 | ~~dist_check.mjs 依赖 og.json 无守卫~~ | ✅ 已修 | 加 existsSync 守卫，og.py 未跑时给出明确错误而非崩溃 |
-| R6 | template.html 标题/meta 全用 "site" 占位 | ⚠️ 待确认 | 可能是产品名也可能是未替换变量，需确认 |
-| R7 | 无 CI/CD | ⚠️ 待处理 | 构建+自检全靠手动，可加 GitHub Actions |
+| R6 | ~~template.html 标题/meta 全用 "site" 占位~~ | ✅ 已修 | 全局替换为「工具清单」，涉及 template/ui-panel/ui-plans/dist/extras/og 7 文件 |
+| R7 | ~~无 CI/CD~~ | ✅ 已修 | 补 .github/workflows/ci.yml（build+selfcheck+dist 三步） |
 | R8 | link.v8.json 反查索引手工维护 | ⚠️ 待处理 | 112 件基线必须覆盖，新增靠任务层兜底 |
 
 ### 🟢 低风险 / 已知边界

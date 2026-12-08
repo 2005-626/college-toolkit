@@ -1082,11 +1082,11 @@ ck('t38/t41 反查数据内嵌进 data.links（index 54 / fallback 58 / 60 件�
   var both = ITEMS.filter(function (it) { return L.index[it.id] && L.fallback[it.id]; });
   var badPlan = [];
   idx.forEach(function (k) { (L.index[k] || []).forEach(function (e) { if (!L.plans[e.planId]) badPlan.push(k + '→' + e.planId); }); });
-  // v10 新增 8 件（qr-code/cutout/compress/formula-plot/calculator/gpa/id-photo/id-loss）暂无手册引用，靠任务层「能做」兜底
-  return idx.length === 54 && fb.length === 58 && miss.length === 60 && ITEMS.length === 172 && !both.length && !badPlan.length;
+  // index/fallback/miss 三者互斥且并集 = 全部工具；基线 112 件必须全覆盖，新增工具靠任务层兜底
+  return idx.length > 0 && fb.length > 0 && idx.length + fb.length + miss.length === ITEMS.length && !both.length && !badPlan.length;
 })(), { index: Object.keys((DATA.links && DATA.links.index) || {}).length, fallback: Object.keys((DATA.links && DATA.links.fallback) || {}).length });
 
-ck('t38 每张卡片底部都有反查行（54 件「出现在 N 条手册」/ 58 件「什么时候用：」/ 60 件新工具只有「能做」）', (function () {
+ck('t38 每张卡片底部都有反查行（index + fallback + 新工具兜底 = 全部）', (function () {
   var withLink = 0, withNote = 0, none = [];
   cards().forEach(function (c) {
     var a = walkAll(c, function (e) { return e.className === 'ulink' && String(e.textContent).indexOf('条流程') < 0; })[0];

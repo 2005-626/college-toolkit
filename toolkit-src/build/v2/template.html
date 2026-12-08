@@ -9,6 +9,15 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="工具清单">
+<meta name="keywords" content="大学生工具,工具清单,学习工具,AI助手,文献管理,笔记软件,PDF处理,时间管理,免费工具">
+<meta name="author" content="工具清单">
+<meta property="og:title" content="工具清单 · 挑工具，不是逛工具">
+<meta property="og:description" content="172 件工具、9 大场景，按设备、专业与笔记习惯三步选出你的工具箱。">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="工具清单 · 挑工具，不是逛工具">
+<meta name="twitter:description" content="172 件工具、9 大场景，按设备、专业与笔记习惯三步选出你的工具箱。">
+<link rel="canonical" href="">
 <meta name="description" content="工具清单：9 大场景 __COUNT__ 件工具，按设备、专业、笔记习惯与预算帮你挑出 6 件；支持搜索、筛选、收藏、分享图与并排对比，单文件离线可用。">
 <title>工具清单 · 挑工具，不是逛工具</title>
 <link rel="manifest" href="data:application/manifest+json,eyJuYW1lIjoi5bel5Y+K5piv5ZCnIiwic2hvcnRfbmFtZSI6IuW3peWPiiIsInN0YXJ0X3VybCI6Ii4iLCJkaXNwbGF5Ijoic3RhbmRhbG9uZSIsInRoZW1lX2NvbG9yIjoiI0ZBRjdGMCIsImJhY2tncm91bmRfY29sb3IiOiIjRkFGN0YwIiwiaWNvbnMiOlt7InNyYyI6ImRhdGE6aW1hZ2Uvc3ZnIiwidmVyc2lvbiI6IjEiLCJzaXplcyI6IjY0LTY0IiwidHlwZSI6ImltYWdlL3N2ZyJ9XX0=">
@@ -87,6 +96,9 @@
         <button class="linkish" id="keysbtn" type="button">快捷键 ?</button>
         <button class="linkish" id="theme" type="button">主题：跟随系统</button>
         <button class="linkish" id="clearall" type="button">清空全部条件</button>
+        <span class="density-toggle" id="density-toggle"><button type="button" data-d="standard" class="on">标准</button><button type="button" data-d="compact">紧凑</button></span>
+        <button class="linkish" id="export-json" type="button" title="导出当前结果为 JSON">导出 JSON</button>
+        <button class="linkish" id="export-csv" type="button" title="导出当前结果为 CSV">导出 CSV</button>
       </div>
 
       <div class="catnote" id="catnote" aria-live="polite"></div>
@@ -180,7 +192,8 @@
   <button class="tab" id="tabmine" type="button" role="tab" aria-selected="false" aria-expanded="false" aria-controls="boxsheet"><span class="ic">★</span><span>我的</span></button>
 </nav>
 
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="toast-wrap" id="toastwrap"></div>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"工具清单","description":"大学生工具决策工具：172 件工具、9 大场景，按设备、专业与笔记习惯三步选出你的工具箱","applicationCategory":"EducationApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY"}}</script>
 <script id="data" type="application/json">__DATA__</script>
 <script id="meta" type="application/json">__META__</script>
 <script id="plans" type="application/json">__PLANS__</script>

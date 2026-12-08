@@ -1042,3 +1042,39 @@ body{-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain}
 /* ===== 移动端 tabbar 同步 ===== */
 .tabbar.on .tab{color:var(--ink2)}
 .tabbar.on .tab.on{color:var(--accent)}
+
+/* ===== 密度切换 ===== */
+.grid.density-compact .card{padding:10px 12px;gap:4px}
+.grid.density-compact .card h3{font-size:15px;margin:0 0 2px}
+.grid.density-compact .card .pos{font-size:12px;-webkit-line-clamp:1;margin:0 0 2px}
+.grid.density-compact .card .use{font-size:12px;-webkit-line-clamp:1;margin:0 0 6px}
+.grid.density-compact .card .foot{margin-top:6px}
+.density-toggle{display:inline-flex;gap:0;border:1px solid var(--line);border-radius:var(--r-sm);overflow:hidden}
+.density-toggle button{padding:4px 10px;border:0;background:var(--surface);font-size:12px;color:var(--ink2);cursor:pointer}
+.density-toggle button.on{background:var(--accent);color:#fff}
+
+/* ===== Toast 堆叠 ===== */
+.toast-wrap{position:fixed;bottom:60px;left:50%;transform:translateX(-50%);z-index:200;display:flex;flex-direction:column;gap:8px;align-items:center;pointer-events:none}
+.toast{pointer-events:auto;padding:8px 18px;border-radius:999px;background:var(--ink);color:var(--bg);font-size:13px;box-shadow:0 4px 16px rgba(0,0,0,.2);opacity:0;transform:translateY(8px);transition:opacity .25s ease,transform .25s ease}
+.toast.on{opacity:1;transform:none}
+
+/* ===== 列数自适应 ===== */
+.grid{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+@media (max-width:719px){.grid{grid-template-columns:1fr}}
+
+/* ===== Swipe 手势 ===== */
+.swipe-hint{position:absolute;top:50%;transform:translateY(-50%);width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:5}
+.card.swiping .swipe-hint{opacity:.7}
+
+/* ===== 数据导出 ===== */
+.export-bar{display:flex;gap:8px;margin:0 0 12px}
+.export-bar button{padding:6px 14px;border-radius:var(--r-sm);border:1px solid var(--line);background:var(--surface);color:var(--ink2);font-size:12px;cursor:pointer}
+.export-bar button:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ===== 焦点陷阱遮罩 ===== */
+.scrim.on ~ .drawer,.scrim.on ~ .sheet{box-shadow:0 0 0 9999px rgba(0,0,0,.3)}
+
+/* ===== prefers-reduced-data ===== */
+@media (prefers-reduced-data:reduce){
+  .splash,.skeleton,.card.ready{animation:none!important;transition:none!important}
+}

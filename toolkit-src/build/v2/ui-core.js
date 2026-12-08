@@ -106,6 +106,20 @@ function setupPWAInstall() {
 }
 
 // ---------- 创新功能 ----------
+// 0. 密度切换
+var S_density = 'standard';
+function renderDensity() {
+  var grid = document.getElementById('grid');
+  if (grid) grid.className = grid.className.replace(/\sdensity-\w+/, '') + (S_density !== 'standard' ? ' density-' + S_density : '');
+  var dt = document.getElementById('density-toggle');
+  if (dt) {
+    var btns = dt.querySelectorAll ? dt.querySelectorAll('button') : [];
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].className = btns[i].getAttribute('data-d') === S_density ? 'on' : '';
+    }
+  }
+}
+
 // 1. 搜索自动补全
 var acActive = -1, acItems = [];
 function buildAutocomplete(q) {
@@ -178,7 +192,7 @@ function kbdOpen() {
 var RECENT_KEY = 'tk.recent.v1';
 var recentViewed = [];
 function readRecent() {
-  try { var raw = localStorage.getItem(RECENT_KEY); var a = raw ? JSON.parse(raw) : []; recentViewed = Array.isArray(a) ? a.filter(function (id) { return BYID[id]; }).slice(0, 8) : []; }
+  try { var a = safeLS(RECENT_KEY, []); recentViewed = Array.isArray(a) ? a.filter(function (id) { return BYID[id]; }).slice(0, 8) : []; }
   catch (e) { recentViewed = []; }
 }
 function writeRecent() {
@@ -233,6 +247,59 @@ function renderQuickbar() {
   var clr = E('button', 'qb-clear', '收起');
   clr.addEventListener('click', function () { bar.className = 'quickbar'; });
   add(bar, clr);
+}
+
+// 7. 数据导出（当前筛选结果 → JSON / CSV）
+function exportData(fmt) {
+  var list = filtered();
+  if (!list.length) { toast('当前没有可导出的工具'); return; }
+  var rows = list.map(function (it) {
+    return { id: it.id, name: it.name, category: CATNAME[it.category] || it.category, level: it.level, free: (it.free || {}).personal || '—', difficulty: it.difficulty, mainland: it.mainland, positioning: it.positioning };
+  });
+  var content, mime, ext;
+  if (fmt === 'csv') {
+    var keys = Object.keys(rows[0]);
+    content = keys.join(',') + '\n' + rows.map(function (r) { return keys.map(function (k) { return '"' + String(r[k] || '').replace(/"/g, '""') + '"'; }).join(','); }).join('\n');
+    mime = 'text/csv'; ext = 'csv';
+  } else {
+    content = JSON.stringify(rows, null, 2);
+    mime = 'application/json'; ext = 'json';
+  }
+  var blob = new Blob([content], { type: mime });
+  var url = URL.createObjectURL(blob);
+  var a = document.createElement('a');
+  a.href = url; a.download = '工具清单_' + ext;
+  document.body.appendChild(a); a.click();
+  setTimeout(function () { document.body.removeChild(a); URL.revokeObjectURL(url); }, 100);
+  toast('已导出 ' + list.length + ' 件工具（' + ext + '）');
+}
+
+// 8. localStorage 容错恢复
+function safeLS(key, fallback) {
+  try { var raw = localStorage.getItem(key); return raw ? JSON.parse(raw) : fallback; }
+  catch (e) { try { localStorage.removeItem(key); } catch (e2) {} return fallback; }
+}
+
+// 9. Swipe 手势（移动端卡片左右滑动）
+var touchStartX = 0, touchCard = null;
+function setupSwipe() {
+  if (!('ontouchstart' in window)) return;
+  document.addEventListener('touchstart', function (e) {
+    var t = e.touches[0]; if (!t) return;
+    var card = t.target && t.target.closest ? t.target.closest('.card') : null;
+    if (!card) return;
+    touchCard = card; touchStartX = t.clientX;
+  }, { passive: true });
+  document.addEventListener('touchend', function (e) {
+    if (!touchCard) return;
+    var t = e.changedTouches[0]; if (!t) return;
+    var dx = t.clientX - touchStartX;
+    if (Math.abs(dx) > 60) {
+      var id = touchCard.getAttribute('data-id');
+      if (dx < 0 && typeof openDrawer === 'function' && id && BYID[id]) openDrawer(id);
+    }
+    touchCard = null;
+  }, { passive: true });
 }
 
 // ---------- 数据与常量 ----------
@@ -300,9 +367,7 @@ function toggleIn(arr, v) { var i = arr.indexOf(v); if (i < 0) arr.push(v); else
 var FAV_KEY = 'tk.favs.v1';
 function readFav() {
   try {
-    var W = window;
-    var raw = W.localStorage && W.localStorage.getItem(FAV_KEY);
-    var a = raw ? JSON.parse(raw) : [];
+    var a = safeLS(FAV_KEY, []);
     if (!Array.isArray(a)) a = [];
     S.fav = a.filter(function (id) { return BYID[id]; });
   } catch (e) { S.fav = []; }
@@ -785,7 +850,7 @@ function renderStatus(n) {
 }
 
 function renderAll() {
-  renderNav(); renderCombos(); renderCatNote(); renderIntents(); renderChips(); renderGrid(); renderBox(); renderCmpBar(); renderRecent(); renderQuickbar();
+  renderNav(); renderCombos(); renderCatNote(); renderIntents(); renderChips(); renderGrid(); renderBox(); renderCmpBar(); renderRecent(); renderQuickbar(); renderDensity();
   var qp = document.getElementById('q'); if (qp && qp.value !== S.q) qp.value = S.q;
   updateURL();
 }

@@ -1,14 +1,22 @@
-// ---------- toast ----------
-var toastTimer = null;
+// ---------- toast（堆叠版） ----------
+var toastTimers = [];
 function toast(msg) {
-  var t = document.getElementById('toast');
-  if (!t) return;
+  var wrap = document.getElementById('toastwrap');
+  if (!wrap) return;
+  var t = document.createElement('div');
+  t.className = 'toast';
   t.textContent = msg;
-  t.className = 'toast on';
-  if (toastTimer) { try { window.clearTimeout(toastTimer); } catch (e) {} }
-  try {
-    toastTimer = window.setTimeout(function () { t.className = 'toast'; }, 1800);
-  } catch (e) {}
+  wrap.appendChild(t);
+  setTimeout(function () { t.classList.add('on'); }, 10);
+  var timer = setTimeout(function () {
+    t.classList.remove('on');
+    setTimeout(function () { if (t.parentNode) t.parentNode.removeChild(t); }, 300);
+  }, 1800);
+  toastTimers.push(timer);
+  if (toastTimers.length > 4) {
+    var old = toastTimers.shift();
+    clearTimeout(old);
+  }
 }
 
 // ---------- 抽屉 ----------
@@ -791,6 +799,17 @@ function bindUI() {
   if (kb) kb.addEventListener('click', openKeys);
   bindTabs();
   document.addEventListener('keydown', onKey);
+  // 密度切换
+  var dt = document.getElementById('density-toggle');
+  if (dt) {
+    var btns = dt.querySelectorAll ? dt.querySelectorAll('button') : [];
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].addEventListener('click', function () {
+        S_density = this.getAttribute('data-d');
+        renderDensity();
+      });
+    }
+  }
   // 点击外部关闭自动补全
   document.addEventListener('click', function (ev) {
     var ac = document.getElementById('autocomplete');
@@ -799,4 +818,9 @@ function bindUI() {
       if (!ac.contains(ev.target) && ev.target !== q) ac.className = 'autocomplete';
     }
   });
+  // 数据导出
+  var ej = document.getElementById('export-json');
+  if (ej) ej.addEventListener('click', function () { exportData('json'); });
+  var ec = document.getElementById('export-csv');
+  if (ec) ec.addEventListener('click', function () { exportData('csv'); });
 }

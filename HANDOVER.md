@@ -198,6 +198,10 @@ node toolkit-src/build/dist/dist_check.mjs  # 22 项站点自检
 | 最近浏览 | ui-core.js | localStorage 记录最近 8 件，chip 显示 |
 | 快捷收藏栏 | ui-core.js + template.html | 底部固定栏，点击直达详情 |
 | 对比表增强 | app.css | cmp-table CSS 表格样式 |
+| 搜索统计条 | ui-core.js | 搜索时显示命中数 + 按场景分布 |
+| 空状态智能建议 | ui-core.js | 无结果时显示 6 个常见需求入口 |
+| 打印增强 | app.css | 隐藏交互元素, 卡片双列, 避免分页断裂 |
+| 筛选计数 badge | app.css | chip 显示命中数 |
 
 ### 功能矩阵（改进前 → 改进后）
 

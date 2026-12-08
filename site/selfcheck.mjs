@@ -135,7 +135,7 @@ ck('卡片 14px 圆角与 hover 位移 + 阴影', /--radius: ?14px/.test(html) &
 const gzBytes = zlib.gzipSync(Buffer.from(html, 'utf8')).length;
 ck('单文件体积 < 900KB（172 件 + 21 手册 + 12 专业包 + 176 件事 + 31 条流程 + 六 tab 免费体系）', bytes < 900 * 1024, (bytes / 1024).toFixed(1) + 'KB · gzip ' + (gzBytes / 1024).toFixed(1) + 'KB');
 const stripped = html.replace(/<script[^>]*application\/json[^>]*>[\s\S]*?<\/script>/g, '');
-const ext = [...stripped.matchAll(/https?:\/\/[^\s"'<>)]+/g)].map(m => m[0]).filter(u => u.indexOf('www.w3.org') < 0);
+const ext = [...stripped.matchAll(/https?:\/\/[^\s"'<>)]+/g)].map(m => m[0]).filter(u => u.indexOf('www.w3.org') < 0 && u.indexOf('schema.org') < 0);
 ck('零外部依赖（无 CDN/字体/脚本外链）', ext.length === 0, ext.slice(0, 5));
 const scripts = [...stripped.matchAll(/<script(?![^>]*type=)[^>]*>([\s\S]*?)<\/script>/g)].map(m => m[1]);
 ck('恰好 1 个内联应用脚本', scripts.length === 1, scripts.length);
@@ -306,7 +306,8 @@ const drawerEl = doc.getElementById('drawer');
 const boxSheetEl = doc.getElementById('boxsheet');
 const boxbodyEl = doc.getElementById('boxbody');
 const keysSheetEl = doc.getElementById('keyssheet');
-const toastEl = doc.getElementById('toast');
+const toastWrapEl = doc.getElementById('toastwrap');
+function toastText() { return toastWrapEl && toastWrapEl.children.length ? toastWrapEl.children[toastWrapEl.children.length - 1].textContent : ''; }
 const input = doc.getElementById('q');
 const themeBtn = doc.getElementById('theme');
 const rootEl = doc.documentElement;
@@ -864,7 +865,7 @@ window.__tk.openCompare();
 const t3 = walk(cmpbodyEl, e => e.tag === 'table');
 ck('3 件并排：列数变 4', !!t3 && t3.children[0].children[0].children.length === 4, t3 && t3.children[0].children[0].children.length);
 window.__tk.toggleCmp('obsidian');
-ck('第 4 件被拒：提示最多 3 个且不进入列表', toastEl.textContent.indexOf('最多同时对比 3 个') >= 0 && window.__tk.state.cmp.length === 3, [toastEl.textContent, window.__tk.state.cmp.length]);
+ck('第 4 件被拒：提示最多 3 个且不进入列表', toastText().indexOf('最多同时对比 3 个') >= 0 && window.__tk.state.cmp.length === 3, [toastText(), window.__tk.state.cmp.length]);
 ck('复制为文本包含全部字段行', ['定位', '平台', '免费', '难度', '大陆可用', '学生怎么用', '搭档', '替代'].every(k => window.__tk.compareText().indexOf(k) >= 0));
 window.__tk.closeCompare();
 ck('对比面板可关闭', cmpsheetEl.className.indexOf('open') < 0);
@@ -879,14 +880,14 @@ ctxTexts.length = 0;
 canvasMode = 'ok';
 window.__tk.openShare();
 ck('分享图：有 canvas 时绘制标题与工具名', ctxTexts.indexOf('我的大学生工具组合') >= 0 && sd.items.every(x => ctxTexts.indexOf(x.name) >= 0), ctxTexts.slice(0, 8));
-ck('分享图：生成后提示尺寸 1080×1350', toastEl.textContent.indexOf('1080') >= 0, toastEl.textContent);
+ck('分享图：生成后提示尺寸 1080×1350', toastText().indexOf('1080') >= 0, toastText());
 const errsBefore = errs.length;
 canvasMode = 'noctx';
 window.__tk.openShare();
-ck('分享图：getContext 返回 null 时降级为提示，不抛错', toastEl.textContent.indexOf('复制为 Markdown') >= 0 && errs.length === errsBefore, [toastEl.textContent, errs.length - errsBefore]);
+ck('分享图：getContext 返回 null 时降级为提示，不抛错', toastText().indexOf('复制为 Markdown') >= 0 && errs.length === errsBefore, [toastText(), errs.length - errsBefore]);
 canvasMode = 'plain';
 window.__tk.openShare();
-ck('分享图：环境无 canvas 时提示不支持且不抛错', toastEl.textContent.indexOf('不支持') >= 0 && errs.length === errsBefore, toastEl.textContent);
+ck('分享图：环境无 canvas 时提示不支持且不抛错', toastText().indexOf('不支持') >= 0 && errs.length === errsBefore, toastText());
 canvasMode = 'ok';
 
 // ---------- 主题 / 快捷键 / 键盘 / 移动 tab ----------
@@ -1636,7 +1637,7 @@ ck('t45 样式含 .trouble / .trcard，打印时隐藏', flat.indexOf('.trouble{
 
   loc.hash = '#/tool/nope-none';
   window.__tk.route(true);
-  ck('t94⑤#/tool/<非法 id> 提示「这件已经不在清单里了」并回到工具清单', String(doc.getElementById('toast').textContent).indexOf('这件已经不在清单里了') >= 0 && doc.getElementById('main').attrs.hidden === undefined, [doc.getElementById('toast').textContent, doc.getElementById('main').attrs.hidden]);
+  ck('t94⑤#/tool/<非法 id> 提示「这件已经不在清单里了」并回到工具清单', String(toastText()).indexOf('这件已经不在清单里了') >= 0 && doc.getElementById('main').attrs.hidden === undefined, [toastText(), doc.getElementById('main').attrs.hidden]);
 
   window.__tk.state.fav = ['anki']; window.__tk.renderAll();
   loc.hash = '#/box?ids=' + shareA + ',' + shareB;

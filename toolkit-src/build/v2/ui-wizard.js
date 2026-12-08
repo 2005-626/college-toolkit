@@ -746,6 +746,7 @@ function bindWizard() {
 function boot() {
   if (typeof setupEntrance === 'function') setupEntrance();
   if (typeof readRecent === 'function') readRecent();
+  if (typeof setupSwipe === 'function') setupSwipe();
   readFav();
   if (typeof readPlanFav === 'function') readPlanFav();
   readURL();

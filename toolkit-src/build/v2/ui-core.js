@@ -677,6 +677,7 @@ function cardOf(it) {
   var q = S.q;
   var art = E('article', 'card');
   art.setAttribute('data-id', it.id);
+  art.setAttribute('data-cat', it.category);
   art.setAttribute('tabindex', '0');
 
   var top = E('div', 'top');

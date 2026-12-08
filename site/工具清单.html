@@ -1138,6 +1138,130 @@ body.modal-open{overflow:hidden}
 /* ===== 性能：DocumentFragment 批量渲染 ===== */
 .grid .card{animation:cardIn .3s ease}
 @keyframes cardIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* ===== 审美升级 ===== */
+/* 1. 背景纹理：细网点 */
+body{
+  background-image:radial-gradient(circle at 1px 1px,rgba(28,27,26,.025) 1px,transparent 0);
+  background-size:24px 24px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) body{
+    background-image:radial-gradient(circle at 1px 1px,rgba(242,238,231,.03) 1px,transparent 0);
+  }
+}
+:root[data-theme="dark"] body{
+  background-image:radial-gradient(circle at 1px 1px,rgba(242,238,231,.03) 1px,transparent 0);
+}
+
+/* 2. 卡片：左侧分类色条 + 渐变底 */
+.card{
+  position:relative;
+  background:linear-gradient(135deg,var(--surface) 0%,var(--surface) 100%);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:14px 16px;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card::before{
+  content:'';position:absolute;left:0;top:12px;bottom:12px;width:3px;
+  border-radius:0 3px 3px 0;background:var(--cat-color,var(--accent));
+  opacity:.7;transition:opacity .2s;
+}
+.card:hover::before{opacity:1}
+.card:hover{
+  transform:translateY(-2px);
+  box-shadow:0 8px 28px rgba(28,27,26,.12);
+  border-color:var(--cat-color,var(--accent));
+}
+@media (prefers-color-scheme: dark){
+  .card:hover{box-shadow:0 8px 28px rgba(0,0,0,.4)}
+}
+
+/* 3. 分类色：9 类各有色 */
+.card[data-cat="ai"]{--cat-color:#E4682A}
+.card[data-cat="study"]{--cat-color:#3F5B3B}
+.card[data-cat="notes"]{--cat-color:#8B6914}
+.card[data-cat="research"]{--cat-color:#2B6CB0}
+.card[data-cat="collab"]{--cat-color:#6B46C1}
+.card[data-cat="time"]{--cat-color:#C05621}
+.card[data-cat="files"]{--cat-color:#2F855A}
+.card[data-cat="slides"]{--cat-color:#B7791F}
+.card[data-cat="campus"]{--cat-color:#9B2C2C}
+
+/* 4. Hero 装饰渐变 */
+.hero{
+  position:relative;
+  padding:28px 0 16px;
+}
+.hero::after{
+  content:'';position:absolute;top:0;right:0;width:200px;height:200px;
+  background:radial-gradient(circle,var(--accent-soft) 0%,transparent 70%);
+  pointer-events:none;opacity:.6;
+}
+@media (max-width:899px){.hero::after{width:120px;height:120px}}
+
+/* 5. 导航项 hover 微动 */
+.navlink{position:relative;overflow:hidden}
+.navlink::after{
+  content:'';position:absolute;left:0;bottom:0;height:2px;width:0;
+  background:var(--accent);transition:width .2s ease;
+}
+.navlink:hover::after{width:100%}
+
+/* 6. 按钮微动 */
+.btn{position:relative;overflow:hidden}
+.btn::after{
+  content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.15),transparent 50%);
+  opacity:0;transition:opacity .2s;
+}
+.btn:hover::after{opacity:1}
+
+/* 7. 卡片入场动画 */
+@keyframes cardIn{
+  from{opacity:0;transform:translateY(10px)}
+  to{opacity:1;transform:none}
+}
+.card.ready{animation:cardIn .3s ease backwards}
+
+/* 8. 分类标签 pill 色 */
+.cat-pill{
+  display:inline-flex;align-items:center;gap:4px;
+  padding:2px 8px;border-radius:999px;font-size:12px;font-weight:600;
+  background:var(--cat-color-soft,var(--accent-soft));color:var(--cat-color,var(--accent));
+}
+
+/* 9. 空状态插画 */
+.empty-state{
+  text-align:center;padding:60px 20px;
+}
+.empty-state .emoji{font-size:48px;margin-bottom:12px;display:block}
+.empty-state h3{font-size:18px;margin-bottom:8px}
+.empty-state p{color:var(--ink2);font-size:14px;max-width:400px;margin:0 auto 20px}
+
+/* 10. 统计条视觉 */
+.search-stats-bar{
+  background:linear-gradient(90deg,var(--accent-soft),var(--surface));
+  border:1px solid var(--line);border-radius:var(--r-sm);
+  padding:10px 14px;
+}
+
+/* 11. 筛选 chip 选中态 */
+.chip.on{
+  background:var(--cat-color,var(--accent));
+  color:#fff;border-color:var(--cat-color,var(--accent));
+}
+.chip.on .n{color:rgba(255,255,255,.8)}
+
+/* 12. 深色模式卡片 */
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) .card{
+    background:linear-gradient(135deg,var(--surface) 0%,var(--surface2) 100%);
+  }
+}
+:root[data-theme="dark"] .card{
+  background:linear-gradient(135deg,var(--surface) 0%,var(--surface2) 100%);
+}
 </style>
 </head>
 <body>
@@ -1996,6 +2120,7 @@ function cardOf(it) {
   var q = S.q;
   var art = E('article', 'card');
   art.setAttribute('data-id', it.id);
+  art.setAttribute('data-cat', it.category);
   art.setAttribute('tabindex', '0');
 
   var top = E('div', 'top');

@@ -462,9 +462,7 @@
     "obsidian"
    ],
    "pairingWhy": "讲懂做成卡，笔记里留一份",
-   "alternatives": [
-    "ChatGPT / Claude（未收录，需网络条件）"
-   ],
+   "alternatives": [],
    "steps": [
     "把课件 PDF 丢进去",
     "让它出三道自测题",
@@ -736,10 +734,7 @@
     "deepseek"
    ],
    "pairingWhy": "看不懂的段落切去追问",
-   "alternatives": [
-    "学堂在线（未收录）",
-    "国家高等教育智慧教育平台（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "按章节顺序看视频",
     "只做章末测验",
@@ -795,9 +790,7 @@
     "obsidian"
    ],
    "pairingWhy": "笔记里的要点批量导成卡片",
-   "alternatives": [
-    "Quizlet（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "课件拆成一问一答",
     "通勤刷完到期卡",
@@ -849,10 +842,7 @@
     "tomato-todo"
    ],
    "pairingWhy": "挂番茄钟，坐下就背完一组",
-   "alternatives": [
-    "百词斩（未收录）",
-    "不背单词（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "选一本对应考试词书",
     "每天固定 20 分钟",
@@ -1456,9 +1446,7 @@
     "snipaste"
    ],
    "pairingWhy": "课件 PDF 与截图都贴进来",
-   "alternatives": [
-    "有道云笔记（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "一科建一个分区",
     "课上直接手写推导",
@@ -1629,9 +1617,7 @@
     "obsidian"
    ],
    "pairingWhy": "攒够碎片再导进笔记整编",
-   "alternatives": [
-    "手机备忘录（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "微信里一句话记想法",
     "打上科目标签",
@@ -1967,9 +1953,7 @@
     "wps-pdf"
    ],
    "pairingWhy": "课件 PDF 导进来手写批注",
-   "alternatives": [
-    "Notability（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "导入课件 PDF",
     "课上直接批注",
@@ -2131,8 +2115,7 @@
    ],
    "pairingWhy": "翻译读懂，再一键插引用",
    "alternatives": [
-    "endnote",
-    "NoteExpress（未收录）"
+    "endnote"
    ],
    "steps": [
     "插件一键抓条目",
@@ -2187,8 +2170,7 @@
    ],
    "pairingWhy": "校外下全文，条目进文库",
    "alternatives": [
-    "ncpssd",
-    "万方（未收录）"
+    "ncpssd"
    ],
    "steps": [
     "主题词加引号精确搜",
@@ -2241,9 +2223,7 @@
     "cnki"
    ],
    "pairingWhy": "连上就去知网取全文",
-   "alternatives": [
-    "学校 WebVPN（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "先在学校网络认证",
     "从图书馆入口进库",
@@ -2296,10 +2276,7 @@
     "deepseek"
    ],
    "pairingWhy": "找到线索再让它讲透",
-   "alternatives": [
-    "Kimi（未收录）",
-    "Perplexity（未收录，需网络条件）"
-   ],
+   "alternatives": [],
    "steps": [
     "用一句话提问题",
     "看答案的引用来源",
@@ -2352,9 +2329,7 @@
     "zotero"
    ],
    "pairingWhy": "读完写摘要存回文献库",
-   "alternatives": [
-    "小绿鲸（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "打开英文 PDF",
     "划词看对照译文",
@@ -2463,9 +2438,7 @@
     "zhiyun"
    ],
    "pairingWhy": "Zotero 管文献，知云补 PDF 全文精读",
-   "alternatives": [
-    "DeepL（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "①装浏览器扩展",
     "②设成逐段对照模式",
@@ -2515,9 +2488,7 @@
     "semanticscholar"
    ],
    "pairingWhy": "存进 Zotero 补引用脉络",
-   "alternatives": [
-    "Google Scholar（未收录，综合检索）"
-   ],
+   "alternatives": [],
    "steps": [
     "①按方向搜关键词",
     "②按时间筛最近半年",
@@ -2674,9 +2645,7 @@
     "cnki"
    ],
    "pairingWhy": "中文库互补，缺刊去别处找",
-   "alternatives": [
-    "万方（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "按学科浏览期刊",
     "找综述类文章",
@@ -2780,10 +2749,7 @@
     "wjx"
    ],
    "pairingWhy": "问卷星导出数据直接进 SPSS",
-   "alternatives": [
-    "JASP（未收录）",
-    "jamovi（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "从机房或学校入口开",
     "导入问卷导出表",
@@ -3129,10 +3095,7 @@
     "obs-jianying"
    ],
    "pairingWhy": "预演录下来逐条复盘",
-   "alternatives": [
-    "飞书会议（未收录）",
-    "Zoom（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "提前十分钟进会",
     "开录制作留档",
@@ -3183,9 +3146,7 @@
     "deepseek"
    ],
    "pairingWhy": "冲突与报错贴给 AI 定位",
-   "alternatives": [
-    "Gitee 网页端（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "装好后登录账号",
     "改完代码写一句提交",
@@ -3294,9 +3255,7 @@
     "feishu-minutes"
    ],
    "pairingWhy": "国内组会走腾讯会议，录播交飞书妙记转文字",
-   "alternatives": [
-    "飞书会议（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "①提前十分钟测麦克风",
     "②开自动转录留档",
@@ -3462,10 +3421,7 @@
     "zotero"
    ],
    "pairingWhy": "引用键直接写进 bib",
-   "alternatives": [
-    "本地 TeX Live（未收录）",
-    "Typst（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "选学校模板开项目",
     "先写章节骨架",
@@ -3519,9 +3475,7 @@
     "canva"
    ],
    "pairingWhy": "结论落成飞书文档，展示物料用 Canva 出图",
-   "alternatives": [
-    "飞书白板（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "①建白板拉成员",
     "②访谈原话贴成便签",
@@ -3686,10 +3640,7 @@
     "ticktick"
    ],
    "pairingWhy": "清单挑一件，开番茄就做",
-   "alternatives": [
-    "Forest（未收录）",
-    "Focus To-Do（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "坐下开 25 分钟",
     "中途只记干扰",
@@ -3854,9 +3805,7 @@
     "ticktick"
    ],
    "pairingWhy": "晚上核计划与实际的差",
-   "alternatives": [
-    "Toggl Track（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "每半小时记一件事",
     "晚上看时间去向",
@@ -3960,10 +3909,7 @@
     "nutstore"
    ],
    "pairingWhy": "解压后搜到，归同步盘",
-   "alternatives": [
-    "WinRAR（未收录）",
-    "Bandizip（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "右键直接解压",
     "打包选 7z 压缩",
@@ -4020,8 +3966,7 @@
    ],
    "pairingWhy": "笔记库放同步盘，多机一致",
    "alternatives": [
-    "aliyunpan",
-    "OneDrive（未收录）"
+    "aliyunpan"
    ],
    "steps": [
     "建一个课程文件夹",
@@ -4074,10 +4019,7 @@
     "7zip"
    ],
    "pairingWhy": "找到压缩包就地解压",
-   "alternatives": [
-    "Listary（未收录）",
-    "AnyTXT（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "装完建索引",
     "按扩展名筛 pdf",
@@ -4129,9 +4071,7 @@
     "onenote"
    ],
    "pairingWhy": "截图贴进课堂笔记对照",
-   "alternatives": [
-    "ShareX（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "按 F1 截图",
     "贴到屏幕上对照",
@@ -4186,8 +4126,7 @@
    ],
    "pairingWhy": "拍的纸质件合并成一份 PDF",
    "alternatives": [
-    "pdf24",
-    "Adobe Acrobat（未收录）"
+    "pdf24"
    ],
    "steps": [
     "PDF 直接打开批注",
@@ -4242,10 +4181,7 @@
     "pdf24"
    ],
    "pairingWhy": "扫完合并压缩再交",
-   "alternatives": [
-    "Adobe Scan（未收录）",
-    "白描（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "手机拍整页",
     "自动裁边增强",
@@ -4301,9 +4237,7 @@
     "nutstore"
    ],
    "pairingWhy": "小文件同步，大文件放这",
-   "alternatives": [
-    "百度网盘（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "大类建一个文件夹",
     "大文件上传不压缩",
@@ -4408,9 +4342,7 @@
     "obs-jianying"
    ],
    "pairingWhy": "日常截图用 Snipaste，录屏仍用 OBS",
-   "alternatives": [
-    "Windows 截图工具（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "①设好快捷键",
     "②滚动截长网页",
@@ -4465,9 +4397,7 @@
     "nutstore"
    ],
    "pairingWhy": "异地交付走网盘，同网现场用 LocalSend",
-   "alternatives": [
-    "微信文件传输助手（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "①两端装同一应用",
     "②同一 Wi-Fi 下互见",
@@ -4627,8 +4557,7 @@
    ],
    "pairingWhy": "批量合并扫描件再压缩",
    "alternatives": [
-    "wps-pdf",
-    "Stirling PDF（未收录）"
+    "wps-pdf"
    ],
    "steps": [
     "合并多个 PDF",
@@ -4855,10 +4784,7 @@
     "powerpoint"
    ],
    "pairingWhy": "海报配图导出贴进 PPT",
-   "alternatives": [
-    "稿定设计（未收录）",
-    "创客贴（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "按场景搜模板",
     "替换文字与配色",
@@ -4910,9 +4836,7 @@
     "powerpoint"
    ],
    "pairingWhy": "答辩前救急统一全稿风格",
-   "alternatives": [
-    "PPT 自带设计器（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "装插件开设计库",
     "一键统一字体",
@@ -4967,10 +4891,7 @@
     "tencent-meeting"
    ],
    "pairingWhy": "共享屏幕录下完整预演",
-   "alternatives": [
-    "系统自带录屏（未收录）",
-    "Camtasia（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "按稿录一遍屏",
     "回看卡壳处改稿",
@@ -5229,9 +5150,7 @@
     "canva"
    ],
    "pairingWhy": "Canva 出初稿，Figma 精修协作",
-   "alternatives": [
-    "即时设计（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "建一个团队文件",
     "拉同学进同一页",
@@ -5392,9 +5311,7 @@
     "campus-system"
    ],
    "pairingWhy": "课表以教务为准，它做提醒",
-   "alternatives": [
-    "课程格子（未收录，不推荐）"
-   ],
+   "alternatives": [],
    "steps": [
     "导入教务课表",
     "设课前提醒",
@@ -5449,9 +5366,7 @@
     "cainiao"
    ],
    "pairingWhy": "谈妥直接叫快递寄出",
-   "alternatives": [
-    "转转（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "搜同校同城自提",
     "问清成色与配件",
@@ -5504,10 +5419,7 @@
     "alipay-campus"
    ],
    "pairingWhy": "账单自动进，只需分类",
-   "alternatives": [
-    "随手记（未收录）",
-    "MoneyWiz（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "每天记三笔大额",
     "按类别看月报",
@@ -5718,9 +5630,7 @@
     "xianyu"
    ],
    "pairingWhy": "平台没有的版本再去闲鱼找个人卖家",
-   "alternatives": [
-    "孔夫子旧书网（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "①搜课程指定教材",
     "②扫码估价卖出",
@@ -5773,9 +5683,7 @@
     "campus-system"
    ],
    "pairingWhy": "校内就业网与宣讲会仍是重要渠道，别只盯 App",
-   "alternatives": [
-    "学校就业信息网（以学校为准，未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "①按岗位改简历关键词",
     "②投前查公司工商信息",
@@ -5825,9 +5733,7 @@
     "wps-pdf"
    ],
    "pairingWhy": "缴费报修走门户，转 PDF 用 WPS",
-   "alternatives": [
-    "学校统一身份认证与后勤门户（以学校为准，未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "①查校内打印点价格",
     "②论文先打黑白稿",
@@ -5879,9 +5785,7 @@
     "system-calendar"
    ],
    "pairingWhy": "训练排进日程，不挤复习",
-   "alternatives": [
-    "Nike Training Club（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "跟练 15 分钟入门",
     "每周三次固定时段",
@@ -5933,9 +5837,7 @@
     "anki"
    ],
    "pairingWhy": "反复错的题做成卡进 Anki，比在题库里重刷有效",
-   "alternatives": [
-    "中公题库（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "①选模块定每日题量",
     "②错题收藏反复看",
@@ -5986,9 +5888,7 @@
     "keep"
    ],
    "pairingWhy": "打卡归打卡，训练计划与配速分析用 Keep",
-   "alternatives": [
-    "手机自带运动记录（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "①开学确认打卡规则",
     "②按有效时段跑",
@@ -6041,10 +5941,7 @@
     "deepseek"
    ],
    "pairingWhy": "提交靠桌面端，报错贴给 AI 定位",
-   "alternatives": [
-    "PyCharm（未收录）",
-    "Cursor（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "装 Python 勾选加进 PATH",
     "打开课设文件夹建 main.py",
@@ -6151,9 +6048,7 @@
     "zotero"
    ],
    "pairingWhy": "知网查文献，维普查重复率",
-   "alternatives": [
-    "知网查重（学校统一入口，见 知网 CNKI）"
-   ],
+   "alternatives": [],
    "steps": [
     "①用学校账号登录",
     "②上传定稿",
@@ -6205,10 +6100,7 @@
     "xianyu"
    ],
    "pairingWhy": "多抓鱼收常规书，孔夫子找绝版",
-   "alternatives": [
-    "多抓鱼（见 多抓鱼）",
-    "闲鱼（见 闲鱼）"
-   ],
+   "alternatives": [],
    "steps": [
     "①按书名与版次搜",
     "②问清品相与笔记",
@@ -6260,9 +6152,7 @@
     "wps-presentation"
    ],
    "pairingWhy": "海报在 Canva 排，码放角落留白边",
-   "alternatives": [
-    "微信自带扫码（仅识别用）"
-   ],
+   "alternatives": [],
    "steps": [
     "①草料填链接",
     "②选静态码下 PNG",
@@ -6313,9 +6203,7 @@
     "id-photo"
    ],
    "pairingWhy": "抠完进 Canva 排版；换底色直接用证件照功能",
-   "alternatives": [
-    "gaoding.com 稿定抠图"
-   ],
+   "alternatives": [],
    "steps": [
     "①佐糖打开图",
     "②一键去背景",
@@ -6366,10 +6254,7 @@
     "quark-scanner"
    ],
    "pairingWhy": "先压图再扫描归档；PDF 超限交给 WPS PDF",
-   "alternatives": [
-    "tinypng.com",
-    "iloveimg.com"
-   ],
+   "alternatives": [],
    "steps": [
     "①拖图进 Picdiet",
     "②设目标体积",
@@ -6422,10 +6307,7 @@
     "paper-planner"
    ],
    "pairingWhy": "图贴进笔记，参数变化记录在本子上",
-   "alternatives": [
-    "desmos.com",
-    "wolframalpha.com"
-   ],
+   "alternatives": [],
    "steps": [
     "①输表达式",
     "②设自变量范围",
@@ -6477,10 +6359,7 @@
     "formula-plot"
    ],
    "pairingWhy": "算完把结果画图核对量级",
-   "alternatives": [
-    "geogebra.org/calculator",
-    "desmos.com/scientific"
-   ],
+   "alternatives": [],
    "steps": [
     "①打开 SpeedCrunch",
     "②按表达式输",
@@ -6531,9 +6410,7 @@
     "wakeup"
    ],
    "pairingWhy": "成绩以教务为准，它只做二次核算",
-   "alternatives": [
-    "gpacalculator.org"
-   ],
+   "alternatives": [],
    "steps": [
     "①导成绩单",
     "②选绩点制式录学分",
@@ -6585,9 +6462,7 @@
     "compress"
    ],
    "pairingWhy": "出图后压到限值，再扫描成 PDF 交",
-   "alternatives": [
-    "idphoto4you.com"
-   ],
+   "alternatives": [],
    "steps": [
     "①选一寸白底",
     "②上传或现拍",
@@ -6639,9 +6514,7 @@
     "alipay-campus"
    ],
    "pairingWhy": "校内证件走教务，缴费与卡务走校园 App",
-   "alternatives": [
-    "国家政务服务平台（微信小程序）"
-   ],
+   "alternatives": [],
    "steps": [
     "①选属地",
     "②走身份证业务",
@@ -6691,9 +6564,7 @@
     "kdocs"
    ],
    "pairingWhy": "画好贴进课程文档，图文一起交",
-   "alternatives": [
-    "ChemDraw（学校正版，未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "①新建画布拖苯环",
     "②用箭头工具连反应",
@@ -6746,9 +6617,7 @@
     "obs-jianying"
    ],
    "pairingWhy": "先用 OBS 录，再用它压体积",
-   "alternatives": [
-    "ffmpeg 命令行（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "①拖入视频选 Fast 1080p30",
     "②看右下角预估体积",
@@ -6799,10 +6668,7 @@
     "vs-code"
    ],
    "pairingWhy": "虚拟机里跑 Linux，VS Code 远程连进去写代码",
-   "alternatives": [
-    "WSL（未收录）",
-    "学校云主机（未收录）"
-   ],
+   "alternatives": [],
    "steps": [
     "①官网下安装包，按向导装完重启",
     "②新建虚拟机，挂载学校给的镜像 ISO",

@@ -747,6 +747,14 @@ function boot() {
   if (typeof setupEntrance === 'function') setupEntrance();
   if (typeof readRecent === 'function') readRecent();
   if (typeof setupSwipe === 'function') setupSwipe();
+  // 滚动位置恢复
+  try {
+    var scrollY = safeLS('tk.scroll.v1', 0);
+    if (scrollY && scrollY > 100) window.scrollTo(0, scrollY);
+    window.addEventListener('scroll', function () {
+      try { localStorage.setItem('tk.scroll.v1', String(window.scrollY)); } catch (e) {}
+    }, { passive: true });
+  } catch (e) {}
   readFav();
   if (typeof readPlanFav === 'function') readPlanFav();
   readURL();

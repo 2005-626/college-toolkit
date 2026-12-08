@@ -303,11 +303,28 @@ function setupSwipe() {
 }
 
 // ---------- 数据与常量 ----------
-var DATA = JSON.parse(document.getElementById('data').textContent);
-var META = JSON.parse(document.getElementById('meta').textContent);
-var ITEMS = DATA.items || [];
-var CATS = META.cats || [];
-var COMBOS = META.combos || [];
+var DATA, META, ITEMS, CATS, COMBOS, CATNAME, CATEM, BYID;
+try {
+  DATA = JSON.parse(document.getElementById('data').textContent);
+  META = JSON.parse(document.getElementById('meta').textContent);
+} catch (e) {
+  var grid = document.getElementById('grid');
+  if (grid) {
+    while (grid.firstChild) grid.removeChild(grid.firstChild);
+    var fb = document.createElement('div');
+    fb.className = 'error-fallback';
+    var h2 = document.createElement('h2'); h2.textContent = '数据加载失败';
+    var p = document.createElement('p'); p.textContent = '请刷新重试或检查文件完整性。';
+    var btn = document.createElement('button'); btn.textContent = '刷新页面';
+    btn.onclick = function () { location.reload(); };
+    fb.appendChild(h2); fb.appendChild(p); fb.appendChild(btn);
+    grid.appendChild(fb);
+  }
+  throw e;
+}
+ITEMS = DATA.items || [];
+CATS = META.cats || [];
+COMBOS = META.combos || [];
 var CATNAME = {}, CATEM = {};
 CATS.forEach(function (c) { CATNAME[c.id] = c.name; CATEM[c.id] = c.em; });
 var BYID = {};

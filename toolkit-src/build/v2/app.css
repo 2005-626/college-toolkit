@@ -1094,3 +1094,17 @@ body.modal-open{overflow:hidden}
 
 /* ===== 渐进渲染骨架 ===== */
 .progressive-skeleton{height:60px;border-radius:var(--r-sm);margin:6px 0;background:var(--surface2);animation:skel 1.2s ease infinite}
+
+/* ===== 顶级性能：content-visibility + containment ===== */
+.card{contain:layout style paint;content-visibility:auto;contain-intrinsic-size:auto 180px}
+@media (prefers-reduced-motion:reduce){.card{contain-intrinsic-size:auto 120px}}
+
+/* ===== Web Share API 按钮 ===== */
+.share-native{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:var(--r-sm);border:0;background:var(--accent);color:#fff;font:inherit;font-size:13px;cursor:pointer}
+.share-native:disabled{opacity:.5;cursor:default}
+
+/* ===== apple-touch-icon ===== */
+@media (max-width:719px){
+  .hero{padding-top:env(safe-area-inset-top,0)}
+  .quickbar{padding-bottom:calc(8px + env(safe-area-inset-bottom,0))}
+}

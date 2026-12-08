@@ -829,6 +829,15 @@ function bindUI() {
   if (sc) sc.addEventListener('click', closeAll);
   var bs = document.getElementById('boxshare');
   if (bs) bs.addEventListener('click', openShare);
+  // Web Share API（移动端原生分享）
+  var shareBtn = document.getElementById('share-native');
+  if (shareBtn) shareBtn.addEventListener('click', function () {
+    if (navigator.share) {
+      navigator.share({ title: '工具清单', text: '我的大学生工具组合', url: location.href }).catch(function () {});
+    } else {
+      copyText(location.href, '已复制链接，可粘贴到任意应用分享');
+    }
+  });
   var nv = document.getElementById('nfver');
   if (nv) nv.addEventListener('click', openStds);
   var sdc = document.getElementById('stdsclose');

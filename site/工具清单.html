@@ -9,6 +9,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="工具清单">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Crect width='180' height='180' rx='40' fill='%23E4682A'/%3E%3Ctext x='90' y='120' font-family='sans-serif' font-size='90' text-anchor='middle' fill='white'%3E📋%3C/text%3E%3C/svg%3E">
 <meta name="keywords" content="大学生工具,工具清单,学习工具,AI助手,文献管理,笔记软件,PDF处理,时间管理,免费工具">
 <meta name="author" content="工具清单">
 <meta property="og:title" content="工具清单 · 挑工具，不是逛工具">
@@ -1119,6 +1120,20 @@ body.modal-open{overflow:hidden}
 
 /* ===== 渐进渲染骨架 ===== */
 .progressive-skeleton{height:60px;border-radius:var(--r-sm);margin:6px 0;background:var(--surface2);animation:skel 1.2s ease infinite}
+
+/* ===== 顶级性能：content-visibility + containment ===== */
+.card{contain:layout style paint;content-visibility:auto;contain-intrinsic-size:auto 180px}
+@media (prefers-reduced-motion:reduce){.card{contain-intrinsic-size:auto 120px}}
+
+/* ===== Web Share API 按钮 ===== */
+.share-native{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:var(--r-sm);border:0;background:var(--accent);color:#fff;font:inherit;font-size:13px;cursor:pointer}
+.share-native:disabled{opacity:.5;cursor:default}
+
+/* ===== apple-touch-icon ===== */
+@media (max-width:719px){
+  .hero{padding-top:env(safe-area-inset-top,0)}
+  .quickbar{padding-bottom:calc(8px + env(safe-area-inset-bottom,0))}
+}
 </style>
 </head>
 <body>
@@ -1603,11 +1618,28 @@ function setupSwipe() {
 }
 
 // ---------- 数据与常量 ----------
-var DATA = JSON.parse(document.getElementById('data').textContent);
-var META = JSON.parse(document.getElementById('meta').textContent);
-var ITEMS = DATA.items || [];
-var CATS = META.cats || [];
-var COMBOS = META.combos || [];
+var DATA, META, ITEMS, CATS, COMBOS, CATNAME, CATEM, BYID;
+try {
+  DATA = JSON.parse(document.getElementById('data').textContent);
+  META = JSON.parse(document.getElementById('meta').textContent);
+} catch (e) {
+  var grid = document.getElementById('grid');
+  if (grid) {
+    while (grid.firstChild) grid.removeChild(grid.firstChild);
+    var fb = document.createElement('div');
+    fb.className = 'error-fallback';
+    var h2 = document.createElement('h2'); h2.textContent = '数据加载失败';
+    var p = document.createElement('p'); p.textContent = '请刷新重试或检查文件完整性。';
+    var btn = document.createElement('button'); btn.textContent = '刷新页面';
+    btn.onclick = function () { location.reload(); };
+    fb.appendChild(h2); fb.appendChild(p); fb.appendChild(btn);
+    grid.appendChild(fb);
+  }
+  throw e;
+}
+ITEMS = DATA.items || [];
+CATS = META.cats || [];
+COMBOS = META.combos || [];
 var CATNAME = {}, CATEM = {};
 CATS.forEach(function (c) { CATNAME[c.id] = c.name; CATEM[c.id] = c.em; });
 var BYID = {};
@@ -3017,6 +3049,15 @@ function bindUI() {
   if (sc) sc.addEventListener('click', closeAll);
   var bs = document.getElementById('boxshare');
   if (bs) bs.addEventListener('click', openShare);
+  // Web Share API（移动端原生分享）
+  var shareBtn = document.getElementById('share-native');
+  if (shareBtn) shareBtn.addEventListener('click', function () {
+    if (navigator.share) {
+      navigator.share({ title: '工具清单', text: '我的大学生工具组合', url: location.href }).catch(function () {});
+    } else {
+      copyText(location.href, '已复制链接，可粘贴到任意应用分享');
+    }
+  });
   var nv = document.getElementById('nfver');
   if (nv) nv.addEventListener('click', openStds);
   var sdc = document.getElementById('stdsclose');
@@ -3802,6 +3843,14 @@ function boot() {
   if (typeof setupEntrance === 'function') setupEntrance();
   if (typeof readRecent === 'function') readRecent();
   if (typeof setupSwipe === 'function') setupSwipe();
+  // 滚动位置恢复
+  try {
+    var scrollY = safeLS('tk.scroll.v1', 0);
+    if (scrollY && scrollY > 100) window.scrollTo(0, scrollY);
+    window.addEventListener('scroll', function () {
+      try { localStorage.setItem('tk.scroll.v1', String(window.scrollY)); } catch (e) {}
+    }, { passive: true });
+  } catch (e) {}
   readFav();
   if (typeof readPlanFav === 'function') readPlanFav();
   readURL();

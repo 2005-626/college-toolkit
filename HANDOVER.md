@@ -211,6 +211,11 @@ node toolkit-src/build/dist/dist_check.mjs  # 22 项站点自检
 | 数据导出 | ui-core.js + ui-panel.js | JSON/CSV 导出筛选结果 |
 | localStorage 容错 | ui-core.js | safeLS 统一入口 |
 | prefers-reduced-data | app.css | 低流量模式禁用动画 |
+| Focus trap | ui-panel.js + app.css | modal 打开时背景 inert |
+| OG image (inline SVG) | template.html | data URI 分享预览图 |
+| 快捷键参考表 | ui-panel.js | 14 条快捷键 table 布局 |
+| 单键快捷 | ui-panel.js | G/F/C/D/T 单键操作 |
+| aria-describedby | template.html | 搜索框关联 qcount |
 
 ### 功能矩阵（改进前 → 改进后）
 

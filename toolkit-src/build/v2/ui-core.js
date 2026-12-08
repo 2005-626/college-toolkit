@@ -105,6 +105,136 @@ function setupPWAInstall() {
   }
 }
 
+// ---------- 创新功能 ----------
+// 1. 搜索自动补全
+var acActive = -1, acItems = [];
+function buildAutocomplete(q) {
+  var ac = document.getElementById('autocomplete');
+  if (!ac) return;
+  clear(ac);
+  acItems = [];
+  if (!q || q.length < 1) { ac.className = 'autocomplete'; return; }
+  var nq = norm(q), hits = [];
+  ITEMS.forEach(function (it) {
+    var h = hayOf(it);
+    if (h.toLowerCase().indexOf(nq) >= 0) {
+      hits.push({ id: it.id, name: it.name, cat: CATNAME[it.category] || it.category, score: h.toLowerCase().indexOf(nq) });
+    }
+  });
+  hits.sort(function (a, b) { return a.score - b.score; });
+  hits = hits.slice(0, 8);
+  if (!hits.length) { ac.className = 'autocomplete'; return; }
+  hits.forEach(function (h, i) {
+    var div = E('div', 'ac-item');
+    div.setAttribute('data-id', h.id);
+    var nm = E('span', null, h.name);
+    var ct = E('span', 'ac-cat', h.cat);
+    div.appendChild(nm); div.appendChild(ct);
+    div.addEventListener('click', function () { S.q = h.name; var qi = document.getElementById('q'); if (qi) qi.value = h.name; ac.className = 'autocomplete'; renderAll(); });
+    ac.appendChild(div);
+    acItems.push(div);
+  });
+  ac.className = 'autocomplete show';
+  acActive = -1;
+}
+function acMove(dir) {
+  if (!acItems.length) return;
+  if (acActive >= 0) acItems[acActive].classList.remove('active');
+  acActive += dir;
+  if (acActive < 0) acActive = acItems.length - 1;
+  if (acActive >= acItems.length) acActive = 0;
+  acItems[acActive].classList.add('active');
+  acItems[acActive].scrollIntoView({ block: 'nearest' });
+}
+function acPick() {
+  if (acActive < 0 || !acItems[acActive]) return false;
+  var id = acItems[acActive].getAttribute('data-id');
+  if (id && BYID[id]) { S.q = BYID[id].name; var qi = document.getElementById('q'); if (qi) qi.value = BYID[id].name; }
+  var ac = document.getElementById('autocomplete'); if (ac) ac.className = 'autocomplete';
+  return true;
+}
+
+// 2. 键盘导航
+var kbdFocusIdx = -1;
+function kbdFocus(dir) {
+  var cards = document.querySelectorAll ? document.querySelectorAll('#grid .card') : [];
+  if (!cards.length) return;
+  if (kbdFocusIdx >= 0 && cards[kbdFocusIdx]) cards[kbdFocusIdx].classList.remove('kbd-focus');
+  kbdFocusIdx += dir;
+  if (kbdFocusIdx < 0) kbdFocusIdx = cards.length - 1;
+  if (kbdFocusIdx >= cards.length) kbdFocusIdx = 0;
+  cards[kbdFocusIdx].classList.add('kbd-focus');
+  try { cards[kbdFocusIdx].scrollIntoView({ block: 'center' }); } catch (e) {}
+}
+function kbdOpen() {
+  var cards = document.querySelectorAll ? document.querySelectorAll('#grid .card') : [];
+  if (kbdFocusIdx >= 0 && cards[kbdFocusIdx]) {
+    var id = cards[kbdFocusIdx].getAttribute('data-id');
+    if (id && BYID[id]) openDrawer(id);
+  }
+}
+
+// 3. 最近浏览
+var RECENT_KEY = 'tk.recent.v1';
+var recentViewed = [];
+function readRecent() {
+  try { var raw = localStorage.getItem(RECENT_KEY); var a = raw ? JSON.parse(raw) : []; recentViewed = Array.isArray(a) ? a.filter(function (id) { return BYID[id]; }).slice(0, 8) : []; }
+  catch (e) { recentViewed = []; }
+}
+function writeRecent() {
+  try { if (window.localStorage) localStorage.setItem(RECENT_KEY, JSON.stringify(recentViewed)); } catch (e) {}
+}
+function pushRecent(id) {
+  if (!BYID[id]) return;
+  recentViewed = recentViewed.filter(function (x) { return x !== id; });
+  recentViewed.unshift(id);
+  recentViewed = recentViewed.slice(0, 8);
+  writeRecent();
+  renderRecent();
+}
+function renderRecent() {
+  var bar = document.getElementById('recentbar');
+  if (!bar) return;
+  clear(bar);
+  if (!recentViewed.length) { bar.className = 'recent-bar'; return; }
+  bar.className = 'recent-bar show';
+  add(bar, E('span', 'recent-label', '最近看过：'));
+  recentViewed.forEach(function (id) {
+    var it = BYID[id]; if (!it) return;
+    var chip = E('span', 'recent-chip');
+    chip.setAttribute('data-id', id);
+    chip.appendChild(document.createTextNode(it.name));
+    var x = E('span', 'x', '×');
+    x.addEventListener('click', function (ev) { stop(ev); recentViewed = recentViewed.filter(function (r) { return r !== id; }); writeRecent(); renderRecent(); });
+    chip.appendChild(x);
+    chip.addEventListener('click', function () { openDrawer(id); });
+    add(bar, chip);
+  });
+}
+
+// 6. 快捷收藏栏
+function renderQuickbar() {
+  var bar = document.getElementById('quickbar');
+  if (!bar) return;
+  if (!S.fav.length) { bar.className = 'quickbar'; return; }
+  bar.className = 'quickbar show';
+  clear(bar);
+  add(bar, E('span', 'quickbar-label', '★ 我的工具箱'));
+  var items = E('div', 'quickbar-items');
+  S.fav.slice(0, 12).forEach(function (id) {
+    var it = BYID[id]; if (!it) return;
+    var chip = E('span', 'qb-chip');
+    chip.appendChild(E('span', 'star', '★'));
+    chip.appendChild(document.createTextNode(it.name));
+    chip.addEventListener('click', function () { openDrawer(id); });
+    add(items, chip);
+  });
+  add(bar, items);
+  var clr = E('button', 'qb-clear', '收起');
+  clr.addEventListener('click', function () { bar.className = 'quickbar'; });
+  add(bar, clr);
+}
+
 // ---------- 数据与常量 ----------
 var DATA = JSON.parse(document.getElementById('data').textContent);
 var META = JSON.parse(document.getElementById('meta').textContent);
@@ -606,7 +736,7 @@ function renderStatus(n) {
 }
 
 function renderAll() {
-  renderNav(); renderCombos(); renderCatNote(); renderIntents(); renderChips(); renderGrid(); renderBox(); renderCmpBar();
+  renderNav(); renderCombos(); renderCatNote(); renderIntents(); renderChips(); renderGrid(); renderBox(); renderCmpBar(); renderRecent(); renderQuickbar();
   var qp = document.getElementById('q'); if (qp && qp.value !== S.q) qp.value = S.q;
   updateURL();
 }

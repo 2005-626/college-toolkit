@@ -43,6 +43,7 @@
             <input id="q" type="search" autocomplete="off" placeholder="搜工具名、用途或场景（按 / 聚焦）" aria-label="搜索工具">
             <span class="qcount" id="qcount" aria-live="polite" aria-atomic="true"></span>
             <button class="x" id="qclear" type="button" aria-label="清空搜索">×</button>
+            <div class="autocomplete" id="autocomplete"></div>
           </label>
           <button class="btn primary" id="wizbtn" type="button" aria-expanded="false" aria-controls="wizard">五问帮我选 →</button>
         </div>
@@ -89,6 +90,7 @@
       </div>
 
       <div class="catnote" id="catnote" aria-live="polite"></div>
+      <div class="recent-bar" id="recentbar"></div>
 
       <section id="grid" class="grid" aria-label="工具列表">
         <div id="skeleton" style="padding:0 4px">
@@ -171,6 +173,7 @@
   <div class="sbody" id="keysbody"></div>
 </section>
 
+<div class="quickbar" id="quickbar"></div>
 <nav class="tabbar" id="tabbar" aria-label="移动端主导航" role="tablist">
   <button class="tab on" id="tabpick" type="button" role="tab" aria-selected="true" aria-expanded="true" aria-controls="wizard"><span class="ic">✦</span><span>挑工具</span></button>
   <button class="tab" id="tablist" type="button" role="tab" aria-selected="false" aria-expanded="false" aria-controls="grid"><span class="ic">▤</span><span>逛清单</span></button>

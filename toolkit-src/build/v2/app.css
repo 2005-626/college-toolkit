@@ -964,3 +964,46 @@ body{-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain}
 /* 滚动揭示 */
 .reveal{opacity:0;transform:translateY(20px);transition:opacity .5s ease,transform .5s ease}
 .reveal.in{opacity:1;transform:none}
+
+/* ===== 搜索自动补全 ===== */
+.autocomplete{position:absolute;top:100%;left:0;right:0;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:0 0 var(--radius) var(--radius);box-shadow:0 8px 24px rgba(0,0,0,.12);max-height:280px;overflow-y:auto;display:none}
+.autocomplete.show{display:block}
+.ac-item{padding:8px 14px;cursor:pointer;font-size:14px;line-height:1.5;border-bottom:1px solid var(--line2)}
+.ac-item:last-child{border-bottom:0}
+.ac-item:hover,.ac-item.active{background:var(--accent-soft);color:var(--accent)}
+.ac-item b{color:var(--accent)}
+.ac-cat{font-size:12px;color:var(--ink2);margin-left:6px}
+
+/* ===== 键盘导航高亮 ===== */
+.card.kbd-focus{outline:2px solid var(--accent);outline-offset:2px}
+
+/* ===== 最近浏览 ===== */
+.recent-bar{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.recent-chip{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;background:var(--surface2);border:1px solid var(--line);font-size:12px;color:var(--ink2);cursor:pointer;transition:all .15s}
+.recent-chip:hover{border-color:var(--accent);color:var(--accent)}
+.recent-chip .x{font-size:14px;line-height:1;opacity:.5}
+.recent-chip .x:hover{opacity:1}
+.recent-label{font-size:12px;color:var(--ink2);margin-right:4px;align-self:center}
+
+/* ===== 对比增强 ===== */
+.cmp-table{width:100%;border-collapse:collapse;font-size:13px}
+.cmp-table th,.cmp-table td{padding:8px 10px;border:1px solid var(--line);text-align:left;vertical-align:top}
+.cmp-table th{background:var(--surface2);font-weight:600;white-space:nowrap}
+.cmp-table td.diff{background:var(--accent-soft);color:var(--accent);font-weight:500}
+.cmp-table td.same{color:var(--ink2)}
+.cmp-row-label{white-space:nowrap;font-weight:600;color:var(--ink2)}
+
+/* ===== 快捷收藏栏 ===== */
+.quickbar{position:fixed;bottom:0;left:0;right:0;z-index:80;display:flex;gap:8px;align-items:center;padding:8px 16px;background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(0,0,0,.06);transform:translateY(100%);transition:transform .3s ease}
+.quickbar.show{transform:none}
+.quickbar-label{font-size:12px;color:var(--ink2);white-space:nowrap}
+.quickbar-items{display:flex;gap:6px;flex:1;overflow-x:auto;scrollbar-width:thin}
+.quickbar-items::-webkit-scrollbar{height:3px}
+.qb-chip{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:12px;white-space:nowrap;cursor:pointer;border:1px solid transparent}
+.qb-chip:hover{border-color:var(--accent)}
+.qb-chip .star{font-size:12px}
+.qb-clear{flex:0 0 auto;padding:4px 12px;border-radius:var(--r-sm);border:1px solid var(--line);background:var(--surface2);color:var(--ink2);font-size:12px;cursor:pointer}
+
+/* ===== 搜索统计 ===== */
+.search-stats{margin:0 0 8px;font-size:12px;color:var(--ink2)}
+.search-stats b{color:var(--accent)}

@@ -188,6 +188,11 @@ node toolkit-src/build/dist/dist_check.mjs  # 22 项站点自检
 | 离线检测 | ui-core.js | navigator.onLine + 离线提示条 |
 | 骨架屏 | template.html + ui-wizard.js | 首次加载过渡动画，boot 后移除 |
 | PWA 安装提示 | ui-core.js | beforeinstallprompt 自定义 UI |
+| 品牌闪屏 | template.html + ui-core.js | 600ms splash → 淡出 |
+| Hero 交错入场 | app.css + ui-core.js | brand → searchbar → intents 三段 stagger |
+| 卡片瀑布入场 | app.css + ui-core.js | 首次 30ms stagger + hover 微浮 |
+| 视图切换过渡 | ui-plans.js | view-fade 动画 |
+| 滚动揭示 | ui-core.js | IntersectionObserver .reveal |
 
 ### 功能矩阵（改进前 → 改进后）
 

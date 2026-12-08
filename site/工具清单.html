@@ -978,6 +978,49 @@ body{-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain}
 /* 滚动揭示 */
 .reveal{opacity:0;transform:translateY(20px);transition:opacity .5s ease,transform .5s ease}
 .reveal.in{opacity:1;transform:none}
+
+/* ===== 搜索自动补全 ===== */
+.autocomplete{position:absolute;top:100%;left:0;right:0;z-index:50;background:var(--surface);border:1px solid var(--line);border-radius:0 0 var(--radius) var(--radius);box-shadow:0 8px 24px rgba(0,0,0,.12);max-height:280px;overflow-y:auto;display:none}
+.autocomplete.show{display:block}
+.ac-item{padding:8px 14px;cursor:pointer;font-size:14px;line-height:1.5;border-bottom:1px solid var(--line2)}
+.ac-item:last-child{border-bottom:0}
+.ac-item:hover,.ac-item.active{background:var(--accent-soft);color:var(--accent)}
+.ac-item b{color:var(--accent)}
+.ac-cat{font-size:12px;color:var(--ink2);margin-left:6px}
+
+/* ===== 键盘导航高亮 ===== */
+.card.kbd-focus{outline:2px solid var(--accent);outline-offset:2px}
+
+/* ===== 最近浏览 ===== */
+.recent-bar{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.recent-chip{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;background:var(--surface2);border:1px solid var(--line);font-size:12px;color:var(--ink2);cursor:pointer;transition:all .15s}
+.recent-chip:hover{border-color:var(--accent);color:var(--accent)}
+.recent-chip .x{font-size:14px;line-height:1;opacity:.5}
+.recent-chip .x:hover{opacity:1}
+.recent-label{font-size:12px;color:var(--ink2);margin-right:4px;align-self:center}
+
+/* ===== 对比增强 ===== */
+.cmp-table{width:100%;border-collapse:collapse;font-size:13px}
+.cmp-table th,.cmp-table td{padding:8px 10px;border:1px solid var(--line);text-align:left;vertical-align:top}
+.cmp-table th{background:var(--surface2);font-weight:600;white-space:nowrap}
+.cmp-table td.diff{background:var(--accent-soft);color:var(--accent);font-weight:500}
+.cmp-table td.same{color:var(--ink2)}
+.cmp-row-label{white-space:nowrap;font-weight:600;color:var(--ink2)}
+
+/* ===== 快捷收藏栏 ===== */
+.quickbar{position:fixed;bottom:0;left:0;right:0;z-index:80;display:flex;gap:8px;align-items:center;padding:8px 16px;background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(0,0,0,.06);transform:translateY(100%);transition:transform .3s ease}
+.quickbar.show{transform:none}
+.quickbar-label{font-size:12px;color:var(--ink2);white-space:nowrap}
+.quickbar-items{display:flex;gap:6px;flex:1;overflow-x:auto;scrollbar-width:thin}
+.quickbar-items::-webkit-scrollbar{height:3px}
+.qb-chip{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-size:12px;white-space:nowrap;cursor:pointer;border:1px solid transparent}
+.qb-chip:hover{border-color:var(--accent)}
+.qb-chip .star{font-size:12px}
+.qb-clear{flex:0 0 auto;padding:4px 12px;border-radius:var(--r-sm);border:1px solid var(--line);background:var(--surface2);color:var(--ink2);font-size:12px;cursor:pointer}
+
+/* ===== 搜索统计 ===== */
+.search-stats{margin:0 0 8px;font-size:12px;color:var(--ink2)}
+.search-stats b{color:var(--accent)}
 </style>
 </head>
 <body>
@@ -1009,6 +1052,7 @@ body{-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain}
             <input id="q" type="search" autocomplete="off" placeholder="搜工具名、用途或场景（按 / 聚焦）" aria-label="搜索工具">
             <span class="qcount" id="qcount" aria-live="polite" aria-atomic="true"></span>
             <button class="x" id="qclear" type="button" aria-label="清空搜索">×</button>
+            <div class="autocomplete" id="autocomplete"></div>
           </label>
           <button class="btn primary" id="wizbtn" type="button" aria-expanded="false" aria-controls="wizard">五问帮我选 →</button>
         </div>
@@ -1055,6 +1099,7 @@ body{-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain}
       </div>
 
       <div class="catnote" id="catnote" aria-live="polite"></div>
+      <div class="recent-bar" id="recentbar"></div>
 
       <section id="grid" class="grid" aria-label="工具列表">
         <div id="skeleton" style="padding:0 4px">
@@ -1137,6 +1182,7 @@ body{-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain}
   <div class="sbody" id="keysbody"></div>
 </section>
 
+<div class="quickbar" id="quickbar"></div>
 <nav class="tabbar" id="tabbar" aria-label="移动端主导航" role="tablist">
   <button class="tab on" id="tabpick" type="button" role="tab" aria-selected="true" aria-expanded="true" aria-controls="wizard"><span class="ic">✦</span><span>挑工具</span></button>
   <button class="tab" id="tablist" type="button" role="tab" aria-selected="false" aria-expanded="false" aria-controls="grid"><span class="ic">▤</span><span>逛清单</span></button>
@@ -1255,6 +1301,136 @@ function setupPWAInstall() {
       navigator.serviceWorker.register('sw.js').catch(function () {});
     });
   }
+}
+
+// ---------- 创新功能 ----------
+// 1. 搜索自动补全
+var acActive = -1, acItems = [];
+function buildAutocomplete(q) {
+  var ac = document.getElementById('autocomplete');
+  if (!ac) return;
+  clear(ac);
+  acItems = [];
+  if (!q || q.length < 1) { ac.className = 'autocomplete'; return; }
+  var nq = norm(q), hits = [];
+  ITEMS.forEach(function (it) {
+    var h = hayOf(it);
+    if (h.toLowerCase().indexOf(nq) >= 0) {
+      hits.push({ id: it.id, name: it.name, cat: CATNAME[it.category] || it.category, score: h.toLowerCase().indexOf(nq) });
+    }
+  });
+  hits.sort(function (a, b) { return a.score - b.score; });
+  hits = hits.slice(0, 8);
+  if (!hits.length) { ac.className = 'autocomplete'; return; }
+  hits.forEach(function (h, i) {
+    var div = E('div', 'ac-item');
+    div.setAttribute('data-id', h.id);
+    var nm = E('span', null, h.name);
+    var ct = E('span', 'ac-cat', h.cat);
+    div.appendChild(nm); div.appendChild(ct);
+    div.addEventListener('click', function () { S.q = h.name; var qi = document.getElementById('q'); if (qi) qi.value = h.name; ac.className = 'autocomplete'; renderAll(); });
+    ac.appendChild(div);
+    acItems.push(div);
+  });
+  ac.className = 'autocomplete show';
+  acActive = -1;
+}
+function acMove(dir) {
+  if (!acItems.length) return;
+  if (acActive >= 0) acItems[acActive].classList.remove('active');
+  acActive += dir;
+  if (acActive < 0) acActive = acItems.length - 1;
+  if (acActive >= acItems.length) acActive = 0;
+  acItems[acActive].classList.add('active');
+  acItems[acActive].scrollIntoView({ block: 'nearest' });
+}
+function acPick() {
+  if (acActive < 0 || !acItems[acActive]) return false;
+  var id = acItems[acActive].getAttribute('data-id');
+  if (id && BYID[id]) { S.q = BYID[id].name; var qi = document.getElementById('q'); if (qi) qi.value = BYID[id].name; }
+  var ac = document.getElementById('autocomplete'); if (ac) ac.className = 'autocomplete';
+  return true;
+}
+
+// 2. 键盘导航
+var kbdFocusIdx = -1;
+function kbdFocus(dir) {
+  var cards = document.querySelectorAll ? document.querySelectorAll('#grid .card') : [];
+  if (!cards.length) return;
+  if (kbdFocusIdx >= 0 && cards[kbdFocusIdx]) cards[kbdFocusIdx].classList.remove('kbd-focus');
+  kbdFocusIdx += dir;
+  if (kbdFocusIdx < 0) kbdFocusIdx = cards.length - 1;
+  if (kbdFocusIdx >= cards.length) kbdFocusIdx = 0;
+  cards[kbdFocusIdx].classList.add('kbd-focus');
+  try { cards[kbdFocusIdx].scrollIntoView({ block: 'center' }); } catch (e) {}
+}
+function kbdOpen() {
+  var cards = document.querySelectorAll ? document.querySelectorAll('#grid .card') : [];
+  if (kbdFocusIdx >= 0 && cards[kbdFocusIdx]) {
+    var id = cards[kbdFocusIdx].getAttribute('data-id');
+    if (id && BYID[id]) openDrawer(id);
+  }
+}
+
+// 3. 最近浏览
+var RECENT_KEY = 'tk.recent.v1';
+var recentViewed = [];
+function readRecent() {
+  try { var raw = localStorage.getItem(RECENT_KEY); var a = raw ? JSON.parse(raw) : []; recentViewed = Array.isArray(a) ? a.filter(function (id) { return BYID[id]; }).slice(0, 8) : []; }
+  catch (e) { recentViewed = []; }
+}
+function writeRecent() {
+  try { if (window.localStorage) localStorage.setItem(RECENT_KEY, JSON.stringify(recentViewed)); } catch (e) {}
+}
+function pushRecent(id) {
+  if (!BYID[id]) return;
+  recentViewed = recentViewed.filter(function (x) { return x !== id; });
+  recentViewed.unshift(id);
+  recentViewed = recentViewed.slice(0, 8);
+  writeRecent();
+  renderRecent();
+}
+function renderRecent() {
+  var bar = document.getElementById('recentbar');
+  if (!bar) return;
+  clear(bar);
+  if (!recentViewed.length) { bar.className = 'recent-bar'; return; }
+  bar.className = 'recent-bar show';
+  add(bar, E('span', 'recent-label', '最近看过：'));
+  recentViewed.forEach(function (id) {
+    var it = BYID[id]; if (!it) return;
+    var chip = E('span', 'recent-chip');
+    chip.setAttribute('data-id', id);
+    chip.appendChild(document.createTextNode(it.name));
+    var x = E('span', 'x', '×');
+    x.addEventListener('click', function (ev) { stop(ev); recentViewed = recentViewed.filter(function (r) { return r !== id; }); writeRecent(); renderRecent(); });
+    chip.appendChild(x);
+    chip.addEventListener('click', function () { openDrawer(id); });
+    add(bar, chip);
+  });
+}
+
+// 6. 快捷收藏栏
+function renderQuickbar() {
+  var bar = document.getElementById('quickbar');
+  if (!bar) return;
+  if (!S.fav.length) { bar.className = 'quickbar'; return; }
+  bar.className = 'quickbar show';
+  clear(bar);
+  add(bar, E('span', 'quickbar-label', '★ 我的工具箱'));
+  var items = E('div', 'quickbar-items');
+  S.fav.slice(0, 12).forEach(function (id) {
+    var it = BYID[id]; if (!it) return;
+    var chip = E('span', 'qb-chip');
+    chip.appendChild(E('span', 'star', '★'));
+    chip.appendChild(document.createTextNode(it.name));
+    chip.addEventListener('click', function () { openDrawer(id); });
+    add(items, chip);
+  });
+  add(bar, items);
+  var clr = E('button', 'qb-clear', '收起');
+  clr.addEventListener('click', function () { bar.className = 'quickbar'; });
+  add(bar, clr);
 }
 
 // ---------- 数据与常量 ----------
@@ -1758,7 +1934,7 @@ function renderStatus(n) {
 }
 
 function renderAll() {
-  renderNav(); renderCombos(); renderCatNote(); renderIntents(); renderChips(); renderGrid(); renderBox(); renderCmpBar();
+  renderNav(); renderCombos(); renderCatNote(); renderIntents(); renderChips(); renderGrid(); renderBox(); renderCmpBar(); renderRecent(); renderQuickbar();
   var qp = document.getElementById('q'); if (qp && qp.value !== S.q) qp.value = S.q;
   updateURL();
 }
@@ -1819,6 +1995,7 @@ var focusBack = null;
 function openDrawer(id, keepFocus) {
   var it = BYID[id];
   if (!it) return;
+  pushRecent(id);
   if (!keepFocus) { try { focusBack = document.activeElement; } catch (e0) { focusBack = null; } }
   openId = id;
   var dr = document.getElementById('drawer');
@@ -2333,6 +2510,21 @@ function onKey(ev) {
     if (tag === 'input' || tag === 'textarea') return;
     var q = document.getElementById('q');
     if (q && q.focus) { q.focus(); if (ev.preventDefault) ev.preventDefault(); }
+    return;
+  }
+  // 自动补全键盘导航
+  var ac = document.getElementById('autocomplete');
+  if (ac && ac.className.indexOf('show') >= 0) {
+    if (ev.key === 'ArrowDown') { acMove(1); if (ev.preventDefault) ev.preventDefault(); return; }
+    if (ev.key === 'ArrowUp') { acMove(-1); if (ev.preventDefault) ev.preventDefault(); return; }
+    if (ev.key === 'Enter') { if (acPick()) { renderAll(); if (ev.preventDefault) ev.preventDefault(); return; } }
+    if (ev.key === 'Escape') { if (ac) ac.className = 'autocomplete'; return; }
+  }
+  // 卡片键盘导航（非输入框时）
+  if (tag !== 'input' && tag !== 'textarea') {
+    if (ev.key === 'ArrowDown') { kbdFocus(1); if (ev.preventDefault) ev.preventDefault(); return; }
+    if (ev.key === 'ArrowUp') { kbdFocus(-1); if (ev.preventDefault) ev.preventDefault(); return; }
+    if (ev.key === 'Enter') { kbdOpen(); return; }
   }
   if (ev.key === 'Escape') closeAll();
 }
@@ -2505,7 +2697,7 @@ function bindTabs() {
 // ---------- 绑定 ----------
 function bindUI() {
   var q = document.getElementById('q');
-  if (q) q.addEventListener('input', function () { S.q = q.value || ''; renderAll(); });
+  if (q) q.addEventListener('input', function () { S.q = q.value || ''; buildAutocomplete(S.q); renderAll(); });
   var qc = document.getElementById('qclear');
   if (qc) qc.addEventListener('click', function () { S.q = ''; if (q) q.value = ''; renderAll(); });
   var ca = document.getElementById('clearall');
@@ -2571,6 +2763,14 @@ function bindUI() {
   if (kb) kb.addEventListener('click', openKeys);
   bindTabs();
   document.addEventListener('keydown', onKey);
+  // 点击外部关闭自动补全
+  document.addEventListener('click', function (ev) {
+    var ac = document.getElementById('autocomplete');
+    var q = document.getElementById('q');
+    if (ac && ac.className.indexOf('show') >= 0 && q) {
+      if (!ac.contains(ev.target) && ev.target !== q) ac.className = 'autocomplete';
+    }
+  });
 }
 
 // ---------- 五问向导（t98）：规则全部读 wizard2 配置，代码不写死口径 ----------
@@ -3320,6 +3520,7 @@ function bindWizard() {
 // ---------- 启动 ----------
 function boot() {
   if (typeof setupEntrance === 'function') setupEntrance();
+  if (typeof readRecent === 'function') readRecent();
   readFav();
   if (typeof readPlanFav === 'function') readPlanFav();
   readURL();

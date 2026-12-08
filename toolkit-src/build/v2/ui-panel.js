@@ -23,6 +23,7 @@ var focusBack = null;
 function openDrawer(id, keepFocus) {
   var it = BYID[id];
   if (!it) return;
+  pushRecent(id);
   if (!keepFocus) { try { focusBack = document.activeElement; } catch (e0) { focusBack = null; } }
   openId = id;
   var dr = document.getElementById('drawer');
@@ -537,6 +538,21 @@ function onKey(ev) {
     if (tag === 'input' || tag === 'textarea') return;
     var q = document.getElementById('q');
     if (q && q.focus) { q.focus(); if (ev.preventDefault) ev.preventDefault(); }
+    return;
+  }
+  // 自动补全键盘导航
+  var ac = document.getElementById('autocomplete');
+  if (ac && ac.className.indexOf('show') >= 0) {
+    if (ev.key === 'ArrowDown') { acMove(1); if (ev.preventDefault) ev.preventDefault(); return; }
+    if (ev.key === 'ArrowUp') { acMove(-1); if (ev.preventDefault) ev.preventDefault(); return; }
+    if (ev.key === 'Enter') { if (acPick()) { renderAll(); if (ev.preventDefault) ev.preventDefault(); return; } }
+    if (ev.key === 'Escape') { if (ac) ac.className = 'autocomplete'; return; }
+  }
+  // 卡片键盘导航（非输入框时）
+  if (tag !== 'input' && tag !== 'textarea') {
+    if (ev.key === 'ArrowDown') { kbdFocus(1); if (ev.preventDefault) ev.preventDefault(); return; }
+    if (ev.key === 'ArrowUp') { kbdFocus(-1); if (ev.preventDefault) ev.preventDefault(); return; }
+    if (ev.key === 'Enter') { kbdOpen(); return; }
   }
   if (ev.key === 'Escape') closeAll();
 }
@@ -709,7 +725,7 @@ function bindTabs() {
 // ---------- 绑定 ----------
 function bindUI() {
   var q = document.getElementById('q');
-  if (q) q.addEventListener('input', function () { S.q = q.value || ''; renderAll(); });
+  if (q) q.addEventListener('input', function () { S.q = q.value || ''; buildAutocomplete(S.q); renderAll(); });
   var qc = document.getElementById('qclear');
   if (qc) qc.addEventListener('click', function () { S.q = ''; if (q) q.value = ''; renderAll(); });
   var ca = document.getElementById('clearall');
@@ -775,4 +791,12 @@ function bindUI() {
   if (kb) kb.addEventListener('click', openKeys);
   bindTabs();
   document.addEventListener('keydown', onKey);
+  // 点击外部关闭自动补全
+  document.addEventListener('click', function (ev) {
+    var ac = document.getElementById('autocomplete');
+    var q = document.getElementById('q');
+    if (ac && ac.className.indexOf('show') >= 0 && q) {
+      if (!ac.contains(ev.target) && ev.target !== q) ac.className = 'autocomplete';
+    }
+  });
 }

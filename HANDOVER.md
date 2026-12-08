@@ -216,6 +216,12 @@ node toolkit-src/build/dist/dist_check.mjs  # 22 项站点自检
 | 快捷键参考表 | ui-panel.js | 14 条快捷键 table 布局 |
 | 单键快捷 | ui-panel.js | G/F/C/D/T 单键操作 |
 | aria-describedby | template.html | 搜索框关联 qcount |
+| content-visibility | app.css | 172 卡片跳过离屏渲染 |
+| CSS containment | app.css | contain:layout style paint |
+| Web Share API | ui-panel.js | navigator.share 移动端原生分享 |
+| apple-touch-icon | template.html | iOS 安装图标 |
+| 数据解析容错 | ui-core.js | JSON.parse try-catch + 错误面板 |
+| 滚动位置恢复 | ui-wizard.js | localStorage 记录 scrollY |
 
 ### 功能矩阵（改进前 → 改进后）
 

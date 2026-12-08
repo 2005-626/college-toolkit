@@ -1,25 +1,25 @@
 
 // ---------- 作战手册 / 专业包：数据、路由、页面 ----------
+var _plansRaw = null, _plansParsed = false;
+function getPlans() {
+  if (_plansParsed) return PLANS;
+  _plansParsed = true;
+  try { var el = document.getElementById('plans'); _plansRaw = el ? el.textContent : null; PLANS = _plansRaw ? JSON.parse(_plansRaw) : null; } catch (e) { PLANS = null; }
+  return PLANS;
+}
 var PLANS = null;
-var plansEl = document.getElementById('plans');
-try { PLANS = plansEl ? JSON.parse(plansEl.textContent) : null; } catch (e) { PLANS = null; }
-var HB = (PLANS && PLANS.handbook) || [];
-var MJ = (PLANS && PLANS.majors) || [];
-var HBS = HB.filter(function (t) { return (t.group || 'study') !== 'life'; });
-var HBL = HB.filter(function (t) { return t.group === 'life'; });
-var TROUBLE = HB.filter(function (t) { return t.kind === 'trouble'; });
-var HBID = {}, MJID = {};
-HB.forEach(function (t) { HBID[t.id] = t; });
-MJ.forEach(function (m) { MJID[m.id] = m; });
-
-// ---------- 办事流程（t79）：数据、路由、页面 ----------
-var PROC = null;
-try { var procEl = document.getElementById('proc'); PROC = procEl ? JSON.parse(procEl.textContent) : null; } catch (e) { PROC = null; }
-var PROC_ITEMS = (PROC && PROC.items) || [];
-var PROC_GROUPS = (PROC && PROC.groups) || [];
-var PROC_PROT = (PROC && PROC) || {};
-var PROCID = {};
-PROC_ITEMS.forEach(function (p) { PROCID[p.id] = p; });
+var HB = [], MJ = [], HBS = [], HBL = [], TROUBLE = [], HBID = {}, MJID = {};
+var PROC = null, _procRaw = null, _procParsed = false;
+function getProc() {
+  if (_procParsed) return PROC;
+  _procParsed = true;
+  try { var el = document.getElementById('proc'); _procRaw = el ? el.textContent : null; PROC = _procRaw ? JSON.parse(_procRaw) : null; } catch (e) { PROC = null; }
+  return PROC;
+}
+var PROC_ITEMS = [], PROC_GROUPS = [], PROC_PROT = {}, PROCID = {};
+// 延迟初始化：首次访问手册/流程时再解析
+function initPlans() { if (!PLANS) getPlans(); HB = (PLANS && PLANS.handbook) || []; MJ = (PLANS && PLANS.majors) || []; HBS = HB.filter(function (t) { return (t.group || 'study') !== 'life'; }); HBL = HB.filter(function (t) { return t.group === 'life'; }); TROUBLE = HB.filter(function (t) { return t.kind === 'trouble'; }); HB.forEach(function (t) { HBID[t.id] = t; }); MJ.forEach(function (m) { MJID[m.id] = m; }); }
+function initProc() { if (!PROC) getProc(); PROC_ITEMS = (PROC && PROC.items) || []; PROC_GROUPS = (PROC && PROC.groups) || []; PROC_PROT = (PROC && PROC) || {}; PROC_ITEMS.forEach(function (p) { PROCID[p.id] = p; }); }
 
 var ROUTE = { view: 'tools', id: '' };
 var PROG_PREFIX = 'toolkit.progress.';
@@ -124,6 +124,8 @@ function announce(msg) {
 }
 function route(force) {
   var r = parseHash();
+  if (typeof initPlans === 'function') initPlans();
+  if (typeof initProc === 'function') initProc();
   var same = !force && ROUTE.drawn && r.view === ROUTE.view && r.id === ROUTE.id && r.sub === ROUTE.sub && (r.q || '') === (ROUTE.q || '') && (r.ids || '') === (ROUTE.ids || '');
   ROUTE = { view: r.view, id: r.id, sub: r.sub || '', q: r.q || '', ids: r.ids || '', drawn: true };
   if (same) { renderSidePlans(); updateURL(); return; }

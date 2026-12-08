@@ -791,7 +791,10 @@ function renderGrid() {
     var shits = searchPlanCards();
     if (shits) add(grid, shits);
   }
-  list.forEach(function (it) { add(grid, cardOf(it)); });
+  // DocumentFragment 批量渲染 172 卡片（1 次 DOM 插入代替 172 次）
+  var frag = document.createDocumentFragment ? document.createDocumentFragment() : null;
+  list.forEach(function (it) { var c = cardOf(it); if (frag) frag.appendChild(c); else add(grid, c); });
+  if (frag && frag.appendChild) grid.appendChild(frag);
   var empty = document.getElementById('empty');
   if (empty) {
     if (list.length) { empty.className = 'empty'; }
